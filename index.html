@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Học Vật lí với thầy Phùng Nhật Anh</title>
+<meta name="claude:search" content="Trang web học Vật lí 11 bằng tiếng Việt kèm tiếng Anh: bài giảng ngắn kèm 3 chuyên đề học tập (trường hấp dẫn, truyền thông tin bằng sóng vô tuyến, mở đầu điện tử học), ví dụ có hướng dẫn, 25 thí nghiệm mô phỏng tương tác, trò chơi nhỏ, bài kiểm tra chương có đồng hồ tính giờ và bài kiểm tra theo hướng PISA. Giao diện sáng nhiều màu, có nhạc nền tùy chọn. Gần giống một lớp học trực tuyến có mô phỏng kiểu PhET.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vật lí 11">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="logo">⚛</span><span><b>Học Vật lí với thầy Phùng Nhật Anh</b><small>THPT Nguyễn Hữu Huân · Learn Physics with Mr. Phung Nhat Anh</small></span></a>
+  <nav id="nav">
+    <a href="#/" data-r="home" data-en="Home">Trang chủ</a>
+    <a href="#/lab" data-r="lab" data-en="Lab">Phòng thí nghiệm</a>
+    <a href="#/exams" data-r="exams" data-en="Review">Ôn tập</a>
+    <a href="#/pisa" data-r="pisa" data-en="PISA-style">PISA</a>
+    <a href="#/games" data-r="games" data-en="Games">Trò chơi</a>
+    <a href="#/progress" data-r="progress" data-en="My results">Kết quả của tôi</a>
+  </nav>
+  <button id="langBtn" class="icon-btn wide" title="Bật/tắt song ngữ Việt – Anh">VI</button>
+  <button id="musicBtn" class="icon-btn" title="Bật/tắt nhạc nền" aria-label="Nhạc nền">♪</button>
+  <button id="themeBtn" class="icon-btn" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện">◐</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">Trang web học tập Vật lí 11 · Soạn theo chương trình GDPT 2018 · GV. Phùng Nhật Anh · <a href="#/teacher">Dành cho giáo viên</a></footer>
+<script src="js/core.js"></script>
+<script src="js/data1.js"></script>
+<script src="js/data2.js"></script>
+<script src="js/data3.js"></script>
+<script src="js/data4.js"></script>
+<script src="js/data5.js"></script>
+<script src="js/data6.js"></script>
+<script src="js/data7.js"></script>
+<script src="js/en_quiz.js"></script>
+<script src="js/en_ex.js"></script>
+<script src="js/en_know.js"></script>
+<script src="js/sims.js"></script>
+<script src="js/sims2.js"></script>
+<script src="js/sims3.js"></script>
+<script src="js/sims_en.js"></script>
+<script src="js/sims3_en.js"></script>
+<script src="js/videos.js"></script>
+<script src="js/exams_data.js"></script>
+<script src="js/exams.js"></script>
+<script src="js/pisa_data.js"></script>
+<script src="js/pisa_x.js"></script>
+<script src="js/pisa_hs.js"></script>
+<script src="js/pisa_cd.js"></script>
+<script src="js/pisa.js"></script>
+<script src="js/games.js"></script>
+<script src="js/app.js"></script>
+<script>
+/* Cùng một bộ tệp cho trang web (claude.ai, chạy trong khung) và app (GitHub Pages, chạy độc lập).
+   Tài khoản và nút cài app chỉ bật khi chạy như app. */
+if (window.self === window.top && !/claude/.test(location.hostname) && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
+  ['js/pwa.js'].forEach(src => { const s = document.createElement('script'); s.src = src; document.body.appendChild(s); });
+  const m = document.createElement('script'); m.type = 'module'; m.src = 'js/auth.js'; document.body.appendChild(m);
+}
+</script>
+</body>
+</html>
+

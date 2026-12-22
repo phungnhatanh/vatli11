@@ -1,0 +1,147 @@
+/* Bản tiếng Anh của câu hỏi: [câu hỏi, [4 phương án – cùng thứ tự với bản tiếng Việt], giải thích] */
+const EN = {
+'1.1': [
+ [`Which quantity gives the number of complete oscillations made in one second?`, [`Period`, `Frequency`, `Amplitude`, `Initial phase`], `The frequency f (Hz) is the number of complete oscillations per second.`],
+ [`A body oscillates with x = 5cos(2πt) cm. Its period is`, [`0.5 s`, `1 s`, `2 s`, `2π s`], `ω = 2π rad/s ⇒ T = 2π/ω = 1 s.`],
+ [`When a body in simple harmonic motion passes through the equilibrium position,`, [`its acceleration has maximum magnitude`, `its speed is maximum`, `its displacement is maximum`, `its speed is zero`], `At equilibrium x = 0, so a = −ω²x = 0, while the speed is maximum: v = ωA.`],
+ [`A body in simple harmonic motion has amplitude 4 cm. The distance it travels in half a period is`, [`4 cm`, `8 cm`, `16 cm`, `2 cm`], `In half a period: s = 2A = 8 cm.`],
+ [`Two oscillations of the same frequency with a phase difference of π are`, [`in phase`, `in quadrature`, `in antiphase`, `π/4 out of phase`], `Δφ = π (that is, 2kπ + π) means the oscillations are in antiphase.`]],
+'1.2': [
+ [`The period of a spring–mass system does NOT depend on`, [`the mass of the body`, `the spring constant`, `the amplitude`, `both the mass and the spring constant`], `T = 2π√(m/k) depends only on m and k.`],
+ [`If the mass is increased 4 times, the period of a spring–mass system`, [`increases 2 times`, `increases 4 times`, `decreases 2 times`, `stays the same`], `T ∝ √m, so multiplying m by 4 multiplies T by 2.`],
+ [`For a simple pendulum with small oscillations, the period does not depend on`, [`the string length`, `the gravitational acceleration`, `the mass of the bob`, `both l and g`], `T = 2π√(l/g) does not contain m.`],
+ [`If a simple pendulum is taken to the Moon (where g is smaller than on Earth), its period`, [`decreases`, `increases`, `stays the same`, `becomes zero`], `g decreases, so T = 2π√(l/g) increases.`],
+ [`A spring–mass system has k = 100 N/m and m = 1 kg. Take π² ≈ 10. The period is approximately`, [`0.2 s`, `0.6 s`, `1 s`, `2 s`], `T = 2π√(1/100) = 2π/10 ≈ 0.63 s.`]],
+'1.3': [
+ [`The mechanical energy of a spring–mass system in simple harmonic motion (no friction) is proportional to`, [`A`, `A²`, `√A`, `1/A`], `W = ½kA².`],
+ [`When a body in simple harmonic motion is at an extreme position,`, [`its kinetic energy is maximum`, `its potential energy is maximum`, `its mechanical energy is zero`, `its potential energy is zero`], `At an extreme position v = 0, so the kinetic energy is zero and the potential energy equals the total energy W.`],
+ [`A body oscillates with period T. Its kinetic energy varies periodically with period`, [`T/2`, `T`, `2T`, `T/4`], `The kinetic energy varies with period T/2.`],
+ [`If the amplitude is tripled, the mechanical energy`, [`increases 3 times`, `increases 6 times`, `increases 9 times`, `stays the same`], `W ∝ A², so it is multiplied by 9.`],
+ [`A pendulum has a total energy W = 0.2 J. When its potential energy is 0.05 J, its kinetic energy is`, [`0.05 J`, `0.15 J`, `0.25 J`, `0.2 J`], `Kinetic energy = W − potential energy = 0.15 J.`]],
+'1.4': [
+ [`A damped oscillation has`, [`an amplitude that decreases with time`, `a decreasing period`, `an increasing frequency`, `increasing mechanical energy`], `The resistive force makes the mechanical energy and the amplitude decrease.`],
+ [`Resonance occurs when`, [`f > f₀`, `f < f₀`, `f = f₀`, `the driving force has a large amplitude`], `Condition for resonance: the driving frequency equals the natural frequency.`],
+ [`The frequency of a steady forced oscillation equals`, [`the natural frequency of the system`, `the frequency of the driving force`, `the difference of the two frequencies`, `always zero`], `A forced oscillation has the frequency of the driving force.`],
+ [`Which example is a USEFUL resonance?`, [`A bridge shaking strongly in the wind`, `A guitar body amplifying the sound`, `A building shaking in an earthquake`, `A car bouncing on a bumpy road`], `The resonance box of a guitar makes the sound louder and clearer.`],
+ [`A car's shock absorber makes use of`, [`maintained oscillation`, `damped oscillation`, `resonance`, `free oscillation`], `Shock absorbers make the oscillations die out quickly, so the ride is smooth.`]],
+'t1': [
+ [`A body oscillates with x = 8cos(5πt − π/3) cm. The INCORRECT statement is`, [`A = 8 cm`, `f = 2.5 Hz`, `φ = −π/3 rad`, `T = 0.5 s`], `ω = 5π rad/s ⇒ T = 2π/ω = 0.4 s.`],
+ [`A body makes 45 oscillations in 90 s. The period is`, [`0.5 s`, `1.5 s`, `2 s`, `4 s`], `T = 90/45 = 2 s.`],
+ [`A spring–mass system has m = 0.2 kg and k = 80 N/m. The period is approximately`, [`0.31 s`, `0.63 s`, `3.14 s`, `0.05 s`], `T = 2π√(0.2/80) ≈ 0.31 s.`],
+ [`A body has amplitude 5 cm and ω = 10 rad/s. Its maximum speed is`, [`0.5 cm/s`, `5 cm/s`, `50 cm/s`, `500 cm/s`], `v<sub>max</sub> = ωA = 50 cm/s.`],
+ [`The mechanical energy of a body in simple harmonic motion is`, [`½mωA²`, `½mω²A²`, `mω²A²`, `½mω²A`], `W = ½kA² = ½mω²A².`],
+ [`If the length of a simple pendulum is increased 4 times, its period`, [`increases 2 times`, `increases 4 times`, `decreases 2 times`, `stays the same`], `T ∝ √l.`],
+ [`A spring–mass system has W = 0.5 J and k = 100 N/m. The amplitude is`, [`5 cm`, `10 cm`, `1 m`, `0.5 cm`], `A = √(2W/k) = √0.01 = 0.1 m.`],
+ [`Which quantity does NOT decrease in a slightly damped oscillation?`, [`Amplitude`, `Mechanical energy`, `Period (almost unchanged)`, `Total energy of the whole system`], `The period hardly changes, while the amplitude and the mechanical energy decrease.`],
+ [`A person carrying a bucket takes steps with a period of 0.8 s, each step 50 cm long. The water sloshes most when the walking speed is`, [`0.625 m/s`, `1.6 m/s`, `0.4 m/s`, `1.25 m/s`], `Resonance: v = 0.5/0.8 = 0.625 m/s.`],
+ [`A body in simple harmonic motion passes through x = A/2. The ratio (potential energy)/W is`, [`1/4`, `1/2`, `3/4`, `1`], `Potential energy = ½k(A/2)² = W/4.`]],
+'2.1': [
+ [`Mechanical waves can NOT travel through`, [`solids`, `liquids`, `gases`, `a vacuum`], `Mechanical waves need a material medium.`],
+ [`The wavelength is the distance a wave travels in`, [`one second`, `one period`, `half a period`, `one metre`], `λ = vT.`],
+ [`A water wave has f = 10 Hz and λ = 3 cm. The wave speed is`, [`0.3 cm/s`, `3.3 cm/s`, `30 cm/s`, `300 cm/s`], `v = λf = 30 cm/s.`],
+ [`Which of the following is a longitudinal wave?`, [`A wave on a taut string`, `A water surface wave`, `Sound in air`, `An electromagnetic wave`], `Sound in a gas is a longitudinal wave.`],
+ [`The smallest distance between two points oscillating in phase is`, [`λ/4`, `λ/2`, `λ`, `2λ`], `The shortest distance between two in-phase points is one wavelength.`]],
+'2.2': [
+ [`An electromagnetic wave is`, [`longitudinal`, `transverse`, `both longitudinal and transverse`, `a mechanical wave`], `E ⊥ B ⊥ direction of propagation.`],
+ [`Electromagnetic waves travel in a vacuum at a speed of`, [`340 m/s`, `3·10<sup>5</sup> m/s`, `3·10<sup>8</sup> m/s`, `a speed that depends on frequency`], `c = 3·10<sup>8</sup> m/s.`],
+ [`Which radiation has the SHORTEST wavelength?`, [`Infrared`, `X-rays`, `Radio waves`, `Red light`], `X-rays have a shorter wavelength than infrared, visible light and radio waves.`],
+ [`An electromagnetic wave with f = 10<sup>9</sup> Hz has a wavelength of`, [`0.3 m`, `3 m`, `30 m`, `3·10<sup>17</sup> m`], `λ = c/f = 0.3 m.`],
+ [`Which ray is used to take photographs of bones in medicine?`, [`Infrared`, `Ultraviolet`, `X-rays`, `Radio waves`], `X-rays penetrate matter strongly.`]],
+'2.3': [
+ [`Two coherent sources are two sources that have`, [`the same amplitude`, `the same frequency and a constant phase difference`, `the same position`, `any initial phase`], `This is the condition for coherent sources.`],
+ [`For two in-phase sources, a point is a maximum when the path difference equals`, [`(k + ½)λ`, `kλ`, `kλ/2`, `(2k + 1)λ`], `d<sub>2</sub> − d<sub>1</sub> = kλ.`],
+ [`On the segment joining the two sources, the distance between two adjacent maxima is`, [`λ/4`, `λ/2`, `λ`, `2λ`], `Adjacent maxima are λ/2 apart.`],
+ [`Young's experiment: a = 0.5 mm, D = 2 m, λ = 0.6 µm. The fringe spacing is`, [`2.4 mm`, `0.15 mm`, `1.2 mm`, `4.8 mm`], `i = λD/a = 2.4 mm.`],
+ [`If the slit separation a increases, the fringe spacing`, [`increases`, `decreases`, `stays the same`, `becomes zero`], `i ∝ 1/a.`]],
+'2.4': [
+ [`The distance between two adjacent nodes on a string with a standing wave is`, [`λ/4`, `λ/2`, `λ`, `2λ`], `Two adjacent nodes are λ/2 apart.`],
+ [`A string of length l is fixed at both ends and has a standing wave with k antinodes. Then`, [`l = kλ/2`, `l = kλ`, `l = (2k+1)λ/4`, `l = kλ/4`], `This is the condition for a string fixed at both ends.`],
+ [`A string 1 m long, fixed at both ends, has a standing wave with 2 antinodes. The wavelength is`, [`0.5 m`, `1 m`, `2 m`, `4 m`], `1 = 2·λ/2 ⇒ λ = 1 m.`],
+ [`The free end of a string with a standing wave is`, [`a node`, `an antinode`, `any point`, `a point with no wave`], `A free end is an antinode.`],
+ [`A string of length l has one end fixed and one end free. The longest wavelength is`, [`4l`, `2l`, `l`, `l/2`], `l = λ/4 (k = 0) ⇒ λ = 4l.`]],
+'t2': [
+ [`A wave has f = 25 Hz and v = 75 cm/s. The wavelength is`, [`0.33 cm`, `3 cm`, `30 cm`, `1875 cm`], `λ = v/f = 3 cm.`],
+ [`Which of these is a transverse wave?`, [`Sound in air`, `A wave on a taut string`, `Ultrasound in water`, `A compression wave on a spring`], `A wave on a string is transverse.`],
+ [`A float rises 8 times in 14 s, and λ = 2.5 m. The wave speed is`, [`1.25 m/s`, `1.43 m/s`, `0.8 m/s`, `2 m/s`], `7T = 14 s ⇒ T = 2 s ⇒ v = 1.25 m/s.`],
+ [`An electromagnetic wave with f = 100 MHz has a wavelength of`, [`3 m`, `30 m`, `0.3 m`, `300 m`], `λ = c/f = 3 m.`],
+ [`Which radiation has the highest frequency?`, [`Infrared`, `Ultraviolet`, `Radio waves`, `Visible light`], `Among these four, ultraviolet has the shortest wavelength.`],
+ [`For two in-phase sources, a point is a minimum when d<sub>2</sub> − d<sub>1</sub> equals`, [`kλ`, `(k+½)λ`, `2kλ`, `kλ/2`], `Minimum: d<sub>2</sub> − d<sub>1</sub> = (k + ½)λ.`],
+ [`A and B are two in-phase sources 18 cm apart, f = 25 Hz and v = 75 cm/s. The number of maxima on AB is`, [`9`, `10`, `11`, `12`], `λ = 3 cm; AB/λ = 6 ⇒ k = −5, …, 5: 11 maxima.`],
+ [`Young's experiment: i = 1.6 mm and the observed region is L = 30 mm wide (central fringe in the middle). The number of dark fringes is`, [`17`, `18`, `19`, `20`], `n = 30/3.2 = 9.375 ⇒ m = 9, p < 0.5 ⇒ N<sub>dark</sub> = 2m = 18.`],
+ [`A string 0.6 m long, fixed at both ends, has 3 antinodes. The wavelength is`, [`0.2 m`, `0.4 m`, `0.6 m`, `1.2 m`], `0.6 = 3λ/2 ⇒ λ = 0.4 m.`],
+ [`The distance from a node to the nearest antinode is`, [`λ/4`, `λ/2`, `λ`, `3λ/4`], `Node to nearest antinode: λ/4.`]],
+'3.1': [
+ [`Two charges of the same sign`, [`attract each other`, `repel each other`, `do not interact`, `cancel out`], `Like charges repel.`],
+ [`If the distance between two charges is halved, the force`, [`increases 2 times`, `increases 4 times`, `decreases 2 times`, `decreases 4 times`], `F ∝ 1/r².`],
+ [`The constant k in Coulomb's law (in vacuum) has the value`, [`9·10<sup>9</sup> N·m²/C²`, `9·10<sup>−9</sup> N·m²/C²`, `1.6·10<sup>−19</sup> C`, `3·10<sup>8</sup> m/s`], `k = 9·10<sup>9</sup> N·m²/C².`],
+ [`Two charges of 1 µC each are 3 cm apart in air. The force between them is approximately`, [`10 N`, `100 N`, `1 N`, `0.1 N`], `F = 9·10<sup>9</sup>·10<sup>−12</sup>/(9·10<sup>−4</sup>) = 10 N.`],
+ [`A point charge is a charged body whose`, [`size is very small compared with the distances considered`, `mass is very small`, `charge is very small`, `shape is spherical`], `Its size is very small compared with the distances involved.`]],
+'3.2': [
+ [`The unit of electric field strength is`, [`N`, `V/m`, `C`, `J`], `E = F/q, so the unit is N/C = V/m.`],
+ [`The field lines of a positive point charge`, [`point toward the charge`, `point away from the charge`, `are circles`, `are parallel`], `Field lines point away from a positive charge.`],
+ [`If the distance to a point charge is doubled, the field strength E`, [`decreases 2 times`, `decreases 4 times`, `increases 2 times`, `stays the same`], `E ∝ 1/r².`],
+ [`A negative charge in an electric field experiences a force`, [`in the direction of E`, `opposite to E`, `perpendicular to E`, `equal to zero`], `For q < 0, F is opposite to E.`],
+ [`A uniform electric field has field lines that`, [`are curved`, `are parallel and equally spaced`, `converge`, `are circular`], `The field lines are parallel and equally spaced.`]],
+'3.3': [
+ [`The work done by the electric force when a charge moves from M to N depends on`, [`the shape of the path`, `the positions of the start and end points`, `the speed of the charge`, `the time taken`], `The electric force is a conservative force.`],
+ [`Which expression is correct in a uniform electric field?`, [`U = E/d`, `U = Ed`, `U = E + d`, `U = d/E`], `U = Ed.`],
+ [`A 1 µC charge moves through a potential difference U = 100 V. The work done by the electric force is`, [`10<sup>−4</sup> J`, `10<sup>−2</sup> J`, `100 J`, `10<sup>−6</sup> J`], `A = qU = 10<sup>−6</sup>·100 = 10<sup>−4</sup> J.`],
+ [`The unit of voltage is`, [`J`, `V`, `N`, `W`], `The volt (V).`],
+ [`A free positive charge in a uniform electric field moves`, [`along the field lines`, `against the field lines`, `perpendicular to the field lines`, `not at all`], `For q > 0 the electric force is in the direction of E.`]],
+'3.4': [
+ [`The capacitance of a parallel-plate capacitor is inversely proportional to`, [`the plate area`, `the distance between the plates`, `the dielectric constant`, `the voltage`], `C = εS/(4πkd).`],
+ [`A 2 µF capacitor is charged to U = 10 V. Its charge is`, [`20 µC`, `0.2 µC`, `5 µC`, `12 µC`], `Q = CU = 20 µC.`],
+ [`The energy stored in a capacitor is`, [`½CU²`, `CU²`, `½C²U`, `C/U`], `W = ½CU².`],
+ [`The unit of capacitance is`, [`the farad (F)`, `the volt (V)`, `the coulomb (C)`, `the joule (J)`], `The farad.`],
+ [`If a dielectric (ε > 1) is inserted between the plates, the capacitance`, [`increases`, `decreases`, `stays the same`, `becomes zero`], `C ∝ ε.`]],
+'t3': [
+ [`Two charges are a distance r apart and exert a force F on each other. When r is halved, the force is`, [`F/2`, `2F`, `4F`, `F/4`], `F ∝ 1/r².`],
+ [`Two charges q<sub>1</sub> = q<sub>2</sub> = 1 µC are 10 cm apart in air. The force between them is`, [`0.9 N`, `9 N`, `0.09 N`, `90 N`], `F = 9·10<sup>9</sup>·10<sup>−12</sup>/10<sup>−2</sup> = 0.9 N.`],
+ [`The electric field strength of a point charge is proportional to`, [`r`, `r²`, `1/r`, `1/r²`], `E = kQ/r².`],
+ [`A charge q = 5 µC experiences a force of 0.1 N. The electric field strength is`, [`2·10<sup>4</sup> V/m`, `5·10<sup>−7</sup> V/m`, `0.5 V/m`, `50 V/m`], `E = 0.1/(5·10<sup>−6</sup>) = 2·10<sup>4</sup> V/m.`],
+ [`A uniform electric field has U = 200 V and d = 4 cm. E equals`, [`5000 V/m`, `50 V/m`, `8 V/m`, `800 V/m`], `E = U/d = 5000 V/m.`],
+ [`The work done by the electric force when q = 3 µC passes through U = 20 V is`, [`6·10<sup>−5</sup> J`, `60 J`, `1.5·10<sup>−7</sup> J`, `6·10<sup>−6</sup> J`], `A = qU = 6·10<sup>−5</sup> J.`],
+ [`A capacitor has C = 4 µF and U = 5 V. Its charge Q is`, [`20 µC`, `0.8 µC`, `9 µC`, `1.25 µC`], `Q = CU = 20 µC.`],
+ [`The energy of a capacitor with C = 2 µF and U = 10 V is`, [`10<sup>−4</sup> J`, `2·10<sup>−4</sup> J`, `10<sup>−5</sup> J`, `2·10<sup>−5</sup> J`], `W = ½·2·10<sup>−6</sup>·100 = 10<sup>−4</sup> J.`],
+ [`A negative charge in a uniform electric field experiences a force`, [`in the direction of E`, `opposite to E`, `equal to zero`, `perpendicular to E`], `For q < 0, F is opposite to E.`],
+ [`For a parallel-plate capacitor, if the plate area is halved, the capacitance`, [`increases 2 times`, `decreases 2 times`, `stays the same`, `decreases 4 times`], `C ∝ S.`]],
+'4.1': [
+ [`The unit of current intensity is`, [`the volt (V)`, `the ampere (A)`, `the coulomb (C)`, `the ohm (Ω)`], `The ampere: 1 A = 1 C/s.`],
+ [`A current of 0.5 A flows for 10 s. The charge transferred is`, [`0.05 C`, `5 C`, `20 C`, `50 C`], `q = It = 5 C.`],
+ [`The conventional direction of current is the direction of motion of`, [`electrons`, `positive charges`, `negative ions`, `gas molecules`], `By convention it follows the positive charges, opposite to the electrons.`],
+ [`In a metal, the charge carriers are`, [`positive ions`, `negative ions`, `free electrons`, `protons`], `Free electrons.`],
+ [`A charge of 3.2 C corresponds to how many electrons?`, [`2·10<sup>19</sup>`, `5·10<sup>18</sup>`, `2·10<sup>−19</sup>`, `5·10<sup>19</sup>`], `N = 3.2/(1.6·10<sup>−19</sup>) = 2·10<sup>19</sup>.`]],
+'4.2': [
+ [`The voltage is U = 9 V and R = 3 Ω. The current is`, [`27 A`, `6 A`, `3 A`, `0.33 A`], `I = U/R = 3 A.`],
+ [`Two resistors connected in series have`, [`the same current`, `the same voltage`, `R = R<sub>1</sub>R<sub>2</sub>`, `currents that add up`], `In series the current is the same through both resistors.`],
+ [`Two 10 Ω resistors in parallel have an equivalent resistance of`, [`20 Ω`, `10 Ω`, `5 Ω`, `2 Ω`], `10·10/20 = 5 Ω.`],
+ [`If the length of a wire is doubled (same cross-section), its resistance`, [`increases 2 times`, `decreases 2 times`, `increases 4 times`, `stays the same`], `R ∝ l.`],
+ [`The U–I graph of a pure resistor is`, [`a straight line through the origin`, `a parabola`, `a circle`, `a line parallel to the I axis`], `U = RI.`]],
+'4.3': [
+ [`The electromotive force (emf) of a source is measured in`, [`amperes`, `volts`, `ohms`, `watts`], `The unit of ξ is the volt (V).`],
+ [`A source has ξ = 6 V and r = 1 Ω, connected to R = 2 Ω. The current is`, [`2 A`, `3 A`, `6 A`, `1 A`], `I = 6/3 = 2 A.`],
+ [`In an open circuit, the voltage across the source terminals`, [`is zero`, `equals ξ`, `is greater than ξ`, `equals Ir`], `I = 0 ⇒ U = ξ.`],
+ [`When the current increases, the terminal voltage of the source (r ≠ 0)`, [`increases`, `decreases`, `stays the same`, `equals ξ`], `U = ξ − Ir decreases.`],
+ [`The efficiency of a source is`, [`R/(R + r)`, `r/(R + r)`, `R·r`, `ξ/R`], `H = U/ξ = R/(R + r).`]],
+'4.4': [
+ [`Electrical power is calculated by`, [`U/I`, `UI`, `U + I`, `I/U`], `P = UI.`],
+ [`A 20 Ω resistor carries a current I = 0.5 A. The heating power is`, [`5 W`, `10 W`, `2.5 W`, `40 W`], `P = I²R = 0.25·20 = 5 W.`],
+ [`1 kWh equals`, [`3.6·10<sup>3</sup> J`, `3.6·10<sup>6</sup> J`, `10<sup>3</sup> J`, `60 J`], `1000 W · 3600 s = 3.6·10<sup>6</sup> J.`],
+ [`If R is kept constant and the voltage is doubled, the power`, [`increases 2 times`, `increases 4 times`, `decreases 2 times`, `stays the same`], `P = U²/R.`],
+ [`The heat produced in a resistor is proportional to`, [`I`, `I²`, `1/I`, `√I`], `Q = I²Rt.`]],
+'t4': [
+ [`A charge of 24 C flows through a wire in 8 s. The current is`, [`3 A`, `192 A`, `0.33 A`, `16 A`], `I = 24/8 = 3 A.`],
+ [`A current of 2 A flowing for 1 minute carries a charge of`, [`2 C`, `30 C`, `120 C`, `12 C`], `q = 2·60 = 120 C.`],
+ [`A resistor R = 8 Ω has a voltage U = 16 V across it. The current is`, [`0.5 A`, `2 A`, `128 A`, `8 A`], `I = 16/8 = 2 A.`],
+ [`R<sub>1</sub> = 4 Ω is connected in series with R<sub>2</sub> = 6 Ω. The equivalent resistance is`, [`2.4 Ω`, `10 Ω`, `24 Ω`, `5 Ω`], `4 + 6 = 10 Ω.`],
+ [`R<sub>1</sub> = 4 Ω is connected in parallel with R<sub>2</sub> = 12 Ω. The equivalent resistance is`, [`3 Ω`, `16 Ω`, `8 Ω`, `48 Ω`], `4·12/16 = 3 Ω.`],
+ [`A source has ξ = 9 V, r = 1 Ω and is connected to R = 8 Ω. The terminal voltage is`, [`9 V`, `8 V`, `1 V`, `7 V`], `I = 1 A; U = IR = 8 V.`],
+ [`A source with ξ = 6 V and r = 0.5 Ω is short-circuited. The current is`, [`12 A`, `3 A`, `6 A`, `0.5 A`], `I = ξ/r = 12 A.`],
+ [`A lamp is rated 220 V – 60 W. Its rated current is approximately`, [`0.27 A`, `3.7 A`, `13 A`, `0.06 A`], `I = 60/220 ≈ 0.27 A.`],
+ [`A 500 W appliance is used for 4 hours. The energy used is`, [`2 kWh`, `125 kWh`, `0.5 kWh`, `20 kWh`], `0.5 kW · 4 h = 2 kWh.`],
+ [`If the current through a resistor is tripled, the heat produced in the same time increases`, [`3 times`, `6 times`, `9 times`, `27 times`], `Q ∝ I².`]]
+};
+CH.forEach(c => {
+  c.lessons.forEach(l => (EN[l.id] || []).forEach((e, i) => { if (l.quiz[i]) l.quiz[i].en = e; }));
+  (EN['t' + c.id] || []).forEach((e, i) => { if (c.test.qs[i]) c.test.qs[i].en = e; });
+});
