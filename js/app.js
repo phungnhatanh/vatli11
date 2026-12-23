@@ -228,7 +228,7 @@ function pageHome() {
   <div class="sec-title"><h2>🌏 Đánh giá theo hướng PISA</h2></div>
   <div class="grid g3"><a class="card lab-card" href="#/pisa"><span class="ic">🌏</span><b>${PISA.length} bài kiểm tra PISA</b><span style="color:var(--mute);font-size:14px">Mỗi bài học một tình huống thực tế, 4 câu hỏi, thang điểm 10, có rubric tự đánh giá.</span></a><a class="card lab-card" href="#/pisacd"><span class="ic">📘</span><b>Chuyên đề cho giáo viên</b><span style="color:var(--mute);font-size:14px">Nguyên tắc, kỹ thuật và ví dụ vận dụng PISA trong đánh giá Vật lí 11 (có bản PDF).</span></a></div>
   <div class="sec-title"><h2>🎮 Vui mà học</h2></div>
-  <div class="grid g3">${Object.entries(GAMES).map(([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}</a>`).join('')}</div>`);
+  <div class="grid g3">${Object.entries(GAMES).filter(([k, g]) => !g.lesson).map(([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}</a>`).join('')}<a class="card lab-card" href="#/games"><span class="ic">🧩</span><b>${Object.values(GAMES).filter(g => g.lesson).length} game mô phỏng theo bài</b><span style="color:var(--mute);font-size:14px">Mỗi bài một game giải đố vật lí nhiều màn: con lắc, sóng, điện tích, mạch điện… Thu thập sao!</span></a></div>`);
   const pb = $('#pfbtn'); if (pb) pb.onclick = () => profForm(pageHome);
 }
 
@@ -258,16 +258,22 @@ function quizWidget(box, qs, key, onDone) {
     if (ans === sq.length) { $('#qres', box).innerHTML = `<div class="score"><span class="big">${right}/${sq.length}</span><div><b>${right === sq.length ? 'Tuyệt vời! 🎉' : right >= 3 ? 'Khá tốt, xem lại các câu sai nhé.' : 'Hãy đọc lại bài và thử lại.'}</b><br><button class="btn sm" id="retry">Làm lại</button></div></div>`; $('#retry', box).onclick = () => quizWidget(box, qs, key, onDone); onDone(right); }
   }));
 }
+function lessonGames(id) {
+  const gs = Object.entries(GAMES).filter(([k, g]) => g.lesson === id); if (!gs.length && !LECT[id]) return '';
+  return `<section class="sec card" id="sg"><h2>🎮 Chơi mà học</h2>${gs.map(([k, g]) => `<a class="gk-lesson" href="#/games/${k}"><span class="ic">${g.icon}</span><span><b>${g.title}</b><br><span style="color:var(--mute)">${g.desc}</span>${gameEn(k)}</span><span class="chip">⭐ ${Store.d.games[k] || 0}/${g.levels.length * 3}</span></a>`).join('')}
+  ${LECT[id] ? `<a class="gk-lesson" href="https://phungnhatanh.github.io/vatli11/${LECT[id]}" target="_blank" rel="noopener"><span class="ic">📥</span><span><b>Bài giảng song ngữ Việt – Anh (PowerPoint)</b><br><span style="color:var(--mute)">Có nút <b>Listen</b> đọc tiếng Anh chuẩn Mỹ trên từng slide, công thức Equation, ví dụ, đề kiểm tra.</span><span class="en2">Bilingual slides with an English audio button on each slide.</span></span><span class="chip">PPTX</span></a>` : ''}</section>`;
+}
 function pageLesson(id) {
   const L = findLesson(id); if (!L) return pageHome(); const c = L.ch, all = allLessons(), i = all.findIndex(x => x.id === id), prev = all[i - 1], next = all[i + 1], sim = SIMS[L.sim];
   render(`<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/ch/${c.id}">${cname(c)}. ${c.title}</a> › Bài ${lno(L)}</div>
   <div class="lhead" style="--cc:${c.color}"><h1>Bài ${lno(L)}. ${L.title}</h1>${en(L.en.title)}<p><b>Mục tiêu:</b> ${L.goal}</p></div>
-  <div class="tabs"><a href="#" data-s="s1">📖 Kiến thức</a><a href="#" data-s="s2">🔬 Thí nghiệm</a>${VIDEOS[id] ? '<a href="#" data-s="sv">🎬 Video</a>' : ''}<a href="#" data-s="s3">✍ Ví dụ</a><a href="#" data-s="s4">❓ Kiểm tra nhanh</a></div>
+  <div class="tabs"><a href="#" data-s="s1">📖 Kiến thức</a><a href="#" data-s="s2">🔬 Thí nghiệm</a>${VIDEOS[id] ? '<a href="#" data-s="sv">🎬 Video</a>' : ''}<a href="#" data-s="sg">🎮 Game</a><a href="#" data-s="s3">✍ Ví dụ</a><a href="#" data-s="s4">❓ Kiểm tra nhanh</a></div>
   <section class="sec card" id="s1"><h2>📖 Kiến thức cần nhớ</h2>${L.html}
     <div class="vocab">${L.en.html ? `<h3>🇬🇧 Key knowledge in English</h3>${L.en.html}` : ''}<h3>🇬🇧 English summary</h3><p class="en" style="display:block;font-style:normal;color:var(--ink)">${L.en.sum}</p><table class="t"><tr><th>Tiếng Việt</th><th>English</th></tr>${L.en.vocab.map(v => `<tr><td>${v[0]}</td><td><b>${v[1]}</b></td></tr>`).join('')}</table></div></section>
   ${aiBlock(id)}
   <section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo: ${sim.title}</h2>${simEn(L.sim)}<div id="simbox"></div>${phetBlock(L.sim)}</section>
   ${videoBlock(id)}
+  ${lessonGames(id)}
   <section class="sec" id="s3"><h2>✍ Ví dụ có hướng dẫn</h2><p style="color:var(--mute)">Tự suy nghĩ trước, sau đó bấm <b>Gợi ý</b>, cuối cùng mới xem <b>Lời giải</b>.</p>
     ${L.ex.map((e, k) => `<div class="ex"><div class="ex-q"><b>Ví dụ ${k + 1}.</b> ${e.q}${e.en ? `<div class="en2">${e.en[0]}</div>` : ''}</div><div class="ex-btns"><button class="btn sm ghost" data-t="h">💡 Gợi ý</button><button class="btn sm" data-t="s">✔ Lời giải</button></div><div class="ex-body" data-b="h"><h4>Gợi ý</h4>${e.hint}${e.en ? `<div class="en2"><b>Hint:</b> ${e.en[1]}</div>` : ''}</div><div class="ex-body" data-b="s"><h4>Lời giải</h4>${e.sol}${e.en ? `<div class="en2"><b>Solution:</b> ${e.en[2]}</div>` : ''}</div></div>`).join('')}</section>
   <section class="sec" id="s4"><h2>❓ Kiểm tra nhanh (5 câu)</h2><div id="quizbox"></div></section>
@@ -322,7 +328,11 @@ function pageLab(k) {
 }
 function pageGames(k) {
   if (k && GAMES[k]) { const g = GAMES[k]; render(`<div class="crumb"><a href="#/games">Trò chơi</a> › ${g.title}</div><h1>${g.icon} ${g.title}</h1>${gameEn(k)}<div class="card gm-area" id="gm"></div>`); g.build($('#gm')); return; }
-  render(`<h1>🎮 Trò chơi vật lí</h1><div class="grid g3">${Object.entries(GAMES).map(([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}<span class="chip">Kỉ lục: ${Store.d.games[k] ?? '–'}</span></a>`).join('')}</div>`);
+  const gcard = ([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.lesson ? `Bài ${g.lesson.split('.')[1]}: ` : ''}${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}<span class="chip">${g.lesson ? `⭐ ${Store.d.games[k] || 0}/${g.levels.length * 3}` : `Kỉ lục: ${Store.d.games[k] ?? '–'}`}</span></a>`;
+  const E = Object.entries(GAMES);
+  render(`<h1>🎮 Trò chơi vật lí</h1><p style="color:var(--mute)">Mỗi bài có một game mô phỏng nhiều màn chơi. Hoàn thành màn trước để mở màn sau; càng ít lần thử càng nhiều sao.</p>
+  ${CH.filter(c => c.kind !== 'cd').map(c => { const gs = E.filter(([k, g]) => g.lesson && g.lesson.split('.')[0] === String(c.id)); return gs.length ? `<div class="sec-title"><h2>${cname(c)}. ${c.title}</h2></div><div class="grid g3">${gs.map(gcard).join('')}</div>` : ''; }).join('')}
+  <div class="sec-title"><h2>🎲 Trò chơi tổng hợp</h2></div><div class="grid g3">${E.filter(([k, g]) => !g.lesson).map(gcard).join('')}</div>`);
 }
 
 /* ---------- Kết quả ---------- */
