@@ -201,7 +201,7 @@ function pagePisaHs() {
 const pisaOf = ch => /^pisa:/.test(String(ch)) ? PISA.find(x => x.id === String(ch).slice(5)) : null;
 const pisaFmt1 = v => String(Math.round(v * 10) / 10).replace('.', ',');
 function pisaRowCols(r) {
-  const t = pisaOf(r.ch), e = new Array(13).fill('');
+  const t = pisaOf(r.ch), e = new Array(15).fill('');
   if (!t || !r.ip || r.ip.length !== t.items.length) return e;
   const o = e.slice(); r.ip.forEach((v, i) => { o[i] = String(v).replace('.', ','); });
   const s = pisaTCpts(t, r.ip), m = pisaTCmax(t); s.forEach((v, k) => { o[7 + k] = m[k] ? pisaFmt1(v / m[k] * 100) : ''; });
