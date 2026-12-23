@@ -105,22 +105,34 @@ function readCode(code) {
   try { const [a, h] = code.trim().split('.'); const body = unb64(a), o = JSON.parse(body); o.ok = hash8(body) === h; return o; } catch (e) { return null; }
 }
 const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfdotTXQrXgz9aZS_uipB78kep3RcmbibIPTVt4hMYVYd8OLA/viewform?usp=pp_url&entry.730519287=';
-/* Mã rút gọn cho biểu mẫu: chỉ lấy các bài gần nhất sao cho đường liên kết không quá dài */
-function formParts() {
-  const parts = []; let cur = [];
-  Store.d.tests.filter(t => !t.sub).forEach(t => { const nx = cur.concat([t]); if (cur.length && encodeURIComponent(makeCode(nx)).length > 6000) { parts.push(cur); cur = [t]; } else cur = nx; });
-  if (cur.length) parts.push(cur); return parts;
+/* Google Forms báo "Bad Request – Error 400" khi đường liên kết quá dài (đo được: ~8 000 kí tự là lỗi;
+   trình duyệt đã đăng nhập Google còn gửi kèm cookie nên ngưỡng thực tế thấp hơn). Vì vậy:
+   mã ngắn (≤ FORM_LIM) → điền sẵn vào biểu mẫu; mã dài → tự sao chép mã, mở biểu mẫu trống, học sinh dán rồi bấm Gửi. */
+const FORM_LIM = 1800;
+function copyNow(txt) {
+  let ok = false;
+  try { const ta = document.createElement('textarea'); ta.value = txt; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0'; document.body.appendChild(ta); ta.select(); ok = document.execCommand('copy'); ta.remove(); } catch (e) { }
+  try { navigator.clipboard.writeText(txt).catch(() => { }); } catch (e) { }
+  return ok;
 }
 function formBtns() {
-  const parts = formParts(), n = Store.d.tests.length, done = Store.d.tests.filter(t => t.sub).length;
+  const n = Store.d.tests.length, todo = Store.d.tests.filter(t => !t.sub), done = n - todo.length;
   if (!n) return '';
-  const list = parts.map((pt, i) => `<a class="btn" target="_blank" rel="noopener" data-ats="${pt.map(t => t.at).join(',')}" style="margin:0 6px 6px 0" href="${FORM_URL}${encodeURIComponent(makeCode(pt))}">📤 Nộp ${parts.length > 1 ? 'phần ' + (i + 1) + '/' + parts.length : 'kết quả'} (${pt.length} bài)</a>`).join('');
-  const st = parts.length ? `Còn <b>${n - done}</b> bài chưa nộp${parts.length > 1 ? ', chia thành ' + parts.length + ' phần: bấm lần lượt từng nút, mỗi lần nhớ bấm <b>Gửi</b> ở biểu mẫu' : ''}.` : `✅ Em đã mở biểu mẫu nộp cho tất cả ${n} bài. Nếu chưa bấm <b>Gửi</b> ở biểu mẫu, em bấm nút dưới để nộp lại.`;
-  return `<div id="formbtns"><p>${st}</p><p>${list}${done ? '<button class="btn ghost sm" id="resub">Nộp lại tất cả các bài</button>' : ''}</p></div>`;
+  const resub = done ? '<button class="btn ghost sm" id="resub">Nộp lại tất cả các bài</button>' : '';
+  if (!todo.length) return `<div id="formbtns"><p>✅ Em đã mở biểu mẫu nộp cho tất cả ${n} bài. Nếu chưa bấm <b>Gửi</b> ở biểu mẫu, em bấm nút dưới để nộp lại.</p><p>${resub}</p></div>`;
+  const enc = encodeURIComponent(makeCode(todo)), ats = todo.map(t => t.at).join(',');
+  if (enc.length <= FORM_LIM) return `<div id="formbtns"><p>Còn <b>${todo.length}</b> bài chưa nộp.</p><p><a class="btn" target="_blank" rel="noopener" data-ats="${ats}" style="margin:0 6px 6px 0" href="${FORM_URL}${enc}">📤 Nộp kết quả (${todo.length} bài)</a>${resub}</p></div>`;
+  return `<div id="formbtns"><p>Còn <b>${todo.length}</b> bài chưa nộp. Mã kết quả của em dài (có bài làm câu mở) nên không điền sẵn vào biểu mẫu được. Em làm 3 bước:</p><ol><li>Bấm nút <b>“Sao chép mã và mở biểu mẫu”</b>: mã được sao chép tự động, biểu mẫu mở ra.</li><li>Ở biểu mẫu, bấm vào ô <b>Mã kết quả</b> rồi <b>Dán</b> (điện thoại: giữ ngón tay trên ô → Dán; máy tính: Ctrl+V).</li><li>Bấm <b>Gửi</b> ở cuối biểu mẫu.</li></ol><p><a class="btn" target="_blank" rel="noopener" data-ats="${ats}" data-copy="1" style="margin:0 6px 6px 0" href="${FORM_URL}">📋 Sao chép mã và mở biểu mẫu (${todo.length} bài)</a>${resub}</p><p id="fcmsg" style="color:var(--ok)"></p></div>`;
 }
 document.addEventListener('click', e => {
   const a = e.target.closest('a[data-ats]');
-  if (a) { const ats = a.dataset.ats.split(','); Store.d.tests.forEach(t => { if (ats.includes(String(t.at))) t.sub = 1; }); Store.save(); setTimeout(() => { const b = $('#formbtns'); if (b) b.outerHTML = formBtns(); }, 400); return; }
+  if (a) {
+    const ats = a.dataset.ats.split(',');
+    if (a.dataset.copy) { const code = makeCode(Store.d.tests.filter(t => ats.includes(String(t.at)))); copyNow(code); }
+    Store.d.tests.forEach(t => { if (ats.includes(String(t.at))) t.sub = 1; }); Store.save();
+    setTimeout(() => { const b = $('#formbtns'); if (b) b.outerHTML = formBtns(); const m = $('#fcmsg') || $('#formbtns p'); if (a.dataset.copy && m) m.insertAdjacentHTML('afterend', '<p style="color:var(--ok)">📋 Đã sao chép mã. Nếu biểu mẫu không dán được, em bấm “Sao chép mã” ở ô bên dưới rồi dán lại.</p>'); }, 400);
+    return;
+  }
   if (e.target.id === 'resub') { Store.d.tests.forEach(t => { delete t.sub; }); Store.save(); const b = $('#formbtns'); if (b) b.outerHTML = formBtns(); }
 });
 function codeBox() {
