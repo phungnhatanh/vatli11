@@ -331,7 +331,7 @@ function pageGames(k) {
   const gcard = ([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.lesson ? `Bài ${g.lesson.split('.')[1]}: ` : ''}${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}<span class="chip">${g.lesson ? `⭐ ${Store.d.games[k] || 0}/${g.levels.length * 3}` : `Kỉ lục: ${Store.d.games[k] ?? '–'}`}</span></a>`;
   const E = Object.entries(GAMES);
   render(`<h1>🎮 Trò chơi vật lí</h1><p style="color:var(--mute)">Mỗi bài có một game mô phỏng nhiều màn chơi. Hoàn thành màn trước để mở màn sau; càng ít lần thử càng nhiều sao.</p>
-  ${CH.filter(c => c.kind !== 'cd').map(c => { const gs = E.filter(([k, g]) => g.lesson && g.lesson.split('.')[0] === String(c.id)); return gs.length ? `<div class="sec-title"><h2>${cname(c)}. ${c.title}</h2></div><div class="grid g3">${gs.map(gcard).join('')}</div>` : ''; }).join('')}
+  ${CH.map(c => { const gs = E.filter(([k, g]) => g.lesson && g.lesson.split('.')[0] === String(c.id)); return gs.length ? `<div class="sec-title"><h2>${cname(c)}. ${c.title}</h2></div><div class="grid g3">${gs.map(gcard).join('')}</div>` : ''; }).join('')}
   <div class="sec-title"><h2>🎲 Trò chơi tổng hợp</h2></div><div class="grid g3">${E.filter(([k, g]) => !g.lesson).map(gcard).join('')}</div>`);
 }
 
