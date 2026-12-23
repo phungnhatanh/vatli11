@@ -23,6 +23,7 @@ function gate(html, closable) {
   if (closable) g.onclick = e => { if (e.target === g || e.target.dataset.n !== undefined) g.remove(); }; else g.onclick = null;
   return g;
 }
+const isThi = () => /^#\/?thi/.test(location.hash);
 const closeGate = () => { const g = document.getElementById('gate'); if (g) g.remove(); };
 const gmsg = (t, ok) => { const m = document.getElementById('gmsg'); if (m) { m.style.color = ok ? 'var(--ok)' : 'var(--bad)'; m.textContent = t; } };
 const ERR = {
@@ -236,6 +237,8 @@ if (String(FIREBASE_CONFIG.apiKey).startsWith('DIEN')) {
   gate(`${head}<p style="text-align:center;color:var(--mute)">Đang mở app…</p>`);
   onAuthStateChanged(auth, user => {
     if (user) enter(user);
-    else { me = null; stu = null; teacher = false; pending.clear(); Store.k = 'vl11_khach'; Store.load(); const b = document.getElementById('acctBtn'); if (b) b.remove(); viewLogin(); }
+    else { me = null; stu = null; teacher = false; pending.clear(); Store.k = 'vl11_khach'; Store.load(); const b = document.getElementById('acctBtn'); if (b) b.remove(); if (isThi()) closeGate(); else viewLogin(); }
   });
+  // Đấu trường (trò chơi thi đua) mở được không cần đăng nhập; rời Đấu trường thì hiện lại khung đăng nhập
+  window.addEventListener('hashchange', () => { if (auth && !me) { if (isThi()) closeGate(); else if (!document.getElementById('gate')) viewLogin(); } });
 }

@@ -24,11 +24,11 @@ function render(html) { app.innerHTML = html; window.scrollTo(0, 0); }
 function route() {
   clearInterval(timerHandle);
   const raw = location.hash.replace(/^#/, ''); let h = raw.startsWith('/') ? raw.slice(1) : raw.replace(/-/g, '/').replace(/_/g, '.'); if (h === 'home') h = ''; const [p, a] = h.split('/');
-  $$('#nav a').forEach(x => x.classList.toggle('on', x.dataset.r === (p || 'home') || (p === 'lesson' && x.dataset.r === 'home') || (p === 'ch' && x.dataset.r === 'home') || (p === 'test' && x.dataset.r === 'home') || (p === 'exam' && x.dataset.r === 'exams') || ((p === 'pisacd' || p === 'pisat' || p === 'pisahs') && x.dataset.r === 'pisa')));
+  $$('#nav a').forEach(x => x.classList.toggle('on', x.dataset.r === (p || 'home') || (p === 'lesson' && x.dataset.r === 'home') || (p === 'ch' && x.dataset.r === 'home') || (p === 'test' && x.dataset.r === 'home') || (p === 'exam' && x.dataset.r === 'exams') || (p === 'thi' && x.dataset.r === 'games') || ((p === 'pisacd' || p === 'pisat' || p === 'pisahs') && x.dataset.r === 'pisa')));
   try {
     if (!p) pageHome(); else if (p === 'ch') pageChapter(+a); else if (p === 'lesson') pageLesson(a); else if (p === 'test') pageTest(+a); else if (p === 'exams') pageExams(); else if (p === 'exam') pageExam(a);
     else if (p === 'pisa') pagePisa(); else if (p === 'pisacd') pagePisaCd(); else if (p === 'pisat') pagePisaTest(a); else if (p === 'pisahs') pagePisaHs();
-    else if (p === 'lab') pageLab(a); else if (p === 'games') pageGames(a); else if (p === 'progress') pageProgress(); else if (p === 'teacher') pageTeacher(); else pageHome();
+    else if (p === 'lab') pageLab(a); else if (p === 'games') pageGames(a); else if (p === 'thi') pageThi(); else if (p === 'progress') pageProgress(); else if (p === 'teacher') pageTeacher(); else pageHome();
   } catch (e) { console.error(e); render(`<div class="card"><h2>Có lỗi xảy ra</h2><pre>${e.message}</pre><a class="btn" href="#/">Về trang chủ</a></div>`); window.__err = e.message; }
 }
 
@@ -342,7 +342,9 @@ function pageGames(k) {
   if (k && GAMES[k]) { const g = GAMES[k]; render(`<div class="crumb"><a href="#/games">Trò chơi</a> › ${g.title}</div><h1>${g.icon} ${g.title}</h1>${gameEn(k)}<div class="card gm-area" id="gm"></div>`); g.build($('#gm')); return; }
   const gcard = ([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.lesson ? `Bài ${g.lesson.split('.')[1]}: ` : ''}${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}<span class="chip">${g.lesson ? `⭐ ${Store.d.games[k] || 0}/${g.levels.length * 3}` : `Kỉ lục: ${Store.d.games[k] ?? '–'}`}</span></a>`;
   const E = Object.entries(GAMES);
-  render(`<h1>🎮 Trò chơi vật lí</h1><p style="color:var(--mute)">Mỗi bài có một game mô phỏng nhiều màn chơi. Hoàn thành màn trước để mở màn sau; càng ít lần thử càng nhiều sao.</p>
+  render(`<h1>🎮 Trò chơi vật lí</h1>
+  <a class="card th-banner" href="#/thi"><span class="ic">🏆</span><span><b>Đấu trường – thi đua trên điện thoại</b><br><span style="color:var(--mute)">Ôn PISA cho giáo viên · Thi cá nhân học sinh · Leo núi tri thức 4 đội. Tính giờ, điểm tốc độ, bảng xếp hạng, vào phòng bằng mã PIN.</span></span><span class="btn sm">Vào →</span></a>
+  <p style="color:var(--mute)">Mỗi bài có một game mô phỏng nhiều màn chơi. Hoàn thành màn trước để mở màn sau; càng ít lần thử càng nhiều sao.</p>
   ${CH.map(c => { const gs = E.filter(([k, g]) => g.lesson && g.lesson.split('.')[0] === String(c.id)); return gs.length ? `<div class="sec-title"><h2>${cname(c)}. ${c.title}</h2></div><div class="grid g3">${gs.map(gcard).join('')}</div>` : ''; }).join('')}
   <div class="sec-title"><h2>🎲 Trò chơi tổng hợp</h2></div><div class="grid g3">${E.filter(([k, g]) => !g.lesson).map(gcard).join('')}</div>`);
 }

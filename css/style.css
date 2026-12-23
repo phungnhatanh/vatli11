@@ -226,3 +226,5 @@ body:has(.modal.gate){overflow:hidden}
 .gk-tip{margin-top:12px;padding:10px 14px;border-radius:12px;border:1px dashed var(--line)}.gk-tip summary{cursor:pointer;font-weight:700}
 .gk-lesson{display:flex;align-items:center;gap:14px;padding:12px 14px;margin:8px 0;border-radius:14px;border:1px solid var(--line);color:var(--ink);background:var(--bg)}
 .gk-lesson:hover{transform:translateY(-2px)}.gk-lesson .ic{font-size:34px}.gk-lesson>span:nth-child(2){flex:1}
+
+.th-banner{display:flex;gap:14px;align-items:center;margin:6px 0 16px;color:var(--ink);border:2px solid var(--brand)}.th-banner .ic{font-size:40px}.th-banner>span:nth-child(2){flex:1}
