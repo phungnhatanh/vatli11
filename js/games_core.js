@@ -15,6 +15,7 @@ for (let b = 1; b <= 6; b++) LECT[`122.${b}`] = `bai_giang/K12_Chuong2_Bai${b}_s
 /* Chuyên đề Vật lí 12: mã bài '131.x' */
 for (let b = 1; b <= 4; b++) LECT[`131.${b}`] = `bai_giang/K12_ChuyenDe1_Bai${b}_song_ngu.pptx`;
 for (let b = 1; b <= 4; b++) LECT[`132.${b}`] = `bai_giang/K12_ChuyenDe2_Bai${b}_song_ngu.pptx`;
+for (let b = 1; b <= 4; b++) LECT[`133.${b}`] = `bai_giang/K12_ChuyenDe3_Bai${b}_song_ngu.pptx`;
 const GK = {
   F: '"Be Vietnam Pro",system-ui,sans-serif',
   fmt(x, d = 2) { if (!isFinite(x)) return '–'; return String(Number((+x).toFixed(d))).replace('-', '−').replace('.', ','); },

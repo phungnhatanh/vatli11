@@ -411,6 +411,46 @@
       { vi: 'B chênh 0,010 T giữa hai đầu. Tần số chênh?', en: 'Gradient difference.', t: '42,6 · 0,010', u: ['Δf', 0, 1000, 2, 'kHz'], sol: [426], tol: 0 }
     ], draw: waveDraw('🧲') });
 
-  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37', 'h41', 'h42', 'h43', 'h44', 'h45', 'hc11', 'hc12', 'hc13', 'hc14', 'hc21', 'hc22', 'hc23', 'hc24'];
+  /* ===== Chuyên đề III – Vật lí lượng tử (hc31…hc34, bài 133.1 … 133.4) ===== */
+  calc('hc31', { lesson: '133.1', icon: '💡', title: 'Săn quang electron', desc: 'Photon, công thoát, giới hạn quang điện.', en: ['Photoelectron hunter', 'Photons, work function and threshold.'], act: '🔦 Chiếu sáng / Shine', dur: 1.4,
+    tip: '<p>ε = hc/λ, lấy hc = 1242 eV·nm; hf = A + động năng cực đại.</p>',
+    levels: [
+      { vi: 'Photon λ = 414 nm có năng lượng?', en: 'Photon energy.', t: '1242 / 414', u: ['ε', 0, 10, .1, 'eV'], sol: [3], tol: .001 },
+      { vi: 'Công thoát A = 4,14 eV. Giới hạn quang điện?', en: 'Threshold wavelength.', t: '1242 / 4,14', u: ['λ₀', 0, 600, 10, 'nm'], sol: [300], tol: 0 },
+      { vi: 'ε = 3,0 eV, A = 2,3 eV. Động năng cực đại?', en: 'Maximum KE.', t: '3,0 − 2,3', u: ['Wđ', 0, 5, .1, 'eV'], sol: [.7], tol: .001 },
+      { vi: 'Động năng cực đại 1,5 eV. Hiệu điện thế hãm?', en: 'Stopping potential.', t: 'eUₕ = 1,5 eV', u: ['Uₕ', 0, 5, .1, 'V'], sol: [1.5], tol: .001 },
+      { vi: 'Dòng bão hoà 2 μA. Tăng cường độ chùm sáng 4 lần, dòng là?', en: 'Saturation current.', t: '2 μA · 4', u: ['I', 0, 20, 1, 'μA'], sol: [8], tol: 0 }
+    ], draw: waveDraw('💡') });
+
+  calc('hc32', { lesson: '133.2', icon: '🌀', title: 'Sóng của hạt', desc: 'Bước sóng de Broglie.', en: ['Matter waves', 'The de Broglie wavelength.'], act: '🎯 Bắn hạt / Fire', dur: 1.4,
+    tip: '<p>λ = h/(mv). Qua hiệu điện thế U thì λ tỉ lệ nghịch với căn bậc hai của U.</p>',
+    levels: [
+      { vi: 'h = 6,6·10⁻³⁴, p = 3,3·10⁻²⁴ (SI). λ = ? (×10⁻¹⁰ m)', en: 'λ in 10⁻¹⁰ m.', t: 'λ = h / p', u: ['λ', 0, 10, .5, '·10⁻¹⁰ m'], sol: [2], tol: .001 },
+      { vi: 'Tốc độ electron tăng 2 lần, λ ban đầu 6 nm. λ mới?', en: 'Speed doubled.', t: 'λ ~ 1/v', u: ['λ', 0, 20, .5, 'nm'], sol: [3], tol: .001 },
+      { vi: 'U tăng từ 1 kV lên 4 kV, λ ban đầu 40 pm. λ mới?', en: 'Voltage x4.', t: 'λ ~ 1/√U', u: ['λ', 0, 80, 2, 'pm'], sol: [20], tol: 0 },
+      { vi: 'Electron tăng tốc qua 5000 V. Động năng?', en: 'Kinetic energy.', t: 'Wđ = eU', u: ['Wđ', 0, 10, .5, 'keV'], sol: [5], tol: .001 },
+      { vi: 'Proton và hạt α cùng tốc độ (mα = 4mp). λp gấp mấy lần λα?', en: 'Ratio.', t: 'λ ~ 1/m', u: ['k', 0, 8, 1, 'lần'], sol: [4], tol: 0 }
+    ], draw: waveDraw('🌀') });
+
+  calc('hc33', { lesson: '133.3', icon: '🌈', title: 'Bậc thang năng lượng', desc: 'Chuyển mức và quang phổ vạch.', en: ['Energy ladder', 'Transitions and line spectra.'], act: '⬇ Chuyển mức / Jump', dur: 1.4,
+    tip: '<p>Hydrogen: E₁ = −13,6; E₂ = −3,4; E₃ = −1,51; E₄ = −0,85 (eV).</p>',
+    levels: [
+      { vi: 'Electron rơi từ n = 2 về n = 1. Photon?', en: '2 → 1', t: '13,6 − 3,4', u: ['ε', 0, 15, .1, 'eV'], sol: [10.2], tol: .001 },
+      { vi: 'Từ n = 3 về n = 2. Photon?', en: '3 → 2', t: '3,40 − 1,51', u: ['ε', 0, 5, .01, 'eV'], sol: [1.89], tol: .001 },
+      { vi: 'Ion hoá từ trạng thái n = 2 cần?', en: 'Ionise from n = 2.', t: '0 − (−3,4)', u: ['E', 0, 15, .1, 'eV'], sol: [3.4], tol: .001 },
+      { vi: 'Nhiều nguyên tử ở n = 4 trở về. Số vạch nhiều nhất?', en: 'Number of lines.', t: '4 · 3 / 2', u: ['N', 0, 12, 1, 'vạch'], sol: [6], tol: 0 },
+      { vi: 'ΔE = 2,07 eV. Bước sóng?', en: 'Wavelength.', t: '1242 / 2,07', u: ['λ', 0, 800, 10, 'nm'], sol: [600], tol: 0 }
+    ], draw: waveDraw('🌈') });
+
+  sorter('hc34', { lesson: '133.4', icon: '🧱', title: 'Phân loại vật liệu', desc: 'Kim loại, bán dẫn, điện môi.',
+    en: ['Band sorter', 'Metals, semiconductors and insulators.'],
+    tip: '<p>Vùng cấm: kim loại không có, bán dẫn hẹp, điện môi rộng.</p>',
+    levels: [
+      { vi: 'Vật liệu thuộc loại nào?', en: 'Which kind?', cats: ['Kim loại', 'Bán dẫn', 'Điện môi'], items: [['Đồng', 0], ['Silicon', 1], ['Thuỷ tinh', 2], ['Germanium', 1], ['Nhôm', 0], ['Kim cương', 2]] },
+      { vi: 'Đặc điểm của <b>kim loại</b> hay <b>bán dẫn</b>?', en: 'Metal or semiconductor?', cats: ['Kim loại', 'Bán dẫn'], items: [['Nóng lên thì điện trở tăng', 0], ['Nóng lên thì điện trở giảm', 1], ['Có vùng cấm hẹp', 1], ['Luôn có sẵn electron dẫn', 0], ['Dẫn bằng electron và lỗ trống', 1]] },
+      { vi: 'Số hạt tải <b>tăng rõ</b> hay <b>gần như không đổi</b>?', en: 'More carriers?', cats: ['Tăng rõ', 'Gần không đổi'], items: [['Chiếu sáng quang điện trở', 0], ['Đun nóng dây đồng', 1], ['Đun nóng nhiệt điện trở bán dẫn', 0], ['Chiếu đèn vào dây nhôm', 1]] }
+    ] });
+
+  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37', 'h41', 'h42', 'h43', 'h44', 'h45', 'hc11', 'hc12', 'hc13', 'hc14', 'hc21', 'hc22', 'hc23', 'hc24', 'hc31', 'hc32', 'hc33', 'hc34'];
   window.K12_SELFTEST = () => window.K12_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();

@@ -11221,6 +11221,1408 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 133,
+"grade": 12,
+"kind": "cd",
+"rn": "III",
+"color": "#7c3aed",
+"icon": "⚛️",
+"title": "Vật lí lượng tử",
+"en": "Quantum physics",
+"desc": "Quang điện, lưỡng tính sóng hạt, quang phổ vạch, vùng năng lượng.",
+"lessons": [
+{
+"id": "133.1",
+"title": "Hiệu ứng quang điện và năng lượng của photon",
+"sim": null,
+"phet": [
+[
+"Phổ bức xạ vật đen · Blackbody spectrum",
+"blackbody-spectrum",
+"Nơi giả thuyết lượng tử của Planck ra đời: đổi nhiệt độ, xem phổ."
+],
+[
+"Phân tử và ánh sáng · Molecules and light",
+"molecules-and-light",
+"Photon năng lượng khác nhau gây tác dụng khác nhau."
+]
+],
+"en": {
+"title": "The photoelectric effect and photon energy",
+"sum": "A photon of energy hf gives all its energy to one electron. Electrons leave only if hf is at least the work function.",
+"vocab": [
+[
+"hiệu ứng quang điện",
+"photoelectric effect"
+],
+[
+"quang electron",
+"photoelectron"
+],
+[
+"photon",
+"photon"
+],
+[
+"lượng tử",
+"quantum"
+],
+[
+"hằng số Planck",
+"Planck constant"
+],
+[
+"công thoát",
+"work function"
+],
+[
+"giới hạn quang điện",
+"threshold wavelength"
+],
+[
+"tần số ngưỡng",
+"threshold frequency"
+],
+[
+"hiệu điện thế hãm",
+"stopping potential"
+],
+[
+"dòng quang điện bão hoà",
+"saturation current"
+],
+[
+"tế bào quang điện",
+"photocell"
+],
+[
+"động năng cực đại",
+"maximum kinetic energy"
+],
+[
+"cường độ chùm sáng",
+"light intensity"
+],
+[
+"electronvôn",
+"electronvolt"
+]
+]
+},
+"goal": "Ba định luật quang điện, photon và công thức Einstein.",
+"html": "<div class=\"prose\"><h3>1. Hiện tượng</h3><p>Bức xạ thích hợp làm bật electron khỏi kim loại.</p><h3>2. Photon</h3><p>ε = hf; công thoát A; giới hạn λ₀ = hc/A.</p><h3>3. Einstein</h3><p>hf = A + mv²/2.</p></div>",
+"ex": [
+{
+"q": "Tính năng lượng photon của bức xạ λ = 0,12 μm theo J và eV.",
+"en": [
+"Photon energy for 0.12 μm?",
+"",
+""
+],
+"sol": "<p>ε=<span class=\"fr\"><span>hc</span><span>λ</span></span>=<span class=\"fr\"><span>19,88×10<sup>−26</sup></span><span>0,12×10<sup>−6</sup></span></span>≈1,66×10<sup>−18</sup> J</p><p>Đổi: ε ≈ 10,4 eV.</p><p><b>Đáp số:</b> 1,66·10⁻¹⁸ J ≈ 10,4 eV</p>",
+"hint": "Dùng ε = hc/λ."
+},
+{
+"q": "Kẽm có giới hạn quang điện 0,35 μm. Tính công thoát.",
+"en": [
+"Zinc: threshold 0.35 μm. Work function?",
+"",
+""
+],
+"sol": "<p>A=<span class=\"fr\"><span>19,88×10<sup>−26</sup></span><span>0,35×10<sup>−6</sup></span></span>≈5,68×10<sup>−19</sup> J</p><p>A ≈ 3,55 eV.</p><p><b>Đáp số:</b> A ≈ 3,55 eV</p>",
+"hint": "A = hc/λ₀."
+},
+{
+"q": "Chiếu ánh sáng λ = 0,40 μm vào natri (λ₀ = 0,50 μm). Electron có bật ra không? Động năng cực đại?",
+"en": [
+"0.40 μm light on sodium (threshold 0.50 μm). Maximum kinetic energy?",
+"",
+""
+],
+"sol": "<p>λ < λ₀ nên có quang electron.</p><p>ε = 3,11 eV; A = 2,48 eV.</p><p>Động năng cực đại = 3,11 − 2,48 ≈ 0,62 eV.</p><p><b>Đáp số:</b> ≈ 0,62 eV ≈ 9,9·10⁻²⁰ J</p>",
+"hint": "So sánh λ với λ₀ trước."
+},
+{
+"q": "Hiệu điện thế hãm là 0,80 V. Tính tốc độ ban đầu cực đại của quang electron (m = 9,1·10⁻³¹ kg).",
+"en": [
+"Stopping potential 0.80 V. Maximum speed?",
+"",
+""
+],
+"sol": "<p>Định lí động năng: mv²/2 = eU.</p><p>v=√<span class=\"ov\"><span class=\"fr\"><span>2×1,6×10<sup>−19</sup>×0,8</span><span>9,1×10<sup>−31</sup></span></span></span>≈5,3×10<sup>5</sup> m/s</p><p><b>Đáp số:</b> v ≈ 5,3·10⁵ m/s</p>",
+"hint": "Định lí động năng."
+},
+{
+"q": "Nguồn phát công suất 1 W ánh sáng λ = 500 nm. Mỗi giây phát bao nhiêu photon?",
+"en": [
+"1 W at 500 nm. Photons per second?",
+"",
+""
+],
+"sol": "<p>ε=<span class=\"fr\"><span>19,88×10<sup>−26</sup></span><span>5×10<sup>−7</sup></span></span>≈3,98×10<sup>−19</sup> J</p><p>N=<span class=\"fr\"><span>P</span><span>ε</span></span>=<span class=\"fr\"><span>1</span><span>3,98×10<sup>−19</sup></span></span>≈2,5×10<sup>18</sup> photon</p><p><b>Đáp số:</b> ≈ 2,5·10¹⁸ photon/s</p>",
+"hint": "Số photon bằng công suất chia năng lượng một photon."
+}
+],
+"quiz": [
+{
+"q": "Hiệu ứng quang điện là hiện tượng",
+"o": [
+"ánh sáng làm bật electron khỏi kim loại",
+"kim loại nóng phát sáng",
+"ánh sáng bị khúc xạ",
+"dòng điện làm đèn sáng"
+],
+"a": 0,
+"e": "Định nghĩa.",
+"en": [
+"The photoelectric effect is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ánh sáng nào có photon năng lượng lớn nhất?",
+"o": [
+"đỏ",
+"vàng",
+"tím",
+"lục"
+],
+"a": 2,
+"e": "Tần số lớn nhất.",
+"en": [
+"Which photon has most energy?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quang điện xảy ra khi bước sóng kích thích",
+"o": [
+"lớn hơn λ₀",
+"nhỏ hơn hoặc bằng λ₀",
+"bất kì nếu chiếu đủ lâu",
+"bằng 2λ₀"
+],
+"a": 1,
+"e": "Định luật 1.",
+"en": [
+"Emission occurs when λ is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chiếu ánh sáng đỏ rất mạnh vào tấm kẽm (λ₀ = 0,35 μm) thì",
+"o": [
+"electron bật ra rất nhiều",
+"electron bật ra sau vài phút",
+"không có quang electron",
+"tấm kẽm tích điện âm thêm"
+],
+"a": 2,
+"e": "λ > λ₀.",
+"en": [
+"Intense red light on zinc",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 eV bằng",
+"o": [
+"1,6·10¹⁹ J",
+"1,6·10⁻¹⁹ J",
+"6,6·10⁻³⁴ J",
+"9,1·10⁻³¹ J"
+],
+"a": 1,
+"e": "Công của lực điện.",
+"en": [
+"One electronvolt is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 1
+},
+{
+"id": "133.2",
+"title": "Lưỡng tính sóng hạt",
+"sim": null,
+"phet": [
+[
+"Giao thoa sóng lượng tử · Quantum wave interference",
+"quantum-wave-interference",
+"Bắn từng hạt qua hai khe và xem vân giao thoa hình thành dần."
+],
+[
+"Mở đầu về sóng · Waves intro",
+"waves-intro",
+"Ôn lại nhiễu xạ, giao thoa của sóng."
+]
+],
+"en": {
+"title": "Wave–particle duality",
+"sum": "Radiation and matter both show wave and particle behaviour. A particle of momentum p has wavelength h/p, as electron diffraction shows.",
+"vocab": [
+[
+"lưỡng tính sóng hạt",
+"wave–particle duality"
+],
+[
+"nhiễu xạ",
+"diffraction"
+],
+[
+"giao thoa",
+"interference"
+],
+[
+"tính chất hạt",
+"particle nature"
+],
+[
+"tính chất sóng",
+"wave nature"
+],
+[
+"động lượng",
+"momentum"
+],
+[
+"bước sóng de Broglie",
+"de Broglie wavelength"
+],
+[
+"chùm electron",
+"electron beam"
+],
+[
+"tinh thể",
+"crystal"
+],
+[
+"than chì",
+"graphite"
+],
+[
+"màn huỳnh quang",
+"fluorescent screen"
+],
+[
+"hiệu điện thế tăng tốc",
+"accelerating voltage"
+],
+[
+"vòng nhiễu xạ",
+"diffraction ring"
+],
+[
+"kính hiển vi điện tử",
+"electron microscope"
+]
+]
+},
+"goal": "Lưỡng tính sóng hạt, bước sóng de Broglie, nhiễu xạ electron.",
+"html": "<div class=\"prose\"><h3>1. Ánh sáng</h3><p>Vừa là sóng vừa là hạt.</p><h3>2. De Broglie</h3><p>λ = h/p cho mọi hạt.</p><h3>3. Kiểm chứng</h3><p>Nhiễu xạ electron trên tinh thể.</p></div>",
+"ex": [
+{
+"q": "Electron có tốc độ 25 000 m/s. Tính bước sóng de Broglie (m = 9,1·10⁻³¹ kg).",
+"en": [
+"Electron at 25 000 m/s. Wavelength?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>h</span><span>mv</span></span>=<span class=\"fr\"><span>6,626×10<sup>−34</sup></span><span>9,1×10<sup>−31</sup>×2,5×10<sup>4</sup></span></span>≈2,9×10<sup>−8</sup> m</p><p><b>Đáp số:</b> λ ≈ 29 nm</p>",
+"hint": "λ = h/(mv)."
+},
+{
+"q": "Electron được tăng tốc từ trạng thái nghỉ bởi 5 kV. Tính tốc độ.",
+"en": [
+"Electron accelerated through 5 kV. Speed?",
+"",
+""
+],
+"sol": "<p>mv²/2 = eU = 8·10⁻¹⁶ J.</p><p>v=√<span class=\"ov\"><span class=\"fr\"><span>2×8×10<sup>−16</sup></span><span>9,1×10<sup>−31</sup></span></span></span>≈4,19×10<sup>7</sup> m/s</p><p><b>Đáp số:</b> v ≈ 4,19·10⁷ m/s</p>",
+"hint": "eU bằng động năng."
+},
+{
+"q": "Tính bước sóng de Broglie của electron ở ví dụ 2.",
+"en": [
+"Its wavelength?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>6,626×10<sup>−34</sup></span><span>9,1×10<sup>−31</sup>×4,19×10<sup>7</sup></span></span>≈1,74×10<sup>−11</sup> m</p><p><b>Đáp số:</b> λ ≈ 1,74·10⁻¹¹ m</p>",
+"hint": "Dùng kết quả ví dụ 2."
+},
+{
+"q": "Một con báo 50 kg chạy với tốc độ 72 km/h. Tính bước sóng de Broglie.",
+"en": [
+"A 50 kg cheetah at 72 km/h. Wavelength?",
+"",
+""
+],
+"sol": "<p>v = 20 m/s; p = 1000 kg·m/s.</p><p>λ=<span class=\"fr\"><span>6,626×10<sup>−34</sup></span><span>1000</span></span>≈6,6×10<sup>−37</sup> m</p><p><b>Đáp số:</b> ≈ 6,6·10⁻³⁷ m, không quan sát được</p>",
+"hint": "Đổi km/h sang m/s."
+},
+{
+"q": "Tính động lượng của photon ánh sáng 600 nm.",
+"en": [
+"Momentum of a 600 nm photon?",
+"",
+""
+],
+"sol": "<p>p=<span class=\"fr\"><span>h</span><span>λ</span></span>=<span class=\"fr\"><span>6,626×10<sup>−34</sup></span><span>6×10<sup>−7</sup></span></span>≈1,1×10<sup>−27</sup> kg·m/s</p><p><b>Đáp số:</b> p ≈ 1,1·10⁻²⁷ kg·m/s</p>",
+"hint": "p = h/λ."
+}
+],
+"quiz": [
+{
+"q": "Hiện tượng chứng tỏ ánh sáng có tính sóng là",
+"o": [
+"quang điện ngoài",
+"quang điện trong",
+"nhiễu xạ",
+"sự truyền năng lượng theo photon"
+],
+"a": 2,
+"e": "Đặc trưng của sóng.",
+"en": [
+"Evidence for wave nature",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bước sóng de Broglie của hạt có động lượng p là",
+"o": [
+"λ = hp",
+"λ = p/h",
+"λ = h·v/m",
+"λ = h/p"
+],
+"a": 3,
+"e": "Công thức 1924.",
+"en": [
+"De Broglie wavelength",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cùng tốc độ, hạt có khối lượng lớn hơn thì bước sóng",
+"o": [
+"dài hơn",
+"ngắn hơn",
+"bằng nhau",
+"bằng 0 đúng"
+],
+"a": 1,
+"e": "p lớn hơn.",
+"en": [
+"At equal speed a heavier particle has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Màng than chì trong ống nhiễu xạ đóng vai trò",
+"o": [
+"nguồn phát electron",
+"màn hiển thị",
+"mạng tinh thể làm vật nhiễu xạ",
+"anode làm nguội"
+],
+"a": 2,
+"e": "Khoảng cách nguyên tử cỡ λ.",
+"en": [
+"The graphite film acts as",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Kính hiển vi điện tử phân giải tốt vì",
+"o": [
+"electron nặng hơn photon nên đập mạnh",
+"ảnh có màu",
+"bước sóng electron rất ngắn",
+"không cần chân không"
+],
+"a": 2,
+"e": "λ ngắn.",
+"en": [
+"Electron microscopes resolve well because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 2
+},
+{
+"id": "133.3",
+"title": "Quang phổ vạch của nguyên tử",
+"sim": null,
+"phet": [
+[
+"Mô hình nguyên tử hydrogen · Models of the hydrogen atom",
+"models-of-the-hydrogen-atom",
+"Chiếu ánh sáng vào nguyên tử, xem photon phát ra theo từng mô hình."
+],
+[
+"Tán xạ Rutherford · Rutherford scattering",
+"rutherford-scattering",
+"Nhắc lại cấu tạo hạt nhân của nguyên tử."
+]
+],
+"en": {
+"title": "Atomic line spectra",
+"sum": "Atoms have discrete energy levels. A photon is emitted or absorbed when an electron moves between two levels, giving line spectra unique to each element.",
+"vocab": [
+[
+"quang phổ",
+"spectrum"
+],
+[
+"tán sắc",
+"dispersion"
+],
+[
+"lăng kính",
+"prism"
+],
+[
+"cách tử nhiễu xạ",
+"diffraction grating"
+],
+[
+"quang phổ liên tục",
+"continuous spectrum"
+],
+[
+"quang phổ vạch phát xạ",
+"emission line spectrum"
+],
+[
+"quang phổ vạch hấp thụ",
+"absorption line spectrum"
+],
+[
+"mức năng lượng",
+"energy level"
+],
+[
+"trạng thái dừng",
+"stationary state"
+],
+[
+"trạng thái cơ bản",
+"ground state"
+],
+[
+"trạng thái kích thích",
+"excited state"
+],
+[
+"chuyển mức",
+"transition"
+],
+[
+"ion hoá",
+"ionisation"
+],
+[
+"nguyên tố",
+"element"
+]
+]
+},
+"goal": "Quang phổ vạch, trạng thái dừng và bức xạ, hấp thụ photon.",
+"html": "<div class=\"prose\"><h3>1. Quang phổ</h3><p>Liên tục, vạch phát xạ, vạch hấp thụ.</p><h3>2. Mức năng lượng</h3><p>Trạng thái dừng, cơ bản, kích thích.</p><h3>3. Chuyển mức</h3><p>hf = E cao − E thấp.</p></div>",
+"ex": [
+{
+"q": "Nguyên tử hydrogen chuyển từ E₃ = −1,51 eV về E₂ = −3,40 eV. Tính bước sóng phát ra.",
+"en": [
+"Hydrogen 3 → 2. Wavelength?",
+"",
+""
+],
+"sol": "<p>ΔE = 1,89 eV = 3,02·10⁻¹⁹ J.</p><p>λ=<span class=\"fr\"><span>hc</span><span>ΔE</span></span>=<span class=\"fr\"><span>19,88×10<sup>−26</sup></span><span>3,02×10<sup>−19</sup></span></span>≈6,57×10<sup>−7</sup> m</p><p><b>Đáp số:</b> λ ≈ 657 nm (vạch đỏ)</p>",
+"hint": "Tính hiệu hai mức rồi đổi ra J."
+},
+{
+"q": "Chuyển từ E₄ = −0,85 eV về E₂ = −3,40 eV. Tính bước sóng (hc = 1242 eV·nm).",
+"en": [
+"4 → 2. Wavelength?",
+"",
+""
+],
+"sol": "<p>ΔE = 2,55 eV.</p><p>λ=<span class=\"fr\"><span>1242</span><span>2,55</span></span>≈487 nm</p><p><b>Đáp số:</b> λ ≈ 487 nm (vạch lam)</p>",
+"hint": "Dùng hc = 1242 eV·nm."
+},
+{
+"q": "Nguyên tử đang ở trạng thái cơ bản. Tính bước sóng dài nhất của photon nó hấp thụ được.",
+"en": [
+"Ground state: longest wavelength absorbed?",
+"",
+""
+],
+"sol": "<p>Bước sóng dài nhất ứng với hiệu mức nhỏ nhất: 1 → 2.</p><p>ΔE = 13,6 − 3,4 = 10,2 eV.</p><p>λ=<span class=\"fr\"><span>1242</span><span>10,2</span></span>≈122 nm</p><p><b>Đáp số:</b> λ ≈ 122 nm (tử ngoại)</p>",
+"hint": "Bước sóng dài nhất ứng với ΔE nhỏ nhất."
+},
+{
+"q": "Cần tối thiểu bao nhiêu năng lượng để ion hoá hydrogen từ trạng thái cơ bản? Bước sóng tương ứng?",
+"en": [
+"Ionisation energy and wavelength?",
+"",
+""
+],
+"sol": "<p>ΔE = 0 − (−13,6) = 13,6 eV.</p><p>λ=<span class=\"fr\"><span>1242</span><span>13,6</span></span>≈91 nm</p><p><b>Đáp số:</b> 13,6 eV; 91 nm</p>",
+"hint": "Ion hoá là đưa lên mức 0."
+},
+{
+"q": "Trong quang phổ Mặt Trời có vạch tối ở khoảng 590 nm. Tính năng lượng photon bị hấp thụ.",
+"en": [
+"Dark line at 590 nm. Photon energy?",
+"",
+""
+],
+"sol": "<p>ε=<span class=\"fr\"><span>1242</span><span>590</span></span>≈2,1 eV</p><p><b>Đáp số:</b> ε ≈ 2,1 eV (vạch của sodium)</p>",
+"hint": "ε = hc/λ."
+}
+],
+"quiz": [
+{
+"q": "Quang phổ liên tục do nguồn nào phát ra?",
+"o": [
+"chất rắn bị nung nóng",
+"khí áp suất thấp bị kích thích",
+"khí lạnh trong bóng tối",
+"đèn phát một bước sóng"
+],
+"a": 0,
+"e": "Dải liền.",
+"en": [
+"A continuous spectrum comes from",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quang phổ vạch hấp thụ gồm",
+"o": [
+"các vạch màu trên nền đen",
+"chỉ một vạch vàng",
+"các vạch tối trên nền quang phổ liên tục",
+"toàn màu đen"
+],
+"a": 2,
+"e": "Bị khí hấp thụ.",
+"en": [
+"An absorption spectrum is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nguyên tử phát photon khi",
+"o": [
+"chuyển từ mức thấp lên mức cao",
+"đứng ở mức cơ bản",
+"chuyển từ mức cao về mức thấp",
+"đứng yên ở một mức"
+],
+"a": 2,
+"e": "Giải phóng năng lượng.",
+"en": [
+"A photon is emitted when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở hydrogen, chuyển mức nào phát photon năng lượng lớn nhất?",
+"o": [
+"n = 3 về n = 2",
+"n = 4 về n = 3",
+"n = 4 về n = 2",
+"n = 2 về n = 1"
+],
+"a": 3,
+"e": "10,2 eV.",
+"en": [
+"Largest photon energy",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dùng quang phổ vạch người ta xác định được",
+"o": [
+"khối lượng của mẫu",
+"độ cứng của mẫu",
+"điện trở của mẫu",
+"thành phần nguyên tố"
+],
+"a": 3,
+"e": "Vân tay nguyên tố.",
+"en": [
+"Line spectra are used to find",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 3
+},
+{
+"id": "133.4",
+"title": "Vùng năng lượng của tinh thể chất rắn",
+"sim": null,
+"phet": [
+[
+"Định luật Ohm · Ohm’s law",
+"ohms-law",
+"Ôn lại quan hệ U, I, R."
+],
+[
+"Mạch ảo như thật · Virtual lab",
+"circuit-construction-kit-ac-virtual-lab",
+"Lắp mạch, đo điện trở của các vật dẫn khác nhau."
+]
+],
+"en": {
+"title": "Energy bands in crystalline solids",
+"sum": "In a crystal, atomic levels spread into bands. The size of the forbidden gap explains why metals, semiconductors and insulators conduct so differently.",
+"vocab": [
+[
+"tinh thể",
+"crystal"
+],
+[
+"vùng năng lượng",
+"energy band"
+],
+[
+"vùng được phép",
+"allowed band"
+],
+[
+"vùng cấm",
+"forbidden gap"
+],
+[
+"vùng hoá trị",
+"valence band"
+],
+[
+"vùng dẫn",
+"conduction band"
+],
+[
+"kim loại",
+"metal"
+],
+[
+"bán dẫn",
+"semiconductor"
+],
+[
+"điện môi",
+"insulator"
+],
+[
+"electron tự do",
+"free electron"
+],
+[
+"lỗ trống",
+"hole"
+],
+[
+"hạt tải điện",
+"charge carrier"
+],
+[
+"điện trở",
+"resistance"
+],
+[
+"quang điện trở",
+"light-dependent resistor"
+]
+]
+},
+"goal": "Vùng năng lượng, kim loại – bán dẫn – điện môi, ảnh hưởng của nhiệt và ánh sáng.",
+"html": "<div class=\"prose\"><h3>1. Vùng năng lượng</h3><p>Vùng được phép và vùng cấm.</p><h3>2. Phân loại</h3><p>Kim loại, bán dẫn, điện môi.</p><h3>3. Ảnh hưởng</h3><p>Nhiệt, ánh sáng làm thay đổi số hạt tải.</p></div>",
+"ex": [
+{
+"q": "Silicon có vùng cấm 1,12 eV. Tính bước sóng dài nhất của ánh sáng đưa được electron lên vùng dẫn.",
+"en": [
+"Silicon, gap 1.12 eV. Longest wavelength?",
+"",
+""
+],
+"sol": "<p>Photon cần ε ≥ 1,12 eV.</p><p>λ=<span class=\"fr\"><span>1242</span><span>1,12</span></span>≈1109 nm</p><p><b>Đáp số:</b> λ ≈ 1,1 μm (hồng ngoại)</p>",
+"hint": "Photon phải đủ năng lượng vượt vùng cấm."
+},
+{
+"q": "Kim cương có vùng cấm 5,5 eV. Ánh sáng nhìn thấy (380 – 760 nm) có bị hấp thụ do chuyển vùng không?",
+"en": [
+"Diamond, gap 5.5 eV. Is visible light absorbed?",
+"",
+""
+],
+"sol": "<p>Photon nhìn thấy có ε từ 1,6 đến 3,3 eV.</p><p>Đều nhỏ hơn 5,5 eV nên không bị hấp thụ.</p><p><b>Đáp số:</b> Không: kim cương trong suốt</p>",
+"hint": "So sánh năng lượng photon với vùng cấm."
+},
+{
+"q": "Một LED phát ánh sáng khi electron từ vùng dẫn về vùng hoá trị, vùng cấm 2,26 eV. Tính bước sóng.",
+"en": [
+"LED with gap 2.26 eV. Wavelength?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>1242</span><span>2,26</span></span>≈550 nm</p><p><b>Đáp số:</b> λ ≈ 550 nm (ánh sáng lục)</p>",
+"hint": "λ = hc/E."
+},
+{
+"q": "Quang điện trở làm bằng CdS có vùng cấm 2,42 eV. Giới hạn quang dẫn là bao nhiêu?",
+"en": [
+"CdS, gap 2.42 eV. Threshold?",
+"",
+""
+],
+"sol": "<p>λ<sub>0</sub>=<span class=\"fr\"><span>1242</span><span>2,42</span></span>≈513 nm</p><p><b>Đáp số:</b> λ₀ ≈ 513 nm</p>",
+"hint": "Dùng hc = 1242 eV·nm."
+},
+{
+"q": "Quang điện trở có R = 200 kΩ trong tối và 2 kΩ khi chiếu sáng, mắc vào nguồn 6 V. Tính dòng điện mỗi trường hợp.",
+"en": [
+"LDR 200 kΩ dark, 2 kΩ lit, 6 V. Currents?",
+"",
+""
+],
+"sol": "<p>Trong tối: I = 6/200000 = 3·10⁻⁵ A.</p><p>Khi sáng: I = 6/2000 = 3·10⁻³ A.</p><p><b>Đáp số:</b> 30 μA và 3 mA: tăng 100 lần</p>",
+"hint": "Định luật Ohm."
+}
+],
+"quiz": [
+{
+"q": "Vùng năng lượng hình thành do",
+"o": [
+"electron bị mất đi",
+"hạt nhân phân rã",
+"tương tác giữa các nguyên tử trong tinh thể",
+"ánh sáng chiếu vào"
+],
+"a": 2,
+"e": "Mức tách thành vùng.",
+"en": [
+"Bands form because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Electron dẫn điện được khi ở",
+"o": [
+"vùng cấm",
+"vùng dẫn",
+"hạt nhân",
+"lớp trong cùng"
+],
+"a": 1,
+"e": "Tự do.",
+"en": [
+"Conducting electrons are in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi nhiệt độ tăng, điện trở của kim loại",
+"o": [
+"giảm",
+"không đổi",
+"tăng",
+"bằng 0"
+],
+"a": 2,
+"e": "Va chạm nhiều hơn.",
+"en": [
+"Metal resistance on heating",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hạt tải điện trong bán dẫn là",
+"o": [
+"chỉ proton",
+"chỉ ion dương",
+"photon",
+"electron dẫn và lỗ trống"
+],
+"a": 3,
+"e": "Cả hai.",
+"en": [
+"Carriers in a semiconductor",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quang điện trở hoạt động dựa trên",
+"o": [
+"kim loại nóng chảy",
+"ánh sáng tạo thêm hạt tải trong bán dẫn",
+"cộng hưởng điện",
+"áp điện"
+],
+"a": 1,
+"e": "R giảm khi sáng.",
+"en": [
+"An LDR works by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 4
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Năng lượng của một photon là",
+"o": [
+"ε = hλ",
+"ε = h/f",
+"ε = f/h",
+"ε = hf"
+],
+"a": 3,
+"e": "h là hằng số Planck.",
+"en": [
+"Energy of a photon",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Giới hạn quang điện được tính bằng",
+"o": [
+"λ₀ = hc/A",
+"λ₀ = A/(hc)",
+"λ₀ = hA/c",
+"λ₀ = cA/h"
+],
+"a": 0,
+"e": "Từ hf ≥ A.",
+"en": [
+"Threshold wavelength",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng cường độ chùm kích thích (λ không đổi) thì",
+"o": [
+"động năng cực đại tăng",
+"công thoát giảm",
+"giới hạn quang điện tăng",
+"dòng quang điện bão hoà tăng"
+],
+"a": 3,
+"e": "Nhiều photon hơn.",
+"en": [
+"Brighter light (same λ) gives",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Động năng cực đại của quang electron phụ thuộc vào",
+"o": [
+"cường độ chùm sáng",
+"bước sóng và kim loại",
+"thời gian chiếu",
+"diện tích tấm kim loại"
+],
+"a": 1,
+"e": "Định luật 3.",
+"en": [
+"Maximum kinetic energy depends on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thoát là",
+"o": [
+"động năng cực đại của electron",
+"năng lượng của mọi photon",
+"năng lượng tối thiểu để bứt electron khỏi mặt kim loại",
+"công của nguồn điện"
+],
+"a": 2,
+"e": "Định nghĩa.",
+"en": [
+"The work function is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hiện tượng chứng tỏ ánh sáng có tính hạt là",
+"o": [
+"giao thoa",
+"quang điện",
+"nhiễu xạ",
+"tán sắc"
+],
+"a": 1,
+"e": "Photon.",
+"en": [
+"Evidence for particle nature",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ của electron tăng 2 lần (chưa xét tương đối tính) thì λ",
+"o": [
+"giảm 2 lần",
+"tăng 2 lần",
+"không đổi",
+"giảm 4 lần"
+],
+"a": 0,
+"e": "λ tỉ lệ nghịch v.",
+"en": [
+"Speed doubled, wavelength",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thí nghiệm Davisson – Germer cho thấy",
+"o": [
+"electron bị nhiễu xạ",
+"electron là photon",
+"ánh sáng là hạt",
+"hạt nhân phân chia"
+],
+"a": 0,
+"e": "1927.",
+"en": [
+"Davisson–Germer showed",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng điện áp tăng tốc trong ống nhiễu xạ thì các vòng",
+"o": [
+"to ra",
+"không đổi",
+"thành vạch thẳng",
+"co nhỏ lại"
+],
+"a": 3,
+"e": "λ giảm.",
+"en": [
+"Higher voltage makes the rings",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vì sao không thấy tính sóng của ô tô?",
+"o": [
+"bước sóng quá nhỏ",
+"ô tô không có động lượng",
+"ô tô đứng yên mãi",
+"h bằng 0 với vật lớn"
+],
+"a": 0,
+"e": "λ = h/p rất nhỏ.",
+"en": [
+"Why not for a car?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quang phổ vạch phát xạ gồm",
+"o": [
+"các vạch tối trên nền màu",
+"một dải màu liền",
+"một vệt trắng",
+"các vạch màu trên nền tối"
+],
+"a": 3,
+"e": "Khí kích thích.",
+"en": [
+"An emission spectrum is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở trạng thái dừng, nguyên tử",
+"o": [
+"bức xạ liên tục",
+"không bức xạ",
+"luôn đứng yên tuyệt đối",
+"không có electron"
+],
+"a": 1,
+"e": "Tiên đề Bohr.",
+"en": [
+"In a stationary state an atom",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Năng lượng photon phát ra bằng",
+"o": [
+"hiệu năng lượng hai mức",
+"tổng năng lượng hai mức",
+"năng lượng mức cao",
+"năng lượng mức thấp"
+],
+"a": 0,
+"e": "Bảo toàn năng lượng.",
+"en": [
+"The photon energy equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trạng thái cơ bản là trạng thái có",
+"o": [
+"năng lượng cao nhất",
+"năng lượng thấp nhất",
+"năng lượng bằng 0",
+"thời gian sống 10⁻⁸ s"
+],
+"a": 1,
+"e": "Bền.",
+"en": [
+"The ground state has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vạch phát xạ và vạch hấp thụ của cùng một nguyên tố",
+"o": [
+"trùng vị trí bước sóng",
+"không liên quan",
+"lệch nhau 100 nm",
+"đối xứng qua màu lục"
+],
+"a": 0,
+"e": "Cùng hiệu mức.",
+"en": [
+"Emission and absorption lines of an element",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong vùng cấm, electron",
+"o": [
+"không thể có năng lượng ấy",
+"chuyển động nhanh nhất",
+"tích tụ rất nhiều",
+"trở thành photon"
+],
+"a": 0,
+"e": "Định nghĩa.",
+"en": [
+"In the forbidden gap electrons",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chất có vùng cấm rộng nhất là",
+"o": [
+"kim loại",
+"bán dẫn",
+"điện môi",
+"chất điện phân"
+],
+"a": 2,
+"e": "Vài eV.",
+"en": [
+"The widest gap belongs to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi nhiệt độ tăng, điện trở của bán dẫn tinh khiết",
+"o": [
+"tăng",
+"không đổi",
+"thành vô cùng",
+"giảm"
+],
+"a": 3,
+"e": "Nhiều hạt tải.",
+"en": [
+"Semiconductor resistance on heating",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lỗ trống là",
+"o": [
+"một proton tự do",
+"một neutron",
+"một ion âm",
+"chỗ thiếu electron ở vùng hoá trị, coi như hạt dương"
+],
+"a": 3,
+"e": "Hạt tải trong bán dẫn.",
+"en": [
+"A hole is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vùng cấm của silicon cỡ",
+"o": [
+"1 eV",
+"100 eV",
+"10⁻⁶ eV",
+"1 MeV"
+],
+"a": 0,
+"e": "1,12 eV.",
+"en": [
+"Silicon gap",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -11749,6 +13151,70 @@ Object.assign(VIDEOS, {
 "t": "Science Museum – How does an MRI machine work?",
 "en": "How MRI works",
 "n": "What do the radio waves do to the protons?",
+"ne": ""
+}
+],
+"133.1": [
+{
+"id": "pL_VD-Du7Fk",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 9: Hiệu ứng quang điện",
+"en": "Light as particles",
+"n": "Vì sao ánh sáng đỏ rất mạnh vẫn không làm electron bật khỏi tấm kẽm?",
+"ne": ""
+},
+{
+"id": "6VqNz4oT0ng",
+"t": "Physics Online – The photoelectric effect",
+"en": "The photoelectric effect",
+"n": "What does the work function mean?",
+"ne": ""
+}
+],
+"133.2": [
+{
+"id": "aoGbaSmnjNo",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 10: Lưỡng tính sóng hạt",
+"en": "Matter waves",
+"n": "Nêu một thiết bị khai thác tính sóng của electron.",
+"ne": ""
+},
+{
+"id": "q80rdZLspoc",
+"t": "Science Shorts – Electron diffraction",
+"en": "Electron diffraction",
+"n": "What happens to the rings when the voltage rises?",
+"ne": ""
+}
+],
+"133.3": [
+{
+"id": "zHxxg6YWZG0",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 11: Quang phổ vạch",
+"en": "Fingerprints of atoms",
+"n": "Làm thế nào biết thành phần của một ngôi sao ở rất xa?",
+"ne": ""
+},
+{
+"id": "xhaDuAkpF8A",
+"t": "Physics Online – Emission and absorption line spectra",
+"en": "Line spectra",
+"n": "Why are only certain wavelengths emitted?",
+"ne": ""
+}
+],
+"133.4": [
+{
+"id": "bOR50b8FgXE",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 12: Vùng năng lượng",
+"en": "Bands and chips",
+"n": "Kể hai thiết bị trong nhà có dùng vật liệu bán dẫn.",
+"ne": ""
+},
+{
+"id": "zdmEaXnB-5Q",
+"t": "PhysicsHigh – Band theory explained",
+"en": "Band theory",
+"n": "Why does a semiconductor conduct better when heated?",
 "ne": ""
 }
 ]
