@@ -11101,6 +11101,3672 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 111,
+"grade": 10,
+"kind": "cd",
+"rn": "I",
+"color": "#0d9488",
+"icon": "🧪",
+"title": "Vật lí trong một số ngành nghề",
+"en": "Physics in careers",
+"desc": "Lịch sử Vật lí, các lĩnh vực nghiên cứu và ứng dụng trong nghề nghiệp.",
+"lessons": [
+{
+"id": "111.1",
+"title": "Sơ lược về sự phát triển của Vật lí học",
+"sim": null,
+"phet": [
+[
+"Phòng thí nghiệm Faraday · Faraday’s lab",
+"faradays-electromagnetic-lab",
+"Di chuyển nam châm gần cuộn dây để thấy dòng điện cảm ứng."
+],
+[
+"Phổ vật đen · Blackbody spectrum",
+"blackbody-spectrum",
+"Đổi nhiệt độ và quan sát đỉnh phổ bức xạ dịch chuyển."
+]
+],
+"en": {
+"title": "A brief history of physics",
+"sum": "Physics grew from observation to experiment, then to modern theories: quantum mechanics and relativity.",
+"vocab": [
+[
+"triết học tự nhiên",
+"natural philosophy"
+],
+[
+"thực nghiệm",
+"experiment"
+],
+[
+"lí thuyết",
+"theory"
+],
+[
+"định luật",
+"law"
+],
+[
+"cơ học",
+"mechanics"
+],
+[
+"âm học",
+"acoustics"
+],
+[
+"quang học",
+"optics"
+],
+[
+"nhiệt động lực học",
+"thermodynamics"
+],
+[
+"điện từ học",
+"electromagnetism"
+],
+[
+"cách mạng công nghiệp",
+"industrial revolution"
+],
+[
+"cơ học lượng tử",
+"quantum mechanics"
+],
+[
+"thuyết tương đối",
+"relativity"
+],
+[
+"máy hơi nước",
+"steam engine"
+],
+[
+"cảm ứng điện từ",
+"electromagnetic induction"
+]
+]
+},
+"goal": "Quan sát → thực nghiệm → lí thuyết hiện đại; cơ học Newton là nền móng của Vật lí cổ điển.",
+"html": "<div class=\"prose\"><h3>1. Vật lí thực nghiệm</h3><p>Galilei, Newton đưa thí nghiệm vào nghiên cứu; nhiều phát minh mở đường cho công nghiệp.</p><h3>2. Vật lí cổ điển</h3><p>Cơ học, âm học, quang học, nhiệt động lực học, điện từ học.</p><h3>3. Vật lí hiện đại</h3><p>Thuyết lượng tử, thuyết tương đối; vi mô và vũ trụ.</p></div>",
+"ex": [
+{
+"q": "Galilei công bố nghiên cứu thí nghiệm khoảng năm 1600; Newton công bố ba định luật năm 1687. Hai mốc cách nhau bao nhiêu năm?",
+"en": [
+"From 1600 to 1687: how many years?",
+"",
+""
+],
+"sol": "<p>1687 − 1600 = 87 năm.</p><p><b>Đáp số:</b> 87 năm</p>",
+"hint": "Lấy năm sau trừ năm trước."
+},
+{
+"q": "Thả một vật từ độ cao 55 m (cỡ tháp Pisa), bỏ qua sức cản, g = 10 m/s². Tính thời gian rơi.",
+"en": [
+"Find the fall time from 55 m.",
+"",
+""
+],
+"sol": "<p>h=g <span class=\"fr\"><span>t<sup>2</sup></span><span>2</span></span></p><p>t² = 2 × 55 : 10 = 11</p><p>t ≈ 3,3 s, không phụ thuộc khối lượng vật.</p><p><b>Đáp số:</b> t ≈ 3,3 s</p>",
+"hint": "Dùng công thức rơi tự do h = gt²/2."
+},
+{
+"q": "Theo hệ thức Einstein E = mc², năng lượng ứng với 1,0 g vật chất là bao nhiêu? Lấy c = 3,0·10⁸ m/s.",
+"en": [
+"Energy equivalent of 1.0 g of matter?",
+"",
+""
+],
+"sol": "<p>E=m c<sup>2</sup></p><p>m = 1,0 g = 10⁻³ kg</p><p>E = 10⁻³ × 9·10¹⁶ = 9·10¹³ J.</p><p><b>Đáp số:</b> E = 9·10¹³ J</p>",
+"hint": "Đổi gam ra kilôgam trước khi thay số."
+},
+{
+"q": "Planck cho rằng năng lượng một lượng tử là E = hf. Tính E của ánh sáng có f = 5,0·10¹⁴ Hz, h = 6,63·10⁻³⁴ J·s.",
+"en": [
+"Energy of one quantum at 5.0·10¹⁴ Hz?",
+"",
+""
+],
+"sol": "<p>E=h f</p><p>E = 6,63·10⁻³⁴ × 5,0·10¹⁴ ≈ 3,3·10⁻¹⁹ J.</p><p><b>Đáp số:</b> E ≈ 3,3·10⁻¹⁹ J</p>",
+"hint": "Nhân hằng số Planck với tần số."
+}
+],
+"quiz": [
+{
+"q": "Người đầu tiên xây dựng hệ thống tri thức về tự nhiên ở Hy Lạp cổ đại được nhắc trong bài là",
+"o": [
+"Einstein",
+"Newton",
+"Aristotle",
+"Faraday"
+],
+"a": 2,
+"e": "Aristotle (384 – 322 TCN).",
+"en": [
+"The ancient Greek who first systematised knowledge was",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Định luật cảm ứng điện từ do ai tìm ra?",
+"o": [
+"Watt",
+"Newton",
+"Faraday",
+"Joule"
+],
+"a": 2,
+"e": "Năm 1831.",
+"en": [
+"Electromagnetic induction was found by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lí thuyết thống nhất điện, từ và quang là của",
+"o": [
+"Maxwell",
+"Ampère",
+"Huygens",
+"Stefan"
+],
+"a": 0,
+"e": "Hệ phương trình Maxwell.",
+"en": [
+"Who unified electricity, magnetism and light?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Người đề xuất thuyết lượng tử năm 1900 là",
+"o": [
+"Bohr",
+"Planck",
+"Galilei",
+"Watt"
+],
+"a": 1,
+"e": "Planck.",
+"en": [
+"Who proposed quanta in 1900?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hệ thức E = mc² gắn với",
+"o": [
+"cơ học Newton",
+"thuỷ tĩnh học",
+"âm học",
+"thuyết tương đối"
+],
+"a": 3,
+"e": "Einstein 1905.",
+"en": [
+"E = mc² belongs to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 1
+},
+{
+"id": "111.2",
+"title": "Giới thiệu các lĩnh vực nghiên cứu trong Vật lí học",
+"sim": null,
+"phet": [
+[
+"Phân tử và ánh sáng · Molecules and light",
+"molecules-and-light",
+"Chiếu các loại bức xạ vào phân tử và quan sát."
+],
+[
+"Cấu tạo hạt nhân · Build a nucleus",
+"build-a-nucleus",
+"Ghép proton và neutron thành hạt nhân."
+]
+],
+"en": {
+"title": "Research fields in physics",
+"sum": "Physics covers particles, nanomaterials, lasers, semiconductors, living systems and the cosmos.",
+"vocab": [
+[
+"thiên văn học",
+"astronomy"
+],
+[
+"vũ trụ học",
+"cosmology"
+],
+[
+"vụ nổ lớn",
+"Big Bang"
+],
+[
+"hạt cơ bản",
+"elementary particle"
+],
+[
+"máy gia tốc",
+"particle accelerator"
+],
+[
+"tương tác cơ bản",
+"fundamental interaction"
+],
+[
+"công nghệ nano",
+"nanotechnology"
+],
+[
+"tia laser",
+"laser beam"
+],
+[
+"phát xạ cưỡng bức",
+"stimulated emission"
+],
+[
+"chất bán dẫn",
+"semiconductor"
+],
+[
+"vi mạch",
+"integrated circuit"
+],
+[
+"cảm biến",
+"sensor"
+],
+[
+"viễn thám",
+"remote sensing"
+],
+[
+"Vật lí sinh học",
+"biophysics"
+]
+]
+},
+"goal": "Từ hạt quark đến vũ trụ: mỗi lĩnh vực Vật lí có đối tượng và công cụ riêng.",
+"html": "<div class=\"prose\"><h3>1. Vũ trụ và hạt</h3><p>Thiên văn, vũ trụ học; Vật lí hạt cơ bản và bốn tương tác.</p><h3>2. Công nghệ</h3><p>Nano (1 – 100 nm), laser (phát xạ cưỡng bức), bán dẫn.</p><h3>3. Sự sống</h3><p>Vật lí sinh học: DNA, PCR, in 3D.</p></div>",
+"ex": [
+{
+"q": "Ánh sáng đi từ Mặt Trời đến Trái Đất mất bao lâu? Lấy khoảng cách 1,5·10¹¹ m, c = 3·10⁸ m/s.",
+"en": [
+"How long does sunlight take to reach Earth?",
+"",
+""
+],
+"sol": "<p>t=<span class=\"fr\"><span>d</span><span>c</span></span></p><p>t = 1,5·10¹¹ : 3·10⁸ = 500 s ≈ 8 phút 20 giây.</p><p><b>Đáp số:</b> 500 s</p>",
+"hint": "Thời gian bằng quãng đường chia tốc độ."
+},
+{
+"q": "Năm ánh sáng là quãng đường ánh sáng đi trong một năm. Tính theo mét (1 năm ≈ 3,16·10⁷ s).",
+"en": [
+"Find one light-year in metres.",
+"",
+""
+],
+"sol": "<p>d=c t</p><p>d = 3·10⁸ × 3,16·10⁷ ≈ 9,5·10¹⁵ m.</p><p><b>Đáp số:</b> d ≈ 9,5·10¹⁵ m</p>",
+"hint": "Nhân tốc độ ánh sáng với số giây trong một năm."
+},
+{
+"q": "Một sợi tóc dày 80 µm. Bề dày đó gấp bao nhiêu lần một hạt nano đường kính 40 nm?",
+"en": [
+"How many times thicker is a hair than a 40 nm particle?",
+"",
+""
+],
+"sol": "<p>80 µm = 80 000 nm</p><p>80 000 : 40 = 2000 lần.</p><p><b>Đáp số:</b> 2000 lần</p>",
+"hint": "Đổi cả hai về cùng đơn vị nanômét."
+},
+{
+"q": "Chiếu xung laser lên gương đặt trên Mặt Trăng cách 3,84·10⁸ m. Sau bao lâu thu được tia phản xạ?",
+"en": [
+"Round-trip time of a laser pulse to the Moon?",
+"",
+""
+],
+"sol": "<p>t=2 <span class=\"fr\"><span>d</span><span>c</span></span></p><p>t = 2 × 3,84·10⁸ : 3·10⁸ = 2,56 s.</p><p><b>Đáp số:</b> 2,56 s</p>",
+"hint": "Tia sáng đi cả lượt đi và lượt về."
+}
+],
+"quiz": [
+{
+"q": "Vũ trụ học nghiên cứu chủ yếu",
+"o": [
+"cấu tạo của tế bào",
+"sự hình thành, tiến hoá của toàn vũ trụ",
+"mạch điện",
+"khí hậu địa phương"
+],
+"a": 1,
+"e": "Vũ trụ như một tổng thể.",
+"en": [
+"Cosmology mainly studies",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Số tương tác cơ bản trong tự nhiên là",
+"o": [
+"2",
+"3",
+"4",
+"6"
+],
+"a": 2,
+"e": "Hấp dẫn, điện từ, mạnh, yếu.",
+"en": [
+"Number of fundamental interactions",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 nm bằng",
+"o": [
+"10⁻⁹ m",
+"10⁻⁶ m",
+"10⁻¹² m",
+"10⁻³ m"
+],
+"a": 0,
+"e": "nano = 10⁻⁹.",
+"en": [
+"1 nm equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chất nào là chất bán dẫn?",
+"o": [
+"đồng",
+"silicon",
+"thuỷ tinh",
+"nhôm"
+],
+"a": 1,
+"e": "Si.",
+"en": [
+"Which is a semiconductor?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tương tác giữ các proton và neutron trong hạt nhân là",
+"o": [
+"tương tác mạnh",
+"hấp dẫn",
+"điện từ",
+"ma sát"
+],
+"a": 0,
+"e": "Tương tác mạnh.",
+"en": [
+"Which holds the nucleus together?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 2
+},
+{
+"id": "111.3",
+"title": "Giới thiệu các ứng dụng của Vật lí trong một số ngành nghề",
+"sim": null,
+"phet": [
+[
+"Máy phát điện · Generator",
+"generator",
+"Quay nam châm để thắp sáng bóng đèn."
+],
+[
+"Mạch điện một chiều · Circuit kit",
+"circuit-construction-kit-dc",
+"Lắp mạch và đo dòng điện."
+]
+],
+"en": {
+"title": "Applications of physics in careers",
+"sum": "Physics underpins careers from engineering and medicine to farming and finance.",
+"vocab": [
+[
+"ra đa",
+"radar"
+],
+[
+"tàu ngầm",
+"submarine"
+],
+[
+"phân hạch",
+"fission"
+],
+[
+"nhiệt hạch",
+"fusion"
+],
+[
+"đồng vị phóng xạ",
+"radioisotope"
+],
+[
+"đi-ốt phát quang",
+"LED"
+],
+[
+"tự động hoá",
+"automation"
+],
+[
+"truyền thông",
+"communication"
+],
+[
+"cáp quang",
+"optical fibre"
+],
+[
+"vệ tinh",
+"satellite"
+],
+[
+"dự báo thời tiết",
+"weather forecast"
+],
+[
+"nông nghiệp công nghệ cao",
+"smart farming"
+],
+[
+"viễn thám",
+"remote sensing"
+],
+[
+"kinh tế vật lí",
+"econophysics"
+]
+]
+},
+"goal": "Vật lí là nền tảng của nhiều ngành nghề, từ quân sự, hạt nhân đến nông nghiệp và tài chính.",
+"html": "<div class=\"prose\"><h3>1. Quân sự, hạt nhân</h3><p>Bảo toàn động lượng, ra đa, tàu ngầm; phân hạch, nhiệt hạch.</p><h3>2. Điện tử, cơ khí, truyền thông</h3><p>Bán dẫn, tự động hoá, sóng điện từ, cáp quang.</p><h3>3. Khí tượng, nông lâm, tài chính</h3><p>Đo đạc, mô hình, viễn thám.</p></div>",
+"ex": [
+{
+"q": "Súng trường khối lượng 4,0 kg bắn viên đạn 10 g với tốc độ 800 m/s. Tính tốc độ giật lùi của súng.",
+"en": [
+"Find the recoil speed of a 4.0 kg rifle.",
+"",
+""
+],
+"sol": "<p>m v=M V</p><p>V = 0,010 × 800 : 4,0 = 2,0 m/s.</p><p><b>Đáp số:</b> V = 2,0 m/s</p>",
+"hint": "Dùng định luật bảo toàn động lượng."
+},
+{
+"q": "Ra đa thu được sóng phản xạ sau 200 µs kể từ lúc phát. Mục tiêu cách bao xa?",
+"en": [
+"A radar echo returns after 200 µs. How far is the target?",
+"",
+""
+],
+"sol": "<p>d=c <span class=\"fr\"><span>t</span><span>2</span></span></p><p>d = 3·10⁸ × 200·10⁻⁶ : 2 = 30 000 m = 30 km.</p><p><b>Đáp số:</b> d = 30 km</p>",
+"hint": "Sóng đi và về nên chia đôi."
+},
+{
+"q": "Tàu ngầm lặn sâu 100 m trong nước biển có khối lượng riêng 1030 kg/m³. Áp suất do nước gây ra là bao nhiêu? Lấy g = 10 m/s².",
+"en": [
+"Water pressure at 100 m depth?",
+"",
+""
+],
+"sol": "<p>p=ρ g h</p><p>p = 1030 × 10 × 100 = 1,03·10⁶ Pa.</p><p><b>Đáp số:</b> p ≈ 1,03 MPa</p>",
+"hint": "Áp suất chất lỏng tỉ lệ với độ sâu."
+},
+{
+"q": "Thay đèn 60 W bằng đèn LED 9 W, mỗi ngày thắp 5 giờ. Trong 30 ngày tiết kiệm được bao nhiêu kW·h?",
+"en": [
+"Energy saved in 30 days with a 9 W LED?",
+"",
+""
+],
+"sol": "<p>A=(P<sub>1</sub>-P<sub>2</sub>) t</p><p>A = 51 × 5 × 30 = 7650 W·h = 7,65 kW·h.</p><p><b>Đáp số:</b> 7,65 kW·h</p>",
+"hint": "Tính công suất chênh lệch rồi nhân thời gian."
+}
+],
+"quiz": [
+{
+"q": "Hiện tượng súng giật khi bắn được giải thích bằng",
+"o": [
+"bảo toàn động lượng",
+"khúc xạ ánh sáng",
+"sự nở vì nhiệt",
+"cảm ứng điện từ"
+],
+"a": 0,
+"e": "Động lượng.",
+"en": [
+"Gun recoil is explained by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phản ứng nào ghép hai hạt nhân nhẹ?",
+"o": [
+"phân hạch",
+"bay hơi",
+"nhiệt hạch",
+"ion hoá"
+],
+"a": 2,
+"e": "Nhiệt hạch.",
+"en": [
+"Which reaction joins light nuclei?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vệ tinh viễn thông đầu tiên của Việt Nam là",
+"o": [
+"Hubble",
+"VINASAT-1",
+"Sputnik",
+"Vostok"
+],
+"a": 1,
+"e": "Phóng năm 2008.",
+"en": [
+"Vietnam’s first telecom satellite",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mô hình hấp dẫn trong thương mại lấy ý tưởng từ",
+"o": [
+"định luật Hooke",
+"định luật Ohm",
+"định luật Boyle",
+"định luật vạn vật hấp dẫn"
+],
+"a": 3,
+"e": "Newton.",
+"en": [
+"The gravity model of trade is inspired by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bước nào đến sau thu thập số liệu trong dự báo thời tiết?",
+"o": [
+"đoán theo cảm tính",
+"bỏ số liệu",
+"xử lí bằng mô hình trên máy tính",
+"sơn trạm đo"
+],
+"a": 2,
+"e": "Mô hình số.",
+"en": [
+"After collecting data, forecasters",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 3
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Vật lí trở thành ngành khoa học riêng nhờ",
+"o": [
+"suy luận thuần tuý",
+"phương pháp thực nghiệm",
+"máy tính",
+"truyền thuyết"
+],
+"a": 1,
+"e": "Galilei, Newton.",
+"en": [
+"Physics became a science thanks to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Người làm thí nghiệm để bác bỏ quan niệm vật nặng rơi nhanh hơn là",
+"o": [
+"Galilei",
+"Maxwell",
+"Aristotle",
+"Planck"
+],
+"a": 0,
+"e": "Galilei.",
+"en": [
+"Who tested falling bodies?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cuộc cách mạng công nghiệp lần thứ nhất gắn với",
+"o": [
+"trí tuệ nhân tạo",
+"máy tính điện tử",
+"máy hơi nước",
+"năng lượng hạt nhân"
+],
+"a": 2,
+"e": "Nhiệt học.",
+"en": [
+"The first industrial revolution relied on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhánh nào nghiên cứu âm thanh?",
+"o": [
+"Quang học",
+"Âm học",
+"Nhiệt học",
+"Từ học"
+],
+"a": 1,
+"e": "Một nhánh của cơ học.",
+"en": [
+"Which branch studies sound?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vệ tinh nhân tạo đầu tiên được phóng năm",
+"o": [
+"1905",
+"1931",
+"1969",
+"1957"
+],
+"a": 3,
+"e": "Sputnik 1.",
+"en": [
+"The first artificial satellite was launched in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "“Tai biến cực tím” liên quan đến",
+"o": [
+"bức xạ của vật đen",
+"sự rơi tự do",
+"chuyển động hành tinh",
+"dòng điện trong dây"
+],
+"a": 0,
+"e": "Phổ bức xạ.",
+"en": [
+"The ultraviolet catastrophe concerns",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lĩnh vực nào thuộc Vật lí hiện đại?",
+"o": [
+"Tĩnh học",
+"Âm học cổ điển",
+"Quang hình học",
+"Vật lí bán dẫn"
+],
+"a": 3,
+"e": "Dựa trên lượng tử.",
+"en": [
+"Which belongs to modern physics?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Theo thuyết Vụ Nổ Lớn, vũ trụ có tuổi khoảng",
+"o": [
+"4,6 tỉ năm",
+"1 triệu năm",
+"14 tỉ năm",
+"6000 năm"
+],
+"a": 2,
+"e": "Khoảng 13,8 tỉ năm.",
+"en": [
+"The age of the universe is about",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Proton và neutron được cấu tạo từ",
+"o": [
+"electron",
+"quark",
+"photon",
+"nguyên tử"
+],
+"a": 1,
+"e": "Quark.",
+"en": [
+"Protons and neutrons are made of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật liệu nano có kích thước cỡ",
+"o": [
+"1 – 100 pm",
+"1 – 100 µm",
+"1 – 100 mm",
+"1 – 100 nm"
+],
+"a": 3,
+"e": "Thang nano.",
+"en": [
+"Nanomaterials have sizes of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đặc điểm nào của tia laser?",
+"o": [
+"nhiều màu, phân tán",
+"không truyền được trong không khí",
+"chỉ dùng để chiếu sáng",
+"đơn sắc, định hướng tốt"
+],
+"a": 3,
+"e": "Tính đơn sắc, định hướng.",
+"en": [
+"Which is a property of laser light?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Laser đầu tiên được chế tạo năm",
+"o": [
+"1905",
+"1945",
+"1960",
+"1990"
+],
+"a": 2,
+"e": "Maiman.",
+"en": [
+"The first laser was built in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Kĩ thuật PCR dùng để",
+"o": [
+"nhân bản đoạn DNA",
+"đo khoảng cách",
+"cắt kim loại",
+"quan sát thiên hà"
+],
+"a": 0,
+"e": "Khuếch đại DNA.",
+"en": [
+"PCR is used to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Năm ánh sáng là đơn vị đo",
+"o": [
+"thời gian",
+"tốc độ",
+"độ sáng",
+"khoảng cách"
+],
+"a": 3,
+"e": "Quãng đường.",
+"en": [
+"A light-year measures",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ra đa hoạt động dựa vào",
+"o": [
+"sóng âm",
+"phóng xạ",
+"dòng đối lưu",
+"phản xạ sóng vô tuyến"
+],
+"a": 3,
+"e": "Sóng điện từ.",
+"en": [
+"Radar uses",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tàu ngầm lặn, nổi dựa vào",
+"o": [
+"lực đẩy Archimedes",
+"lực từ",
+"lực hấp dẫn của Mặt Trăng",
+"lực tĩnh điện"
+],
+"a": 0,
+"e": "Thay đổi khối lượng nước trong khoang.",
+"en": [
+"A submarine dives and surfaces using",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Người truyền tín hiệu vô tuyến qua Đại Tây Dương năm 1901 là",
+"o": [
+"Hertz",
+"Marconi",
+"Baird",
+"Tinbergen"
+],
+"a": 1,
+"e": "Marconi.",
+"en": [
+"Who sent radio across the Atlantic?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tín hiệu trong cáp quang là",
+"o": [
+"dòng điện",
+"sóng âm",
+"ánh sáng",
+"dòng nước"
+],
+"a": 2,
+"e": "Phản xạ toàn phần.",
+"en": [
+"Optical fibres carry",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chiếu xạ được ứng dụng để",
+"o": [
+"đo độ sâu biển",
+"bảo quản thực phẩm",
+"làm quay máy giặt",
+"truyền hình"
+],
+"a": 1,
+"e": "Diệt khuẩn.",
+"en": [
+"Irradiation is used to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đèn LED hoạt động nhờ",
+"o": [
+"dây tóc nung nóng",
+"ngọn lửa",
+"phản ứng hạt nhân",
+"chất bán dẫn"
+],
+"a": 3,
+"e": "Bán dẫn.",
+"en": [
+"LEDs work with",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhà máy điện hạt nhân Obninsk hoạt động năm",
+"o": [
+"1954",
+"1986",
+"2008",
+"1905"
+],
+"a": 0,
+"e": "1954.",
+"en": [
+"Obninsk started in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+},
+{
+"id": 112,
+"grade": 10,
+"kind": "cd",
+"rn": "II",
+"color": "#4f46e5",
+"icon": "🌌",
+"title": "Trái Đất và bầu trời",
+"en": "The Earth and the sky",
+"desc": "Xác định phương hướng, chuyển động nhìn thấy của thiên thể, thiên thực và thuỷ triều.",
+"lessons": [
+{
+"id": "112.1",
+"title": "Xác định phương hướng",
+"sim": null,
+"phet": [
+[
+"Hấp dẫn và quỹ đạo · Gravity and orbits",
+"gravity-and-orbits",
+"Quan sát Trái Đất tự quay quanh Mặt Trời."
+],
+[
+"Hệ Mặt Trời của tôi · My solar system",
+"my-solar-system",
+"Thử thay đổi khối lượng và vận tốc các thiên thể."
+]
+],
+"en": {
+"title": "Finding directions from the stars",
+"sum": "Find Polaris with the Big Dipper or Cassiopeia, then read off the four directions.",
+"vocab": [
+[
+"chòm sao",
+"constellation"
+],
+[
+"bản đồ sao",
+"star map"
+],
+[
+"sao Bắc Cực",
+"Polaris, the North Star"
+],
+[
+"chòm Gấu Lớn",
+"Ursa Major"
+],
+[
+"nhóm sao Bắc Đẩu",
+"the Big Dipper"
+],
+[
+"chòm Gấu Nhỏ",
+"Ursa Minor"
+],
+[
+"chòm Thiên Hậu",
+"Cassiopeia"
+],
+[
+"bầu trời đêm",
+"night sky"
+],
+[
+"đường chân trời",
+"horizon"
+],
+[
+"phương hướng",
+"direction"
+],
+[
+"vĩ độ",
+"latitude"
+],
+[
+"độ cao (góc)",
+"altitude"
+],
+[
+"nhật động",
+"daily motion"
+],
+[
+"la bàn",
+"compass"
+]
+]
+},
+"goal": "Tìm sao Bắc Cực qua Bắc Đẩu hoặc Thiên Hậu, từ đó xác định bốn hướng.",
+"html": "<div class=\"prose\"><h3>1. Chòm sao</h3><p>Gấu Lớn, Gấu Nhỏ, Thiên Hậu.</p><h3>2. Tìm sao Bắc Cực</h3><p>5 lần β α hoặc 7 lần γ δ.</p><h3>3. Phương hướng</h3><p>Nhìn sao Bắc Cực: Bắc trước mặt, Đông bên phải.</p></div>",
+"ex": [
+{
+"q": "Trái Đất quay một vòng trong khoảng 24 giờ. Sau 3 giờ, chòm Bắc Đẩu quay quanh sao Bắc Cực được một góc bao nhiêu?",
+"en": [
+"How far do stars turn in 3 hours?",
+"",
+""
+],
+"sol": "<p>Mỗi giờ quay 360° : 24 = 15°.</p><p>Sau 3 giờ: 3 × 15° = 45°.</p><p><b>Đáp số:</b> 45°</p>",
+"hint": "Một vòng 360° ứng với 24 giờ."
+},
+{
+"q": "Trên bản đồ sao, đoạn β α của Bắc Đẩu dài 1,2 cm. Sao Bắc Cực cách α (theo đường kéo dài) bao nhiêu xăngtimét?",
+"en": [
+"How far is Polaris from α on the map?",
+"",
+""
+],
+"sol": "<p>Khoảng cách cần đi bằng 5 lần đoạn β α.</p><p>5 × 1,2 = 6,0 cm.</p><p><b>Đáp số:</b> 6,0 cm</p>",
+"hint": "Nhân đoạn β α với 5."
+},
+{
+"q": "Một người thấy sao Bắc Cực ở độ cao 21° so với đường chân trời. Người đó đang ở khoảng vĩ độ nào? Gần thành phố nào của Việt Nam?",
+"en": [
+"Altitude of Polaris is 21°. Where are you?",
+"",
+""
+],
+"sol": "<p>Độ cao sao Bắc Cực xấp xỉ vĩ độ.</p><p>Vĩ độ khoảng 21° Bắc, gần Hà Nội.</p><p><b>Đáp số:</b> Khoảng 21° Bắc (Hà Nội)</p>",
+"hint": "Độ cao của sao Bắc Cực bằng vĩ độ."
+},
+{
+"q": "Đứng nhìn thẳng sao Bắc Cực. Muốn đi về hướng Đông Nam thì quay người sang phía nào một góc bao nhiêu?",
+"en": [
+"Turn how far to face south-east?",
+"",
+""
+],
+"sol": "<p>Trước mặt là Bắc, tay phải là Đông.</p><p>Đông Nam lệch 135° so với Bắc: quay sang phải 135°.</p><p><b>Đáp số:</b> Quay phải 135°</p>",
+"hint": "Vẽ la bàn: Bắc 0°, Đông 90°, Nam 180°."
+}
+],
+"quiz": [
+{
+"q": "Bầu trời được chia thành bao nhiêu chòm sao?",
+"o": [
+"88",
+"12",
+"7",
+"100"
+],
+"a": 0,
+"e": "88 chòm sao.",
+"en": [
+"How many constellations?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chòm Thiên Hậu có dạng",
+"o": [
+"cái gàu",
+"chữ W hoặc M",
+"vòng tròn",
+"hình vuông"
+],
+"a": 1,
+"e": "5 sao.",
+"en": [
+"Cassiopeia is shaped like",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhìn thẳng sao Bắc Cực, tay phải chỉ hướng",
+"o": [
+"Tây",
+"Đông",
+"Nam",
+"Bắc"
+],
+"a": 1,
+"e": "Đông.",
+"en": [
+"Facing Polaris, your right hand points",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Gấu Lớn dễ quan sát vào mùa",
+"o": [
+"xuân",
+"thu",
+"đông",
+"chỉ mùa hạ"
+],
+"a": 0,
+"e": "Mùa xuân.",
+"en": [
+"Ursa Major is best seen in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở bán cầu Bắc, độ cao sao Bắc Cực xấp xỉ",
+"o": [
+"kinh độ",
+"giờ địa phương",
+"vĩ độ",
+"độ cao địa hình"
+],
+"a": 2,
+"e": "Vĩ độ.",
+"en": [
+"Altitude of Polaris is about",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 1
+},
+{
+"id": "112.2",
+"title": "Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao",
+"sim": null,
+"phet": [
+[
+"Hệ Mặt Trời của tôi · My solar system",
+"my-solar-system",
+"Dựng hệ Mặt Trời – hành tinh và quan sát quỹ đạo."
+],
+[
+"Hấp dẫn và quỹ đạo · Gravity and orbits",
+"gravity-and-orbits",
+"Bật quỹ đạo Trái Đất và Mặt Trăng."
+]
+],
+"en": {
+"title": "Apparent motion of the Sun, Moon and planets",
+"sum": "Apparent motions follow from the real motions of the Earth, Moon and planets.",
+"vocab": [
+[
+"hệ Mặt Trời",
+"Solar System"
+],
+[
+"hành tinh",
+"planet"
+],
+[
+"chu kì",
+"period"
+],
+[
+"pha của Mặt Trăng",
+"phase of the Moon"
+],
+[
+"trăng non",
+"new moon"
+],
+[
+"trăng tròn",
+"full moon"
+],
+[
+"trăng lưỡi liềm",
+"crescent"
+],
+[
+"trăng bán nguyệt",
+"quarter moon"
+],
+[
+"Kim tinh",
+"Venus"
+],
+[
+"Thuỷ tinh",
+"Mercury"
+],
+[
+"địa tâm",
+"geocentric"
+],
+[
+"nhật tâm",
+"heliocentric"
+],
+[
+"phân",
+"equinox"
+],
+[
+"chí",
+"solstice"
+]
+]
+},
+"goal": "Chuyển động nhìn thấy của thiên thể được giải thích bằng chuyển động thật của Trái Đất, Mặt Trăng và các hành tinh.",
+"html": "<div class=\"prose\"><h3>1. Mặt Trời</h3><p>Mọc Đông lặn Tây; đường đi đổi theo mùa.</p><h3>2. Mặt Trăng</h3><p>Pha với chu kì 29,5 ngày; mọc muộn dần.</p><h3>3. Kim tinh, Thuỷ tinh</h3><p>Sao Mai, sao Hôm; chỉ gần Mặt Trời.</p></div>",
+"ex": [
+{
+"q": "Chu kì pha của Mặt Trăng là 29,5 ngày. Mỗi ngày Mặt Trăng tiến thêm bao nhiêu độ so với Mặt Trời?",
+"en": [
+"Angle gained per day?",
+"",
+""
+],
+"sol": "<p>360° : 29,5 ≈ 12,2°.</p><p><b>Đáp số:</b> Khoảng 12,2°</p>",
+"hint": "Chia 360° cho chu kì."
+},
+{
+"q": "Vì vậy mỗi ngày trăng mọc muộn hơn khoảng bao nhiêu phút? (Trời quay 15° mỗi giờ.)",
+"en": [
+"How much later does the Moon rise each day?",
+"",
+""
+],
+"sol": "<p>t = 12,2 : 15 giờ.</p><p>t ≈ 0,81 giờ ≈ 49 phút.</p><p><b>Đáp số:</b> Khoảng 49 phút</p>",
+"hint": "Đổi góc thành thời gian: 15° ứng với 1 giờ."
+},
+{
+"q": "Kim tinh cách Mặt Trời tối đa 48°. Sau khi Mặt Trời lặn, nhiều nhất bao lâu thì Kim tinh cũng lặn (ước lượng)?",
+"en": [
+"At most how long after sunset does Venus set?",
+"",
+""
+],
+"sol": "<p>Bầu trời quay 15° mỗi giờ.</p><p>48 : 15 = 3,2 giờ.</p><p><b>Đáp số:</b> Khoảng 3,2 giờ</p>",
+"hint": "Chia góc cách cho 15° mỗi giờ."
+},
+{
+"q": "Ở TP. Hồ Chí Minh (vĩ độ 10,8° Bắc), ngày Xuân phân giữa trưa Mặt Trời ở độ cao bao nhiêu?",
+"en": [
+"Noon altitude of the Sun at the equinox?",
+"",
+""
+],
+"sol": "<p>h=90°-φ</p><p>h = 90° − 10,8° = 79,2°.</p><p><b>Đáp số:</b> 79,2°</p>",
+"hint": "Ngày phân Mặt Trời ở trên xích đạo trời."
+}
+],
+"quiz": [
+{
+"q": "Hệ Mặt Trời có mấy hành tinh?",
+"o": [
+"8",
+"7",
+"9",
+"10"
+],
+"a": 0,
+"e": "8 hành tinh.",
+"en": [
+"How many planets?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chu kì pha của Mặt Trăng khoảng",
+"o": [
+"7 ngày",
+"15 ngày",
+"29,5 ngày",
+"365 ngày"
+],
+"a": 2,
+"e": "Tháng âm lịch.",
+"en": [
+"The phase period is about",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ngày dài nhất ở Việt Nam rơi vào khoảng",
+"o": [
+"22/12",
+"22/6",
+"21/3",
+"23/9"
+],
+"a": 1,
+"e": "Hạ chí.",
+"en": [
+"The longest day is about",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mô hình nhật tâm do ai đề xuất?",
+"o": [
+"Gagarin",
+"Ptolemy",
+"Newton",
+"Copernicus"
+],
+"a": 3,
+"e": "Copernicus.",
+"en": [
+"Who proposed the heliocentric model in the 16th century?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ptolemy cho rằng tâm vũ trụ là",
+"o": [
+"Trái Đất",
+"Mặt Trời",
+"sao Bắc Cực",
+"Mộc tinh"
+],
+"a": 0,
+"e": "Địa tâm.",
+"en": [
+"Ptolemy’s centre was",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 2
+},
+{
+"id": "112.3",
+"title": "Nhật thực, nguyệt thực, thuỷ triều",
+"sim": null,
+"phet": [
+[
+"Hấp dẫn và quỹ đạo · Gravity and orbits",
+"gravity-and-orbits",
+"Bật Mặt Trăng và quan sát lúc ba vật thẳng hàng."
+],
+[
+"Hệ Mặt Trời của tôi · My solar system",
+"my-solar-system",
+"Thử hệ ba vật Mặt Trời – Trái Đất – Mặt Trăng."
+]
+],
+"en": {
+"title": "Eclipses and tides",
+"sum": "Eclipses and tides follow from the geometry and gravity of the Sun, Earth and Moon.",
+"vocab": [
+[
+"nhật thực",
+"solar eclipse"
+],
+[
+"nguyệt thực",
+"lunar eclipse"
+],
+[
+"toàn phần",
+"total"
+],
+[
+"một phần",
+"partial"
+],
+[
+"hình khuyên",
+"annular"
+],
+[
+"vùng bóng tối",
+"umbra"
+],
+[
+"vùng nửa tối",
+"penumbra"
+],
+[
+"vành nhật hoa",
+"corona"
+],
+[
+"thẳng hàng",
+"alignment"
+],
+[
+"mặt phẳng quỹ đạo",
+"orbital plane"
+],
+[
+"thuỷ triều",
+"tide"
+],
+[
+"triều cường",
+"spring tide"
+],
+[
+"triều kém",
+"neap tide"
+],
+[
+"lực hấp dẫn",
+"gravitational force"
+]
+]
+},
+"goal": "Thiên thực và thuỷ triều là hệ quả của vị trí tương đối và lực hấp dẫn giữa Mặt Trời, Trái Đất, Mặt Trăng.",
+"html": "<div class=\"prose\"><h3>1. Nhật thực</h3><p>Mặt Trăng che Mặt Trời; toàn phần, một phần, hình khuyên.</p><h3>2. Nguyệt thực</h3><p>Trái Đất che; trăng tròn; màu đỏ nâu.</p><h3>3. Thuỷ triều</h3><p>Triều cường và triều kém.</p></div>",
+"ex": [
+{
+"q": "Đường kính Mặt Trời 1,39·10⁶ km, cách ta 1,50·10⁸ km; Mặt Trăng 3470 km, cách 384 000 km. Tính tỉ số đường kính trên khoảng cách của mỗi thiên thể.",
+"en": [
+"Compare diameter/distance ratios.",
+"",
+""
+],
+"sol": "<p>Mặt Trời: 1,39·10⁶ : 1,50·10⁸ ≈ 0,0093.</p><p>Mặt Trăng: 3470 : 384 000 ≈ 0,0090.</p><p>Hai tỉ số gần bằng nhau nên hai thiên thể trông gần như cùng cỡ.</p><p><b>Đáp số:</b> ≈ 0,0093 và 0,0090</p>",
+"hint": "Góc nhìn tỉ lệ với đường kính chia khoảng cách."
+},
+{
+"q": "Ánh sáng từ Mặt Trăng (cách 384 000 km) đến Trái Đất mất bao lâu?",
+"en": [
+"Light travel time from the Moon?",
+"",
+""
+],
+"sol": "<p>t=<span class=\"fr\"><span>d</span><span>c</span></span></p><p>t = 3,84·10⁸ : 3·10⁸ = 1,28 s.</p><p><b>Đáp số:</b> 1,28 s</p>",
+"hint": "Đổi kilômét ra mét."
+},
+{
+"q": "Trái Đất quay quanh Mặt Trời trên quỹ đạo gần tròn bán kính 1,5·10⁸ km trong 365,25 ngày. Tính tốc độ theo km/s.",
+"en": [
+"Earth’s orbital speed?",
+"",
+""
+],
+"sol": "<p>v=2 π <span class=\"fr\"><span>r</span><span>T</span></span></p><p>T = 365,25 × 86 400 ≈ 3,156·10⁷ s.</p><p>v = 9,42·10⁸ : 3,156·10⁷ ≈ 29,9 km/s.</p><p><b>Đáp số:</b> v ≈ 30 km/s</p>",
+"hint": "Chu vi quỹ đạo chia chu kì."
+},
+{
+"q": "Một ngày triều lên lúc 6 h 00. Ước tính lần triều lên tiếp theo.",
+"en": [
+"Next high tide after 6:00?",
+"",
+""
+],
+"sol": "<p>Hai lần triều lên cách nhau khoảng 12 h 25 min.</p><p>6 h 00 + 12 h 25 = 18 h 25.</p><p><b>Đáp số:</b> Khoảng 18 h 25</p>",
+"hint": "Cộng 12 giờ 25 phút."
+}
+],
+"quiz": [
+{
+"q": "Nhật thực xảy ra khi",
+"o": [
+"ba vật vuông góc",
+"Trái Đất ở giữa",
+"Mặt Trời ở giữa",
+"Mặt Trăng ở giữa Mặt Trời và Trái Đất"
+],
+"a": 3,
+"e": "Mặt Trăng che.",
+"en": [
+"A solar eclipse occurs when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhật thực hình khuyên xảy ra khi Mặt Trăng",
+"o": [
+"rất gần Trái Đất",
+"tròn",
+"ở xa Trái Đất nên không che hết Mặt Trời",
+"ở sau Trái Đất"
+],
+"a": 2,
+"e": "Góc nhìn nhỏ hơn.",
+"en": [
+"An annular eclipse happens when the Moon is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vành nhật hoa quan sát được khi",
+"o": [
+"nhật thực toàn phần",
+"nguyệt thực",
+"trăng tròn",
+"triều kém"
+],
+"a": 0,
+"e": "Toàn phần.",
+"en": [
+"The corona is visible during",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường kính Mặt Trăng bằng khoảng",
+"o": [
+"bằng Trái Đất",
+"2 lần Trái Đất",
+"1/100 Trái Đất",
+"1/4 đường kính Trái Đất"
+],
+"a": 3,
+"e": "1/4.",
+"en": [
+"The Moon’s diameter is about",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trái Đất tự quay một vòng mất khoảng",
+"o": [
+"23 h 56 min",
+"12 h",
+"48 h",
+"365 ngày"
+],
+"a": 0,
+"e": "Ngày sao.",
+"en": [
+"One rotation of the Earth takes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 3
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Sao Bắc Cực thuộc chòm",
+"o": [
+"Gấu Nhỏ",
+"Gấu Lớn",
+"Thiên Hậu",
+"Lạp Hộ"
+],
+"a": 0,
+"e": "Đầu cán gàu Gấu Nhỏ.",
+"en": [
+"Polaris belongs to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhóm Bắc Đẩu gồm mấy sao chính?",
+"o": [
+"5",
+"6",
+"9",
+"7"
+],
+"a": 3,
+"e": "7 sao.",
+"en": [
+"The Big Dipper has how many stars?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Từ Bắc Đẩu, kéo dài đoạn β α thêm mấy lần thì gặp sao Bắc Cực?",
+"o": [
+"10 lần",
+"7 lần",
+"2 lần",
+"5 lần"
+],
+"a": 3,
+"e": "Cách 1.",
+"en": [
+"Extend β α how many times?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sao Bắc Cực gần như đứng yên vì",
+"o": [
+"nó rất sáng",
+"nó nằm gần đường kéo dài trục quay của Trái Đất",
+"nó rất gần Trái Đất",
+"nó không quay quanh gì"
+],
+"a": 1,
+"e": "Gần trục quay.",
+"en": [
+"Polaris barely moves because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Các sao trên bầu trời đêm chuyển động nhìn thấy theo chiều",
+"o": [
+"Tây sang Đông",
+"Bắc sang Nam",
+"đứng yên hết",
+"Đông sang Tây"
+],
+"a": 3,
+"e": "Do Trái Đất tự quay.",
+"en": [
+"Stars appear to move",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở gần xích đạo, sao Bắc Cực",
+"o": [
+"ở đỉnh đầu",
+"ở hướng Nam",
+"sát đường chân trời hướng Bắc",
+"không tồn tại"
+],
+"a": 2,
+"e": "Vĩ độ gần 0°.",
+"en": [
+"Near the equator Polaris is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong một giờ, các sao quay quanh sao Bắc Cực khoảng",
+"o": [
+"1°",
+"30°",
+"15°",
+"90°"
+],
+"a": 2,
+"e": "360° : 24.",
+"en": [
+"In one hour stars turn about",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hành tinh đá là",
+"o": [
+"Mộc tinh",
+"Hoả tinh",
+"Thổ tinh",
+"Hải Vương tinh"
+],
+"a": 1,
+"e": "Hoả tinh.",
+"en": [
+"A rocky planet is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vành đai tiểu hành tinh nằm giữa",
+"o": [
+"Trái Đất và Hoả tinh",
+"Mộc tinh và Thổ tinh",
+"Hoả tinh và Mộc tinh",
+"Kim tinh và Trái Đất"
+],
+"a": 2,
+"e": "Giữa Hoả và Mộc.",
+"en": [
+"The asteroid belt lies between",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sao Mai thực ra là",
+"o": [
+"Kim tinh",
+"Mộc tinh",
+"sao Bắc Cực",
+"Hoả tinh"
+],
+"a": 0,
+"e": "Kim tinh.",
+"en": [
+"The morning star is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trăng tròn mọc lúc khoảng",
+"o": [
+"0 h",
+"18 h",
+"6 h",
+"12 h"
+],
+"a": 1,
+"e": "Đối diện Mặt Trời.",
+"en": [
+"The full moon rises around",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ta chỉ thấy một mặt của Mặt Trăng vì",
+"o": [
+"Mặt Trăng không quay",
+"mặt kia luôn tối",
+"Trái Đất không quay",
+"chu kì tự quay bằng chu kì quay quanh Trái Đất"
+],
+"a": 3,
+"e": "Đồng bộ.",
+"en": [
+"We see one face of the Moon because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thuỷ tinh khó quan sát vì",
+"o": [
+"nó quá xa",
+"nó không phản xạ ánh sáng",
+"nó quá lớn",
+"nó luôn ở gần Mặt Trời trên bầu trời"
+],
+"a": 3,
+"e": "Cách tối đa 28°.",
+"en": [
+"Mercury is hard to see because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ngày Xuân phân, Mặt Trời mọc ở",
+"o": [
+"Đông Bắc",
+"Đông Nam",
+"đúng hướng Đông",
+"Tây"
+],
+"a": 2,
+"e": "Đúng Đông.",
+"en": [
+"At the spring equinox the Sun rises",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nguyệt thực chỉ xảy ra vào",
+"o": [
+"ngày không trăng",
+"ngày trăng tròn",
+"trăng bán nguyệt",
+"trăng lưỡi liềm"
+],
+"a": 1,
+"e": "Trăng tròn.",
+"en": [
+"Lunar eclipses only happen at",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Người đứng trong vùng nửa tối của Mặt Trăng thấy",
+"o": [
+"nhật thực toàn phần",
+"nhật thực một phần",
+"nguyệt thực",
+"không gì cả"
+],
+"a": 1,
+"e": "Một phần.",
+"en": [
+"In the penumbra you see",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mặt phẳng quỹ đạo Mặt Trăng nghiêng so với quỹ đạo Trái Đất khoảng",
+"o": [
+"45°",
+"23°",
+"5°",
+"90°"
+],
+"a": 2,
+"e": "5°.",
+"en": [
+"The Moon’s orbit is tilted by about",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thuỷ triều chủ yếu do lực hấp dẫn của",
+"o": [
+"Mộc tinh",
+"sao Bắc Cực",
+"gió",
+"Mặt Trăng"
+],
+"a": 3,
+"e": "Mặt Trăng gần.",
+"en": [
+"Tides are mainly due to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Triều cường xảy ra khi",
+"o": [
+"trăng bán nguyệt",
+"giữa mùa hạ",
+"Mặt Trời, Trái Đất, Mặt Trăng gần thẳng hàng",
+"trời mưa"
+],
+"a": 2,
+"e": "Thẳng hàng.",
+"en": [
+"Spring tides occur when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi nguyệt thực toàn phần, Mặt Trăng thường có màu",
+"o": [
+"xanh lục",
+"đỏ nâu",
+"trắng sáng",
+"tím"
+],
+"a": 1,
+"e": "Ánh sáng khúc xạ qua khí quyển.",
+"en": [
+"In a total lunar eclipse the Moon looks",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một năm có nhiều nhất bao nhiêu lần nhật thực?",
+"o": [
+"5",
+"3",
+"12",
+"2"
+],
+"a": 0,
+"e": "5 lần.",
+"en": [
+"At most how many solar eclipses a year?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+},
+{
+"id": 113,
+"grade": 10,
+"kind": "cd",
+"rn": "III",
+"color": "#15803d",
+"icon": "🌱",
+"title": "Vật lí với giáo dục bảo vệ môi trường",
+"en": "Physics and the environment",
+"desc": "Môi trường, năng lượng, chất ô nhiễm và năng lượng tái tạo.",
+"lessons": [
+{
+"id": "113.1",
+"title": "Sự cần thiết phải bảo vệ môi trường",
+"sim": null,
+"phet": [
+[
+"Hiệu ứng nhà kính · Greenhouse effect",
+"greenhouse-effect",
+"Thêm khí nhà kính và quan sát nhiệt độ."
+],
+[
+"Phân tử và ánh sáng · Molecules and light",
+"molecules-and-light",
+"So sánh phân tử CO₂ và N₂ khi chiếu tia hồng ngoại."
+]
+],
+"en": {
+"title": "Why we must protect the environment",
+"sum": "The environment sustains us; protecting forests and climate needs everyday action.",
+"vocab": [
+[
+"môi trường",
+"environment"
+],
+[
+"tự nhiên",
+"natural"
+],
+[
+"nhân tạo",
+"artificial"
+],
+[
+"ô nhiễm",
+"pollution"
+],
+[
+"biến đổi khí hậu",
+"climate change"
+],
+[
+"nóng lên toàn cầu",
+"global warming"
+],
+[
+"đa dạng sinh học",
+"biodiversity"
+],
+[
+"hệ sinh thái",
+"ecosystem"
+],
+[
+"độ che phủ rừng",
+"forest cover"
+],
+[
+"trồng rừng",
+"reforestation"
+],
+[
+"phát triển bền vững",
+"sustainable development"
+],
+[
+"tái chế",
+"recycling"
+],
+[
+"tiết kiệm năng lượng",
+"energy saving"
+],
+[
+"khí thải",
+"emissions"
+]
+]
+},
+"goal": "Môi trường gắn với con người; rừng, khí hậu, đa dạng sinh học cần được bảo vệ bằng hành động cụ thể.",
+"html": "<div class=\"prose\"><h3>1. Môi trường</h3><p>Tự nhiên, xã hội, nhân tạo.</p><h3>2. Vấn đề</h3><p>Biến đổi khí hậu, mất đa dạng sinh học, mất rừng.</p><h3>3. Hành động</h3><p>Tiết kiệm, tái chế, trồng rừng.</p></div>",
+"ex": [
+{
+"q": "Độ che phủ rừng Việt Nam tăng từ 27,8 % (1990) lên 42 % (2019). Tăng bao nhiêu điểm phần trăm?",
+"en": [
+"Increase in forest cover 1990–2019?",
+"",
+""
+],
+"sol": "<p>42 − 27,8 = 14,2 điểm phần trăm.</p><p><b>Đáp số:</b> 14,2 điểm %</p>",
+"hint": "Lấy độ che phủ năm sau trừ năm trước."
+},
+{
+"q": "Năm 2019 rừng tự nhiên 10 292 nghìn ha, rừng trồng 4317 nghìn ha. Tổng diện tích rừng và tỉ lệ rừng trồng?",
+"en": [
+"Total forest area and planted share in 2019?",
+"",
+""
+],
+"sol": "<p>Tổng = 10 292 + 4317 = 14 609 nghìn ha.</p><p>Tỉ lệ rừng trồng: 4317 : 14 609 ≈ 29,6 %.</p><p><b>Đáp số:</b> 14 609 nghìn ha; 29,6 %</p>",
+"hint": "Cộng hai loại rừng rồi chia."
+},
+{
+"q": "Trồng một tỉ cây trong 5 năm, trung bình mỗi ngày phải trồng bao nhiêu cây?",
+"en": [
+"Trees per day to plant one billion in 5 years?",
+"",
+""
+],
+"sol": "<p>1·10⁹ : (5 × 365) ≈ 548 000 cây/ngày.</p><p><b>Đáp số:</b> Khoảng 548 000 cây</p>",
+"hint": "5 năm là khoảng 1825 ngày."
+},
+{
+"q": "Một vòi nước rò 1 giọt/giây, 20 giọt = 1 mL. Một ngày lãng phí bao nhiêu lít?",
+"en": [
+"How much water does a dripping tap waste per day?",
+"",
+""
+],
+"sol": "<p>Số giọt: 86 400.</p><p>Thể tích: 86 400 : 20 = 4320 mL = 4,32 L.</p><p><b>Đáp số:</b> 4,32 L</p>",
+"hint": "Một ngày có 86 400 giây."
+}
+],
+"quiz": [
+{
+"q": "Ngày Môi trường thế giới là",
+"o": [
+"5/6",
+"22/4",
+"1/1",
+"20/11"
+],
+"a": 0,
+"e": "5/6.",
+"en": [
+"World Environment Day is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hệ quả của nóng lên toàn cầu",
+"o": [
+"mực nước biển dâng",
+"băng dày thêm",
+"ít bão hơn",
+"mực nước biển hạ"
+],
+"a": 0,
+"e": "Băng tan.",
+"en": [
+"A result of global warming",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Độ che phủ rừng năm 1943 khoảng",
+"o": [
+"27,8 %",
+"10 %",
+"60 %",
+"43 %"
+],
+"a": 3,
+"e": "43 %.",
+"en": [
+"Forest cover in 1943",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Suy giảm đa dạng sinh học là",
+"o": [
+"tăng diện tích rừng",
+"tăng số loài",
+"giảm số loài và hệ sinh thái",
+"giảm mực nước biển"
+],
+"a": 2,
+"e": "Giảm loài.",
+"en": [
+"Biodiversity loss means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phát triển bền vững là",
+"o": [
+"khai thác tối đa hôm nay",
+"đáp ứng nhu cầu hiện tại mà không tổn hại thế hệ sau",
+"không phát triển",
+"chỉ phát triển công nghiệp"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Sustainable development means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 1
+},
+{
+"id": "113.2",
+"title": "Tác động của việc sử dụng năng lượng hiện nay đối với Việt Nam",
+"sim": null,
+"phet": [
+[
+"Các dạng năng lượng · Energy forms",
+"energy-forms-and-changes",
+"Theo dõi năng lượng chuyển hoá trong hệ thống."
+],
+[
+"Máy phát điện · Generator",
+"generator",
+"Quan sát nước hoặc nam châm quay máy phát."
+]
+],
+"en": {
+"title": "Energy use and its impact on Vietnam",
+"sum": "Heavy fossil-fuel use harms the climate; saving energy and renewables are the way forward.",
+"vocab": [
+[
+"than đá",
+"coal"
+],
+[
+"dầu mỏ",
+"petroleum"
+],
+[
+"khí thiên nhiên",
+"natural gas"
+],
+[
+"thuỷ điện",
+"hydropower"
+],
+[
+"năng lượng mặt trời",
+"solar energy"
+],
+[
+"năng lượng gió",
+"wind energy"
+],
+[
+"địa nhiệt",
+"geothermal energy"
+],
+[
+"nhiên liệu hoá thạch",
+"fossil fuel"
+],
+[
+"cơ cấu năng lượng",
+"energy mix"
+],
+[
+"tiêu thụ",
+"consumption"
+],
+[
+"hiệu suất",
+"efficiency"
+],
+[
+"khí nhà kính",
+"greenhouse gas"
+],
+[
+"nước biển dâng",
+"sea-level rise"
+],
+[
+"công suất",
+"power"
+]
+]
+},
+"goal": "Sử dụng năng lượng hoá thạch nhiều gây ô nhiễm và biến đổi khí hậu; tiết kiệm và chuyển sang năng lượng tái tạo.",
+"html": "<div class=\"prose\"><h3>1. Nguồn</h3><p>Than, dầu, khí, thuỷ điện, mặt trời, gió.</p><h3>2. Cơ cấu</h3><p>Hoá thạch vẫn chiếm phần lớn.</p><h3>3. Tác động</h3><p>Khí nhà kính, ô nhiễm, nước biển dâng.</p></div>",
+"ex": [
+{
+"q": "Tiêu thụ than tăng từ 7,8 triệu tấn (1995) lên 81,3 triệu tấn (2020). Tăng gấp mấy lần?",
+"en": [
+"How many times did coal use grow?",
+"",
+""
+],
+"sol": "<p>81,3 : 7,8 ≈ 10,4 lần.</p><p><b>Đáp số:</b> Khoảng 10,4 lần</p>",
+"hint": "Chia số sau cho số trước."
+},
+{
+"q": "Máy lạnh công suất 1,0 kW chạy 8 giờ mỗi ngày trong 30 ngày tiêu thụ bao nhiêu kW·h?",
+"en": [
+"Energy used by a 1.0 kW air conditioner in 30 days?",
+"",
+""
+],
+"sol": "<p>A=P t</p><p>A = 1,0 × 8 × 30 = 240 kW·h.</p><p><b>Đáp số:</b> 240 kW·h</p>",
+"hint": "Điện năng bằng công suất nhân thời gian."
+},
+{
+"q": "Giả sử phát 1 kW·h điện thải 0,7 kg CO₂. Lượng điện ở ví dụ trên ứng với bao nhiêu CO₂?",
+"en": [
+"CO₂ for 240 kW·h at 0.7 kg per kW·h?",
+"",
+""
+],
+"sol": "<p>240 × 0,7 = 168 kg CO₂.</p><p><b>Đáp số:</b> 168 kg</p>",
+"hint": "Hệ số phát thải là giá trị giả định."
+},
+{
+"q": "Theo cơ cấu 2019: than 25,3 %, dầu 34,4 %, khí 2,1 %. Nhiên liệu hoá thạch chiếm bao nhiêu phần trăm?",
+"en": [
+"Fossil share in 2019?",
+"",
+""
+],
+"sol": "<p>25,3 + 34,4 + 2,1 = 61,8 %.</p><p><b>Đáp số:</b> 61,8 %</p>",
+"hint": "Cộng ba thành phần hoá thạch."
+}
+],
+"quiz": [
+{
+"q": "Nguồn nào là nhiên liệu hoá thạch?",
+"o": [
+"ánh sáng Mặt Trời",
+"gió",
+"than đá",
+"thuỷ triều"
+],
+"a": 2,
+"e": "Than.",
+"en": [
+"Which is a fossil fuel?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thuỷ điện Việt Nam hiện",
+"o": [
+"đã gần khai thác hết",
+"không có tiềm năng",
+"chỉ có ở miền Tây",
+"chưa khai thác"
+],
+"a": 0,
+"e": "Gần hết.",
+"en": [
+"Hydropower in Vietnam is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong cơ cấu năm 2019, thành phần chiếm nhiều nhất là",
+"o": [
+"dầu và sản phẩm dầu",
+"than",
+"khí",
+"năng lượng phi thương mại"
+],
+"a": 0,
+"e": "34,4 %.",
+"en": [
+"Largest share in 2019",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vùng Việt Nam dễ bị ảnh hưởng nhất bởi nước biển dâng",
+"o": [
+"đồng bằng sông Cửu Long",
+"Tây Nguyên",
+"vùng núi phía Bắc",
+"cao nguyên"
+],
+"a": 0,
+"e": "Đồng bằng thấp.",
+"en": [
+"Most exposed region",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhiệt độ đặt máy lạnh tiết kiệm điện",
+"o": [
+"16 °C",
+"10 °C",
+"khoảng 26 °C",
+"35 °C"
+],
+"a": 2,
+"e": "26 °C.",
+"en": [
+"A good AC setting",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 2
+},
+{
+"id": "113.3",
+"title": "Sơ lược về các chất gây ô nhiễm môi trường",
+"sim": null,
+"phet": [
+[
+"Thang pH · pH scale",
+"ph-scale",
+"Đo pH nước mưa, giấm, xà phòng."
+],
+[
+"Phân tử và ánh sáng · Molecules and light",
+"molecules-and-light",
+"Chiếu tia tử ngoại, hồng ngoại lên O₃ và CO₂."
+]
+],
+"en": {
+"title": "Main environmental pollutants",
+"sum": "Fossil fuels, radioactive waste and CFCs pollute; laws and cleaner technology help.",
+"vocab": [
+[
+"chất ô nhiễm",
+"pollutant"
+],
+[
+"nhiên liệu hoá thạch",
+"fossil fuel"
+],
+[
+"bụi mịn",
+"fine particles"
+],
+[
+"mưa acid",
+"acid rain"
+],
+[
+"độ pH",
+"pH"
+],
+[
+"phóng xạ",
+"radioactivity"
+],
+[
+"chất thải hạt nhân",
+"nuclear waste"
+],
+[
+"liều lượng (sievert)",
+"dose (sievert)"
+],
+[
+"tầng ozone",
+"ozone layer"
+],
+[
+"tia tử ngoại",
+"ultraviolet rays"
+],
+[
+"khí CFC",
+"CFC gases"
+],
+[
+"tràn dầu",
+"oil spill"
+],
+[
+"nghị định thư",
+"protocol"
+],
+[
+"công ước",
+"convention"
+]
+]
+},
+"goal": "Chất ô nhiễm từ hoá thạch, phóng xạ, CFC gây mưa acid, ô nhiễm, thủng ozone; cần công ước và hành động.",
+"html": "<div class=\"prose\"><h3>1. Không khí</h3><p>CO₂, SO₂, NOₓ, bụi; mưa acid pH < 5,6.</p><h3>2. Phóng xạ, ozone</h3><p>Chất thải hạt nhân; CFC phá ozone.</p><h3>3. Công ước</h3><p>Rio, Montreal, Kyoto.</p></div>",
+"ex": [
+{
+"q": "Đốt 1 tấn than chứa 1 % lưu huỳnh theo khối lượng. Tạo ra bao nhiêu kg SO₂? (S = 32, O₂ = 32.)",
+"en": [
+"SO₂ from 1 t coal with 1 % sulfur?",
+"",
+""
+],
+"sol": "<p>Khối lượng S: 1 % × 1000 = 10 kg.</p><p>S + O₂ → SO₂: 32 g S tạo 64 g SO₂.</p><p>Khối lượng SO₂: 10 × 2 = 20 kg.</p><p><b>Đáp số:</b> 20 kg</p>",
+"hint": "Khối lượng SO₂ gấp đôi khối lượng S."
+},
+{
+"q": "Đốt 1 kg carbon tạo bao nhiêu kg CO₂? (C = 12, O₂ = 32.)",
+"en": [
+"CO₂ from 1 kg carbon?",
+"",
+""
+],
+"sol": "<p>C + O₂ → CO₂: 12 g C tạo 44 g CO₂.</p><p>1 × 44 : 12 ≈ 3,67 kg.</p><p><b>Đáp số:</b> ≈ 3,67 kg</p>",
+"hint": "Tỉ lệ khối lượng 44 : 12."
+},
+{
+"q": "Nước mưa bình thường pH khoảng 5,6; một cơn mưa acid pH = 4,6. Nồng độ H⁺ tăng mấy lần?",
+"en": [
+"pH 5.6 → 4.6: how many times more H⁺?",
+"",
+""
+],
+"sol": "<p>pH giảm 1 đơn vị thì nồng độ H⁺ tăng 10 lần.</p><p><b>Đáp số:</b> 10 lần</p>",
+"hint": "Thang pH theo lũy thừa của 10."
+},
+{
+"q": "Một người được chụp X-quang liều 0,1 mSv mỗi lần. Chụp 5 lần nhận tổng liều bao nhiêu? So với liều nền tự nhiên khoảng 2,4 mSv/năm.",
+"en": [
+"Total dose of 5 chest X-rays?",
+"",
+""
+],
+"sol": "<p>Tổng = 5 × 0,1 = 0,5 mSv.</p><p>Nhỏ hơn nhiều liều nền một năm.</p><p><b>Đáp số:</b> 0,5 mSv</p>",
+"hint": "Cộng các liều."
+}
+],
+"quiz": [
+{
+"q": "Mưa được gọi là mưa acid khi pH",
+"o": [
+"nhỏ hơn 5,6",
+"bằng 7",
+"lớn hơn 8",
+"bằng 14"
+],
+"a": 0,
+"e": "pH < 5,6.",
+"en": [
+"Acid rain has pH",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tầng ozone giúp",
+"o": [
+"giữ nhiệt cho Trái Đất",
+"hấp thụ phần lớn tia tử ngoại",
+"phản xạ sóng vô tuyến",
+"tạo mưa"
+],
+"a": 1,
+"e": "Lá chắn UV.",
+"en": [
+"The ozone layer",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị sievert dùng để đo",
+"o": [
+"liều phóng xạ tương đương",
+"công suất",
+"độ pH",
+"nhiệt độ"
+],
+"a": 0,
+"e": "Sv.",
+"en": [
+"The sievert measures",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nghị định thư bảo vệ tầng ozone là",
+"o": [
+"Montreal",
+"Kyoto",
+"Paris",
+"Basel"
+],
+"a": 0,
+"e": "1987.",
+"en": [
+"The ozone protocol is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sự cố nào phá huỷ hệ sinh thái biển?",
+"o": [
+"nhật thực",
+"gió mùa",
+"thuỷ triều",
+"tràn dầu"
+],
+"a": 3,
+"e": "Dầu tràn.",
+"en": [
+"Which harms marine life?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 3
+},
+{
+"id": "113.4",
+"title": "Năng lượng tái tạo và một số công nghệ thu năng lượng tái tạo",
+"sim": null,
+"phet": [
+[
+"Các dạng năng lượng · Energy forms",
+"energy-forms-and-changes",
+"Thử nguồn gió, mặt trời, thác nước để thắp đèn."
+],
+[
+"Máy phát điện · Generator",
+"generator",
+"Quay tua-bin và đo điện áp."
+]
+],
+"en": {
+"title": "Renewable energy and how we capture it",
+"sum": "Renewables are clean and sustainable; physics tells us how to use them well.",
+"vocab": [
+[
+"năng lượng tái tạo",
+"renewable energy"
+],
+[
+"năng lượng mặt trời",
+"solar energy"
+],
+[
+"pin quang điện",
+"photovoltaic cell"
+],
+[
+"tua-bin gió",
+"wind turbine"
+],
+[
+"thuỷ điện",
+"hydropower"
+],
+[
+"địa nhiệt",
+"geothermal"
+],
+[
+"năng lượng sóng",
+"wave energy"
+],
+[
+"nhiên liệu sinh học",
+"biofuel"
+],
+[
+"khí sinh học",
+"biogas"
+],
+[
+"bếp năng lượng mặt trời",
+"solar cooker"
+],
+[
+"ống chân không",
+"evacuated tube"
+],
+[
+"cảm ứng điện từ",
+"electromagnetic induction"
+],
+[
+"hiệu suất",
+"efficiency"
+],
+[
+"công suất",
+"power"
+]
+]
+},
+"goal": "Năng lượng tái tạo sạch và bền vững; hiểu nguyên lí Vật lí giúp khai thác hiệu quả.",
+"html": "<div class=\"prose\"><h3>1. Phân loại</h3><p>Tái tạo và không tái tạo.</p><h3>2. Công nghệ</h3><p>Thuỷ điện, pin mặt trời, máy nước nóng, gió, biogas.</p><h3>3. Tính toán</h3><p>Công suất, điện năng, hiệu suất.</p></div>",
+"ex": [
+{
+"q": "Nhà máy thuỷ điện có lưu lượng 100 m³/s, cột nước cao 50 m, hiệu suất 90 %. Tính công suất điện. Lấy khối lượng riêng nước 1000 kg/m³, g = 10 m/s².",
+"en": [
+"Electric power of a hydro plant?",
+"",
+""
+],
+"sol": "<p>P=η ρ Q g h</p><p>P = 0,9 × 1000 × 100 × 10 × 50 = 4,5·10⁷ W.</p><p><b>Đáp số:</b> P = 45 MW</p>",
+"hint": "Công suất bằng công của nước chảy mỗi giây nhân hiệu suất."
+},
+{
+"q": "Tấm pin diện tích 1,0 m², cường độ nắng 1000 W/m², hiệu suất 18 %. Công suất điện? Điện năng trong 5 giờ nắng mạnh?",
+"en": [
+"Power and energy of a 1 m² panel?",
+"",
+""
+],
+"sol": "<p>P=η I S</p><p>P = 0,18 × 1000 × 1,0 = 180 W.</p><p>A = 180 × 5 = 900 W·h = 0,90 kW·h.</p><p><b>Đáp số:</b> 180 W; 0,90 kW·h</p>",
+"hint": "Nhân hiệu suất, cường độ nắng và diện tích."
+},
+{
+"q": "Tua-bin gió bán kính cánh 40 m, gió 8 m/s, khối lượng riêng không khí 1,2 kg/m³. Công suất dòng gió qua diện tích quét? Nếu tua-bin lấy được 40 %, công suất điện gần bằng bao nhiêu?",
+"en": [
+"Wind power through a 40 m rotor at 8 m/s?",
+"",
+""
+],
+"sol": "<p>A = π × 40² ≈ 5027 m².</p><p>P gió = 1,2 × 5027 × 8³ : 2 ≈ 1,54·10⁶ W.</p><p>P điện = 0,4 × 1,54 ≈ 0,62 MW.</p><p><b>Đáp số:</b> ≈ 1,5 MW và 0,62 MW</p>",
+"hint": "Dùng công thức P = ρAv³/2."
+},
+{
+"q": "Đun 2,0 kg nước từ 25 °C đến 100 °C bằng bếp mặt trời công suất có ích 400 W. Mất bao lâu? (c = 4200 J/kg·K.)",
+"en": [
+"Time to boil 2 kg of water with 400 W?",
+"",
+""
+],
+"sol": "<p>Q=m c Δt</p><p>Q = 2,0 × 4200 × 75 = 6,3·10⁵ J.</p><p>t = Q : P = 6,3·10⁵ : 400 ≈ 1575 s ≈ 26 phút.</p><p><b>Đáp số:</b> ≈ 26 phút</p>",
+"hint": "Tính nhiệt lượng rồi chia công suất."
+}
+],
+"quiz": [
+{
+"q": "Nguồn nào là năng lượng tái tạo?",
+"o": [
+"dầu",
+"than",
+"gió",
+"khí đốt"
+],
+"a": 2,
+"e": "Gió.",
+"en": [
+"Which is renewable?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Pin quang điện biến đổi",
+"o": [
+"nhiệt thành cơ năng",
+"cơ năng thành ánh sáng",
+"quang năng thành điện năng",
+"hoá năng thành nhiệt"
+],
+"a": 2,
+"e": "Quang điện.",
+"en": [
+"PV cells convert",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ gió tăng gấp đôi, công suất gió tăng",
+"o": [
+"2 lần",
+"16 lần",
+"4 lần",
+"8 lần"
+],
+"a": 3,
+"e": "v³.",
+"en": [
+"Doubling wind speed multiplies power by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhà máy địa nhiệt Krafla ở",
+"o": [
+"Iceland",
+"Việt Nam",
+"Brazil",
+"Ai Cập"
+],
+"a": 0,
+"e": "Iceland.",
+"en": [
+"Krafla is in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bộ phận của bếp mặt trời dùng để hội tụ ánh sáng",
+"o": [
+"kính phân kì",
+"gương cầu lõm",
+"quạt",
+"nam châm"
+],
+"a": 1,
+"e": "Gương lõm.",
+"en": [
+"Solar cookers concentrate light with",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 4
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Hội nghị về môi trường ở Stockholm diễn ra năm",
+"o": [
+"1945",
+"2021",
+"1997",
+"1972"
+],
+"a": 3,
+"e": "1972.",
+"en": [
+"The Stockholm conference was in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Môi trường nhân tạo gồm",
+"o": [
+"núi, sông",
+"rừng nguyên sinh",
+"nhà cửa, đường sá, nhà máy",
+"khí quyển"
+],
+"a": 2,
+"e": "Do con người tạo ra.",
+"en": [
+"The artificial environment includes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Độ che phủ rừng Việt Nam thấp nhất (theo bảng) vào năm",
+"o": [
+"1943",
+"1990",
+"2019",
+"1976"
+],
+"a": 1,
+"e": "27,8 %.",
+"en": [
+"Lowest forest cover year",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Việc làm nào giảm rác thải?",
+"o": [
+"dùng túi nylon một lần",
+"phân loại và tái chế",
+"đốt rác ngoài trời",
+"vứt rác xuống sông"
+],
+"a": 1,
+"e": "Tái chế.",
+"en": [
+"Which reduces waste?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vì sao rừng giúp giảm biến đổi khí hậu?",
+"o": [
+"toả nhiệt",
+"thải CO₂",
+"hấp thụ CO₂",
+"làm nóng đất"
+],
+"a": 2,
+"e": "Quang hợp.",
+"en": [
+"Why do forests help?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trữ lượng than Việt Nam (theo bài) khoảng",
+"o": [
+"3 triệu tấn",
+"3,39 tỉ tấn",
+"300 tỉ tấn",
+"30 nghìn tấn"
+],
+"a": 1,
+"e": "3,39 tỉ tấn.",
+"en": [
+"Coal reserves",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tiêu thụ than 2020 khoảng",
+"o": [
+"7,8 triệu tấn",
+"38 triệu tấn",
+"8,1 tỉ tấn",
+"81,3 triệu tấn"
+],
+"a": 3,
+"e": "81,3 triệu tấn.",
+"en": [
+"Coal use in 2020",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Số giờ nắng hằng năm của Việt Nam khoảng",
+"o": [
+"100 – 200 h",
+"1400 – 3000 h",
+"8000 – 8760 h",
+"500 h"
+],
+"a": 1,
+"e": "1400 – 3000.",
+"en": [
+"Sunshine hours per year",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khí chủ yếu gây hiệu ứng nhà kính khi đốt than",
+"o": [
+"O₂",
+"N₂",
+"He",
+"CO₂"
+],
+"a": 3,
+"e": "CO₂.",
+"en": [
+"Main greenhouse gas from coal",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhiệt độ toàn cầu 2020 cao hơn 1850 – 1900 khoảng",
+"o": [
+"12 °C",
+"0 °C",
+"1,2 °C",
+"5 °C"
+],
+"a": 2,
+"e": "≈ 1,2 °C.",
+"en": [
+"Warming by 2020",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khí chủ yếu gây mưa acid",
+"o": [
+"O₂ và N₂",
+"H₂O và Ar",
+"He và Ne",
+"SO₂ và NOₓ"
+],
+"a": 3,
+"e": "SO₂, NOₓ.",
+"en": [
+"Main gases causing acid rain",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chất chủ yếu phá huỷ tầng ozone",
+"o": [
+"CO₂",
+"N₂",
+"CFC",
+"O₂"
+],
+"a": 2,
+"e": "CFC.",
+"en": [
+"Main ozone destroyer",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sự cố Chernobyl xảy ra năm",
+"o": [
+"2011",
+"1972",
+"1986",
+"1954"
+],
+"a": 2,
+"e": "1986.",
+"en": [
+"Chernobyl happened in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nghị định thư Kyoto ra đời năm",
+"o": [
+"1972",
+"1997",
+"1987",
+"2015"
+],
+"a": 1,
+"e": "1997.",
+"en": [
+"Kyoto Protocol year",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Việt Nam phê chuẩn Nghị định thư Kyoto năm",
+"o": [
+"1992",
+"1998",
+"2016",
+"2002"
+],
+"a": 3,
+"e": "2002.",
+"en": [
+"Vietnam ratified Kyoto in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong nhà máy thuỷ điện, thế năng của nước chuyển thành điện năng nhờ",
+"o": [
+"tua-bin và máy phát điện",
+"pin quang điện",
+"bếp gas",
+"pin hoá học"
+],
+"a": 0,
+"e": "Cảm ứng điện từ.",
+"en": [
+"Hydro converts using",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khí chính trong biogas",
+"o": [
+"O₂",
+"CH₄",
+"N₂",
+"He"
+],
+"a": 1,
+"e": "Methane.",
+"en": [
+"Main gas in biogas",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy nước nóng ống chân không giữ nhiệt nhờ",
+"o": [
+"đốt củi",
+"quạt gió",
+"chân không và hiệu ứng nhà kính",
+"dây điện trở"
+],
+"a": 2,
+"e": "Cách nhiệt.",
+"en": [
+"Evacuated tubes keep heat via",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Địa nhiệt lấy năng lượng từ",
+"o": [
+"Mặt Trăng",
+"gió biển",
+"dòng điện",
+"nhiệt trong lòng đất"
+],
+"a": 3,
+"e": "Lòng đất.",
+"en": [
+"Geothermal comes from",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhiên liệu sinh học chia theo mấy thế hệ (trong bài)?",
+"o": [
+"1",
+"2",
+"6",
+"4"
+],
+"a": 3,
+"e": "4 thế hệ.",
+"en": [
+"Generations of biofuel",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -11627,6 +15293,166 @@ Object.assign(VIDEOS, {
 "t": "WSU Physics Videos – Pressure in Liquids",
 "en": "Pressure in liquids (English)",
 "n": "Quan sát tia nước ở các độ sâu khác nhau.",
+"ne": ""
+}
+],
+"111.1": [
+{
+"id": "vQB12_1lxM4",
+"t": "[Chuyên đề VL 10] Bài 1. Sơ lược về sự phát triển của Vật lí học",
+"en": "History of physics",
+"n": "Ghi lại ba mốc lịch sử em thấy quan trọng nhất.",
+"ne": ""
+},
+{
+"id": "J6qtNLZIWd0",
+"t": "The History of Physics and Its Applications",
+"en": "How physics developed",
+"n": "Which discovery surprised you most? Why?",
+"ne": ""
+}
+],
+"111.2": [
+{
+"id": "NJemcuc7in0",
+"t": "VẬT LÍ 10 - Chuyên đề 1 - Bài 2. GIỚI THIỆU CÁC LĨNH VỰC NGHIÊN CỨU TRONG VẬT LÍ HỌC",
+"en": "The scale of the universe",
+"n": "Ghi lại kích thước nhỏ nhất và lớn nhất được nhắc trong video.",
+"ne": ""
+},
+{
+"id": "jOhaY7U90d0",
+"t": "Every Branch of Physics Explained in 6 Minutes",
+"en": "Fields of physics",
+"n": "Which field would you like to study? Why?",
+"ne": ""
+}
+],
+"111.3": [
+{
+"id": "ywFx2SCcJj0",
+"t": "VẬT LÍ 10 - Chuyên đề 1 - Bài 3. GIỚI THIỆU CÁC ỨNG DỤNG CỦA VẬT LÍ TRONG MỘT SỐ NGÀNH NGHỀ",
+"en": "Physics at work",
+"n": "Ghi lại ba nghề trong video có dùng Vật lí.",
+"ne": ""
+},
+{
+"id": "3rPYBi3MP6k",
+"t": "Bài 3. Giới thiệu ứng dụng của vật lí trong một số ngành nghề (Phần V và VI).  Chuyên đề vật lí 10.",
+"en": "Careers with physics",
+"n": "Which career uses physics that surprised you?",
+"ne": ""
+}
+],
+"112.1": [
+{
+"id": "942ZPTZF_2w",
+"t": "Chuyên đề Vật Lí 10: Xác định phương hướng bằng các chòm sao và sao bắc cực",
+"en": "Find the North Star",
+"n": "Ghi lại hai cách tìm sao Bắc Cực.",
+"ne": ""
+},
+{
+"id": "hD1V19jUoOQ",
+"t": "How to Find the North Star Using the Big Dipper",
+"en": "Polaris and constellations",
+"n": "Why does Polaris hardly move?",
+"ne": ""
+}
+],
+"112.2": [
+{
+"id": "qgRhkg-pSDc",
+"t": "Bài 5. Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao (Chuyên đề 2 vật lí 10)",
+"en": "Phases of the Moon",
+"n": "Vẽ lại thứ tự các pha trăng trong một tháng.",
+"ne": ""
+},
+{
+"id": "3lrnNUqTmGU",
+"t": "Moon Phases Explained (Animations and Timelapse)",
+"en": "Why the Moon has phases",
+"n": "Why can we see only one side of the Moon?",
+"ne": ""
+}
+],
+"112.3": [
+{
+"id": "jPhlTQlJm1M",
+"t": "Bài 6. NHẬT THỰC, NGUYỆT THỰC, THỦY TRIỀU _ Chuyên đề 2 vật lí 10.",
+"en": "Solar and lunar eclipses",
+"n": "Vẽ lại vị trí ba thiên thể trong mỗi loại thiên thực.",
+"ne": ""
+},
+{
+"id": "GnZ3dogED7w",
+"t": "Solar Eclipse and Lunar Eclipse",
+"en": "What causes tides",
+"n": "Why are there two high tides a day?",
+"ne": ""
+}
+],
+"113.1": [
+{
+"id": "TPY7kuQ93LM",
+"t": "CHUYÊN ĐỀ 3. BÀI 7-SỰ CẦN THIẾT PHẢI BẢO VỆ MÔI TRƯỜNG.",
+"en": "Why protect the environment?",
+"n": "Ghi lại ba nguyên nhân gây hại môi trường.",
+"ne": ""
+},
+{
+"id": "ifrHogDujXw",
+"t": "Climate Change Explained Simply",
+"en": "Climate change in a nutshell",
+"n": "Which action can you take this week?",
+"ne": ""
+}
+],
+"113.2": [
+{
+"id": "GOXBIZ8JU4Q",
+"t": "Bài 8  Tác động của việc sử dụng năng lượng hiện nay đối với Việt Nam Chuyên đề Vật lý 10 KNTT",
+"en": "Energy in Vietnam",
+"n": "Ghi lại những nguồn điện được nhắc đến.",
+"ne": ""
+},
+{
+"id": "G9t__9Tmwv4",
+"t": "Climate Change and Global Warming: Explained in Simple Words for Beginners",
+"en": "World energy and climate",
+"n": "Why is coal a problem?",
+"ne": ""
+}
+],
+"113.3": [
+{
+"id": "bzok7I5DkfU",
+"t": "VẬT LÍ 10 - Chuyên đề 3 - Bài 9. SƠ LƯỢC VỀ CÁC CHẤT GÂY Ô NHIỄM MÔI TRƯỜNG",
+"en": "Acid rain explained",
+"n": "Ghi lại nguyên nhân và hậu quả của mưa acid.",
+"ne": ""
+},
+{
+"id": "CJ8Bc81On9I",
+"t": "CHUYÊN ĐỀ VẬT LÝ 10 - BÀI 09: SƠ LƯỢC VỀ CÁC CHẤT GÂY Ô NHIỄM MÔI TRƯỜNG",
+"en": "The ozone layer",
+"n": "What protects the ozone layer?",
+"ne": ""
+}
+],
+"113.4": [
+{
+"id": "TDpbCLbukds",
+"t": "VẬT LÍ 10 - Chuyên đề 3 - Bài 10. NĂNG LƯỢNG TÁI TẠO VÀ MỘT SỐ CÔNG NGHỆ THU NĂNG LƯỢNG TÁI TẠO",
+"en": "How solar panels work",
+"n": "Ghi lại đường đi của năng lượng từ ánh sáng đến điện.",
+"ne": ""
+},
+{
+"id": "xKxrkht7CpY",
+"t": "How do solar panels work? - Richard Komp",
+"en": "Wind turbines",
+"n": "Why are wind farms often built offshore?",
 "ne": ""
 }
 ]
