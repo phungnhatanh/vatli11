@@ -283,6 +283,7 @@ function pageLesson(id) {
   <section class="sec card" id="s1"><h2>📖 Kiến thức cần nhớ</h2>${L.html}
     <div class="vocab">${L.en.html ? `<h3>🇬🇧 Key knowledge in English</h3>${L.en.html}` : ''}<h3>🇬🇧 English summary</h3><p class="en" style="display:block;font-style:normal;color:var(--ink)">${L.en.sum}</p><table class="t"><tr><th>Tiếng Việt</th><th>English</th></tr>${L.en.vocab.map(v => `<tr><td>${v[0]}</td><td><b>${v[1]}</b></td></tr>`).join('')}</table></div></section>
   ${aiBlock(id)}
+  ${typeof phieuBlock === 'function' ? phieuBlock(id) : ''}
   <section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo: ${sim.title}</h2>${simEn(L.sim)}<div id="simbox"></div>${phetBlock(L.sim)}</section>
   ${videoBlock(id)}
   ${lessonGames(id)}

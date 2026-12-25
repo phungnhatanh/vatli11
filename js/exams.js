@@ -38,6 +38,7 @@ function pageExams() {
   render(`<div class="crumb"><a href="#/">Trang chủ</a> › Ôn tập & đề kiểm tra</div>
   <div class="lhead" style="--cc:#7c3aed"><h1>📝 Ôn tập & đề kiểm tra</h1><p>Các đề ôn tập và đề kiểm tra của thầy. Làm trực tuyến có tính giờ, hệ thống chấm phần trắc nghiệm và đúng/sai ngay; phần tự luận có lời giải chi tiết sau khi nộp.</p></div>
   ${groups.map(g => `<div class="sec-title"><h2>${g}</h2></div><div class="grid g2">${EXAMS.filter(e => e.grp === g).map(e => { const l = last(e.id); return `<div class="card ch-card" style="--cc:#7c3aed"><h3 style="margin:0">${e.title}</h3><p style="color:var(--mute);margin:6px 0">${exCount(e)} · ${e.time} phút</p>${l ? `<p style="margin:0 0 8px">Lần gần nhất: <b>${fmt(l.score)}/10</b> (đúng ${l.right}/${l.n} ý)</p>` : ''}<a class="btn" href="#/exam/${e.id}">${l ? 'Làm lại' : 'Bắt đầu làm bài'}</a></div>`; }).join('')}</div>`).join('')}
+  ${typeof phieuSection === 'function' ? phieuSection() : ''}
   <div class="sec-title"><h2>📥 Tài liệu tải về</h2></div>
   <div class="card"><ul class="doclist">${DOCS.map(d => `<li><a target="_blank" rel="noopener" href="${d.f}">📄 ${d.t}</a> <small>(${d.k})</small></li>`).join('')}</ul></div>
   <div class="sec-title"><h2>⭐ Bài tóm tắt kiến thức bằng AI tiêu biểu</h2></div>
