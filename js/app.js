@@ -13,9 +13,13 @@ const allLessons = () => CH.flatMap(c => c.lessons.map(l => ({ ...l, ch: c })));
 const findLesson = id => allLessons().find(l => l.id === id);
 const chProg = c => { const n = c.lessons.filter(l => Store.d.done[l.id]).length; return [n, c.lessons.length]; };
 const bi = () => document.body.classList.contains('bi');
-const cname = c => c.kind === 'cd' ? 'Chuyên đề ' + c.rn : 'Chương ' + c.id;
-const lno = l => l.ch.kind === 'cd' ? l.no : l.id;
-const cshort = id => { if (typeof id === 'string' && id.startsWith('ex:')) return exName(id); if (typeof id === 'string' && id.startsWith('pisa:')) return pisaName(id); const c = CH.find(x => x.id === id); return c && c.kind === 'cd' ? 'CĐ ' + c.rn : String(id); };
+const cname = c => c.kind === 'cd' ? 'Chuyên đề ' + c.rn : 'Chương ' + (c.n || c.id);
+const lno = l => l.ch.kind === 'cd' ? l.no : l.ch.n ? l.ch.n + '.' + l.id.split('.')[1] : l.id;
+/* Khối lớp đang xem (10 hoặc 11); chương không ghi grade là khối 11 */
+const gradeOf = c => c.grade || 11;
+const curGrade = () => Store.d.grade || 11;
+const setGrade = g => { if (Store.d.grade !== g) { Store.d.grade = g; Store.save(); } };
+const cshort = id => { if (typeof id === 'string' && id.startsWith('ex:')) return exName(id); if (typeof id === 'string' && id.startsWith('pisa:')) return pisaName(id); const c = CH.find(x => x.id === id); return c && c.kind === 'cd' ? 'CĐ ' + c.rn : c && c.n ? 'K' + c.grade + ' · Ch. ' + c.n : String(id); };
 const chCard = c => { const [n, m] = chProg(c); return `<a class="card ch-card" style="--cc:${c.color};color:var(--ink)" href="#/ch/${c.id}"><span class="num">${cname(c).toUpperCase()}</span><h3>${c.icon} ${c.title}</h3>${en(c.en)}<p style="margin:0;color:var(--mute);font-size:14px">${c.desc}</p><div class="bar"><i style="width:${n / m * 100}%"></i></div><small>${n}/${m} bài · 1 bài kiểm tra ${c.kind === 'cd' ? 'chuyên đề' : 'chương'}</small></a>`; };
 const en = (t) => `<div class="en">${t}</div>`;
 let timerHandle = null;
@@ -217,41 +221,48 @@ function pageTeacher() {
 
 /* ---------- Trang chủ ---------- */
 function pageHome() {
-  const tot = allLessons().length, done = allLessons().filter(l => Store.d.done[l.id]).length;
+  const G = curGrade(), mine = allLessons().filter(l => gradeOf(l.ch) === G), tot = mine.length, done = mine.filter(l => Store.d.done[l.id]).length;
+  const chs = CH.filter(c => gradeOf(c) === G);
   render(`
   <section class="hero"><div class="orb">⚛</div>
     <h1>Học Vật lí với thầy Phùng Nhật Anh</h1>
     ${en('Learn Physics with Mr. Phung Nhat Anh')}
-    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí 11 (chương trình GDPT 2018), kèm 3 chuyên đề học tập.</p>
-    <a class="btn white" href="#/ch/1">Bắt đầu học →</a> <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>
+    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí ${G} (chương trình GDPT 2018)${G === 11 ? ', kèm 3 chuyên đề học tập' : ''}.</p>
+    <a class="btn white" href="#/ch/${chs[0].id}">Bắt đầu học →</a> <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>
   </section>
+  ${gradeTabs(G)}
   <div class="grid g2" style="margin-top:20px">
     <div class="school"><img src="images/truong.jpg" alt="Trường THPT Nguyễn Hữu Huân" onerror="this.parentNode.classList.add('nophoto');this.remove()"><div class="cap">🏫 Phối cảnh Trường THPT Nguyễn Hữu Huân – TP. Hồ Chí Minh</div></div>
     <div class="card"><h2>Tiến độ của bạn</h2><div class="bar" style="--cc:var(--brand)"><i style="width:${done / tot * 100}%"></i></div><p>Đã hoàn thành <b>${done}/${tot}</b> bài học. ${Store.d.name ? 'Chào ' + Store.d.name + '!' : ''}</p>
     ${profCard()}<a class="btn ghost sm" href="#/progress">Xem kết quả của tôi</a></div>
   </div>
   <div class="sec-title"><h2>📚 Các chương học</h2></div>
-  <div class="grid g3">${CH.filter(c => c.kind !== 'cd').map(chCard).join('')}
+  <div class="grid g3">${chs.filter(c => c.kind !== 'cd').map(chCard).join('')}
 </div>
-  <div class="sec-title"><h2>🧩 Chuyên đề học tập</h2></div>
+  ${G === 11 ? `<div class="sec-title"><h2>🧩 Chuyên đề học tập</h2></div>
   <div class="grid g3">${CH.filter(c => c.kind === 'cd').map(chCard).join('')}</div>
   <div class="sec-title"><h2>📝 Ôn tập & đề kiểm tra</h2></div>
   <div class="grid g3"><a class="card lab-card" href="#/exams"><span class="ic">📝</span><b>Đề ôn tập cuối học kì I</b><span style="color:var(--mute);font-size:14px">${EXAMS.length} đề làm trực tuyến, có tính giờ, chấm tự động và lời giải chi tiết.</span></a><a class="card lab-card" href="#/exams"><span class="ic">📥</span><b>Tài liệu tải về</b><span style="color:var(--mute);font-size:14px">Đề bản in (PDF), 8 đề kiểm tra thường xuyên kèm hướng dẫn tự sửa bài.</span></a><a class="card lab-card" href="#/exams"><span class="ic">⭐</span><b>Bài tóm tắt bằng AI tiêu biểu</b><span style="color:var(--mute);font-size:14px">8 bài tóm tắt điểm cao của học sinh để tham khảo cách học.</span></a></div>
   <div class="sec-title"><h2>🌏 Đánh giá theo hướng PISA</h2></div>
   <div class="grid g3"><a class="card lab-card" href="#/pisa"><span class="ic">🌏</span><b>${PISA.length} bài kiểm tra PISA</b><span style="color:var(--mute);font-size:14px">Mỗi bài học một tình huống thực tế, 4 câu hỏi, thang điểm 10, có rubric tự đánh giá.</span></a><a class="card lab-card" href="#/pisacd"><span class="ic">📘</span><b>Chuyên đề cho giáo viên</b><span style="color:var(--mute);font-size:14px">Nguyên tắc, kỹ thuật và ví dụ vận dụng PISA trong đánh giá Vật lí 11 (có bản PDF).</span></a></div>
+` : ''}
   <div class="sec-title"><h2>🎮 Vui mà học</h2></div>
-  <div class="grid g3">${Object.entries(GAMES).filter(([k, g]) => !g.lesson).map(([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}</a>`).join('')}<a class="card lab-card" href="#/games"><span class="ic">🧩</span><b>${Object.values(GAMES).filter(g => g.lesson).length} game mô phỏng theo bài</b><span style="color:var(--mute);font-size:14px">Mỗi bài một game giải đố vật lí nhiều màn: con lắc, sóng, điện tích, mạch điện… Thu thập sao!</span></a></div>`);
+  <div class="grid g3">${Object.entries(GAMES).filter(([k, g]) => !g.lesson && G === 11).map(([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}</a>`).join('')}<a class="card lab-card" href="#/games"><span class="ic">🧩</span><b>${Object.values(GAMES).filter(g => g.lesson && (g.lesson.startsWith('10') ? 10 : 11) === G).length} game mô phỏng theo bài</b><span style="color:var(--mute);font-size:14px">Mỗi bài một game giải đố vật lí nhiều màn: ${G === 10 ? 'an toàn thí nghiệm, đồ thị, rơi tự do, ném…' : 'con lắc, sóng, điện tích, mạch điện…'} Thu thập sao!</span></a></div>`);
   const pb = $('#pfbtn'); if (pb) pb.onclick = () => profForm(pageHome);
+  wireGrade(pageHome);
 }
+const gradeTabs = G => `<div class="grade-tabs">${[10, 11].map(g => `<button class="btn ${g === G ? '' : 'ghost'}" data-grade="${g}">Khối ${g}</button>`).join('')}</div>`;
+function wireGrade(redo) { $$('[data-grade]', app).forEach(b => b.onclick = () => { setGrade(+b.dataset.grade); redo(); }); }
 
 /* ---------- Trang chương ---------- */
 function pageChapter(id) {
   const c = CH.find(x => x.id === id); if (!c) return pageHome();
+  setGrade(gradeOf(c));
   const last = Store.d.tests.filter(t => t.ch === id).slice(-1)[0];
   render(`<div class="crumb"><a href="#/">Trang chủ</a> › ${cname(c)}</div>
   <div class="lhead" style="--cc:${c.color}"><h1>${c.icon} ${cname(c)}. ${c.title}</h1>${bi() ? `<p><i>${c.en}</i></p>` : ''}<p>${c.desc}</p></div>
   <div class="sec-title"><h2>Các bài học</h2></div>
-  <ul class="lesson-list" style="--cc:${c.color}">${c.lessons.map(l => `<li><a href="#/lesson/${l.id}"><span class="n">${c.kind === 'cd' ? l.no : l.id}</span><span class="t">${l.title}${bi() ? ` <span class="en t-en">– ${l.en.title}</span>` : ''}</span><span class="st ${Store.d.done[l.id] ? 'done' : ''}">${Store.d.done[l.id] ? '✓ Đã học' : (Store.d.quiz[l.id] !== undefined ? 'Quiz ' + Store.d.quiz[l.id] + '/5' : '')}</span></a></li>`).join('')}</ul>
+  <ul class="lesson-list" style="--cc:${c.color}">${c.lessons.map(l => `<li><a href="#/lesson/${l.id}"><span class="n">${lno({ ...l, ch: c })}</span><span class="t">${l.title}${bi() ? ` <span class="en t-en">– ${l.en.title}</span>` : ''}</span><span class="st ${Store.d.done[l.id] ? 'done' : ''}">${Store.d.done[l.id] ? '✓ Đã học' : (Store.d.quiz[l.id] !== undefined ? 'Quiz ' + Store.d.quiz[l.id] + '/5' : '')}</span></a></li>`).join('')}</ul>
   <div class="sec-title"><h2>📝 Bài kiểm tra ${c.kind === 'cd' ? 'chuyên đề' : 'chương'}</h2></div>
   <div class="card"><p>${c.test.qs.length} câu trắc nghiệm · ${c.test.time} phút · tự động nộp khi hết giờ · xem điểm và đáp án đúng/sai ngay sau khi nộp.</p>${last ? `<p>Lần gần nhất: <b>${last.score}/10</b> (${last.right}/${last.n} câu)</p>` : ''}<a class="btn" href="#/test/${c.id}">Bắt đầu làm bài</a></div>`);
 }
@@ -266,7 +277,7 @@ function quizWidget(box, qs, key, onDone) {
   $$('.quiz-q', box).forEach((qq, i) => $$('.opt', qq).forEach(b => b.onclick = () => {
     const j = +b.dataset.j, q = sq[i]; $$('.opt', qq).forEach(x => x.disabled = true);
     $$('.opt', qq)[q.a].classList.add('right'); const ok = j === q.a; if (!ok) b.classList.add('wrong'); else right++; ans++; Music.beep(ok);
-    const ex = $('.expl', qq); ex.innerHTML = (ok ? '✅ <b>Chính xác!</b> ' : '❌ <b>Chưa đúng.</b> ') + q.e + (q.en ? `<div class="en2">${ok ? 'Correct! ' : 'Not quite. '}${q.en.e}</div>` : ''); ex.classList.add('show'); if (!ok) ex.classList.add('bad');
+    const ex = $('.expl', qq); ex.innerHTML = (ok ? '✅ <b>Chính xác!</b> ' : '❌ <b>Chưa đúng.</b> ') + q.e + (q.en && q.en.e ? `<div class="en2">${ok ? 'Correct! ' : 'Not quite. '}${q.en.e}</div>` : ''); ex.classList.add('show'); if (!ok) ex.classList.add('bad');
     if (ans === sq.length) { $('#qres', box).innerHTML = `<div class="score"><span class="big">${right}/${sq.length}</span><div><b>${right === sq.length ? 'Tuyệt vời! 🎉' : right >= 3 ? 'Khá tốt, xem lại các câu sai nhé.' : 'Hãy đọc lại bài và thử lại.'}</b><br><button class="btn sm" id="retry">Làm lại</button></div></div>`; $('#retry', box).onclick = () => quizWidget(box, qs, key, onDone); onDone(right); }
   }));
 }
@@ -276,7 +287,7 @@ function lessonGames(id) {
   ${LECT[id] ? `<a class="gk-lesson" href="https://phungnhatanh.github.io/vatli11/${LECT[id]}" target="_blank" rel="noopener"><span class="ic">📥</span><span><b>Bài giảng song ngữ Việt – Anh (PowerPoint)</b><br><span style="color:var(--mute)">Có nút <b>Listen</b> đọc tiếng Anh chuẩn Mỹ trên từng slide, công thức Equation, ví dụ, đề kiểm tra.</span><span class="en2">Bilingual slides with an English audio button on each slide.</span></span><span class="chip">PPTX</span></a>` : ''}</section>`;
 }
 function pageLesson(id) {
-  const L = findLesson(id); if (!L) return pageHome(); const c = L.ch, all = allLessons(), i = all.findIndex(x => x.id === id), prev = all[i - 1], next = all[i + 1], sim = SIMS[L.sim];
+  const L = findLesson(id); if (!L) return pageHome(); const c = L.ch; setGrade(gradeOf(c)); const all = allLessons().filter(x => gradeOf(x.ch) === gradeOf(c)), i = all.findIndex(x => x.id === id), prev = all[i - 1], next = all[i + 1], sim = SIMS[L.sim];
   render(`<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/ch/${c.id}">${cname(c)}. ${c.title}</a> › Bài ${lno(L)}</div>
   <div class="lhead" style="--cc:${c.color}"><h1>Bài ${lno(L)}. ${L.title}</h1>${en(L.en.title)}<p><b>Mục tiêu:</b> ${L.goal}</p></div>
   <div class="tabs"><a href="#" data-s="s1">📖 Kiến thức</a><a href="#" data-s="s2">🔬 Thí nghiệm</a>${VIDEOS[id] ? '<a href="#" data-s="sv">🎬 Video</a>' : ''}<a href="#" data-s="sg">🎮 Game</a><a href="#" data-s="s3">✍ Ví dụ</a><a href="#" data-s="s4">❓ Kiểm tra nhanh</a></div>
@@ -284,19 +295,25 @@ function pageLesson(id) {
     <div class="vocab">${L.en.html ? `<h3>🇬🇧 Key knowledge in English</h3>${L.en.html}` : ''}<h3>🇬🇧 English summary</h3><p class="en" style="display:block;font-style:normal;color:var(--ink)">${L.en.sum}</p><table class="t"><tr><th>Tiếng Việt</th><th>English</th></tr>${L.en.vocab.map(v => `<tr><td>${v[0]}</td><td><b>${v[1]}</b></td></tr>`).join('')}</table></div></section>
   ${aiBlock(id)}
   ${typeof phieuBlock === 'function' ? phieuBlock(id) : ''}
-  <section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo: ${sim.title}</h2>${simEn(L.sim)}<div id="simbox"></div>${phetBlock(L.sim)}</section>
+  ${sim ? `<section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo: ${sim.title}</h2>${simEn(L.sim)}<div id="simbox"></div>${phetBlock(L.sim)}</section>` : phetSection(L)}
   ${videoBlock(id)}
   ${lessonGames(id)}
   <section class="sec" id="s3"><h2>✍ Ví dụ có hướng dẫn</h2><p style="color:var(--mute)">Tự suy nghĩ trước, sau đó bấm <b>Gợi ý</b>, cuối cùng mới xem <b>Lời giải</b>.</p>
-    ${L.ex.map((e, k) => `<div class="ex"><div class="ex-q"><b>Ví dụ ${k + 1}.</b> ${e.q}${e.en ? `<div class="en2">${e.en[0]}</div>` : ''}</div><div class="ex-btns"><button class="btn sm ghost" data-t="h">💡 Gợi ý</button><button class="btn sm" data-t="s">✔ Lời giải</button></div><div class="ex-body" data-b="h"><h4>Gợi ý</h4>${e.hint}${e.en ? `<div class="en2"><b>Hint:</b> ${e.en[1]}</div>` : ''}</div><div class="ex-body" data-b="s"><h4>Lời giải</h4>${e.sol}${e.en ? `<div class="en2"><b>Solution:</b> ${e.en[2]}</div>` : ''}</div></div>`).join('')}</section>
+    ${L.ex.map((e, k) => `<div class="ex"><div class="ex-q"><b>Ví dụ ${k + 1}.</b> ${e.q}${e.en ? `<div class="en2">${e.en[0]}</div>` : ''}</div><div class="ex-btns"><button class="btn sm ghost" data-t="h">💡 Gợi ý</button><button class="btn sm" data-t="s">✔ Lời giải</button></div><div class="ex-body" data-b="h"><h4>Gợi ý</h4>${e.hint}${e.en && e.en[1] ? `<div class="en2"><b>Hint:</b> ${e.en[1]}</div>` : ''}</div><div class="ex-body" data-b="s"><h4>Lời giải</h4>${e.sol}${e.en && e.en[2] ? `<div class="en2"><b>Solution:</b> ${e.en[2]}</div>` : ''}</div></div>`).join('')}</section>
   <section class="sec" id="s4"><h2>❓ Kiểm tra nhanh (5 câu)</h2><div id="quizbox"></div></section>
   ${pisaLink(id)}
   <div class="pager">${prev ? `<a class="btn ghost" href="#/lesson/${prev.id}">← Bài ${lno(prev)}</a>` : '<span></span>'}<button class="btn" id="markdone">${Store.d.done[id] ? '✓ Đã hoàn thành bài' : 'Đánh dấu đã học xong'}</button>${next ? `<a class="btn ghost" href="#/lesson/${next.id}">Bài ${lno(next)} →</a>` : `<a class="btn ghost" href="#/test/${c.id}">Làm bài kiểm tra chương →</a>`}</div>`);
-  sim.build($('#simbox'));
+  if (sim) sim.build($('#simbox'));
   $$('.ex', app).forEach(ex => ex.onclick = e => { const t = e.target.dataset.t; if (!t) return; $$('.ex-body', ex).forEach(b => b.classList.toggle('open', b.dataset.b === t ? !b.classList.contains('open') : (t === 's' ? b.classList.contains('open') : false))); });
   quizWidget($('#quizbox'), L.quiz, id, r => { Store.d.quiz[id] = Math.max(Store.d.quiz[id] || 0, r); if (r >= 4) Store.d.done[id] = true; Store.save(); const m = $('#markdone'); if (Store.d.done[id]) m.textContent = '✓ Đã hoàn thành bài'; });
   $('#markdone').onclick = () => { Store.d.done[id] = true; Store.save(); $('#markdone').textContent = '✓ Đã hoàn thành bài'; };
   $$('.tabs a', app).forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.dataset.s).scrollIntoView({ behavior: 'smooth' }); });
+}
+
+/* Khối 10: thí nghiệm ảo là mô phỏng PhET nêu trong bài giảng */
+function phetSection(L) {
+  if (!L.phet || !L.phet.length) return '';
+  return `<section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo (PhET)</h2>${L.phet.map(p => `<div class="card phet-box" style="margin-top:10px"><b>🌐 ${p[0]}</b><p style="margin:6px 0">👀 ${p[2]}</p>${phetBtns(p[1])}<div class="phet-frame"></div></div>`).join('')}<small style="color:var(--mute)">Cần kết nối Internet.</small></section>`;
 }
 
 /* ---------- Bài kiểm tra chương ---------- */
@@ -342,19 +359,21 @@ function pageLab(k) {
 function pageGames(k) {
   if (k && GAMES[k]) { const g = GAMES[k]; render(`<div class="crumb"><a href="#/games">Trò chơi</a> › ${g.title}</div><h1>${g.icon} ${g.title}</h1>${gameEn(k)}<div class="card gm-area" id="gm"></div>`); g.build($('#gm')); return; }
   const gcard = ([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.lesson ? `Bài ${g.lesson.split('.')[1]}: ` : ''}${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}<span class="chip">${g.lesson ? `⭐ ${Store.d.games[k] || 0}/${g.levels.length * 3}` : `Kỉ lục: ${Store.d.games[k] ?? '–'}`}</span></a>`;
-  const E = Object.entries(GAMES);
+  const G = curGrade(), E = Object.entries(GAMES);
   render(`<h1>🎮 Trò chơi vật lí</h1>
   <a class="card th-banner" href="#/thi"><span class="ic">🏆</span><span><b>Đấu trường – thi đua trên điện thoại</b><br><span style="color:var(--mute)">Ôn PISA cho giáo viên · Thi cá nhân học sinh · Leo núi tri thức 4 đội. Tính giờ, điểm tốc độ, bảng xếp hạng, vào phòng bằng mã PIN.</span></span><span class="btn sm">Vào →</span></a>
+  ${gradeTabs(G)}
   <p style="color:var(--mute)">Mỗi bài có một game mô phỏng nhiều màn chơi. Hoàn thành màn trước để mở màn sau; càng ít lần thử càng nhiều sao.</p>
-  ${CH.map(c => { const gs = E.filter(([k, g]) => g.lesson && g.lesson.split('.')[0] === String(c.id)); return gs.length ? `<div class="sec-title"><h2>${cname(c)}. ${c.title}</h2></div><div class="grid g3">${gs.map(gcard).join('')}</div>` : ''; }).join('')}
-  <div class="sec-title"><h2>🎲 Trò chơi tổng hợp</h2></div><div class="grid g3">${E.filter(([k, g]) => !g.lesson).map(gcard).join('')}</div>`);
+  ${CH.filter(c => gradeOf(c) === G).map(c => { const gs = E.filter(([k, g]) => g.lesson && g.lesson.split('.')[0] === String(c.id)); return gs.length ? `<div class="sec-title"><h2>${cname(c)}. ${c.title}</h2></div><div class="grid g3">${gs.map(gcard).join('')}</div>` : ''; }).join('')}
+  ${G === 11 ? `<div class="sec-title"><h2>🎲 Trò chơi tổng hợp</h2></div><div class="grid g3">${E.filter(([k, g]) => !g.lesson).map(gcard).join('')}</div>` : ''}`);
+  wireGrade(() => pageGames());
 }
 
 /* ---------- Kết quả ---------- */
 function pageProgress() {
   const rows = allLessons();
   render(`<h1>📊 Kết quả của tôi</h1><div class="card" style="margin-bottom:16px"><h3>Thông tin học sinh</h3>${profCard()}</div>
-  <div class="card"><h3>Bài học & kiểm tra nhanh</h3><table class="hist"><tr><th>Bài</th><th>Trạng thái</th><th>Kiểm tra nhanh tốt nhất</th></tr>${rows.map(l => `<tr><td>${l.ch.kind === 'cd' ? 'CĐ ' + l.ch.rn + ' · Bài ' + l.no : l.id} ${l.title}</td><td class="${Store.d.done[l.id] ? 'done' : ''}">${Store.d.done[l.id] ? '✓ Đã học' : '–'}</td><td>${Store.d.quiz[l.id] !== undefined ? Store.d.quiz[l.id] + '/5' : '–'}</td></tr>`).join('')}</table></div>
+  <div class="card"><h3>Bài học & kiểm tra nhanh</h3><table class="hist"><tr><th>Bài</th><th>Trạng thái</th><th>Kiểm tra nhanh tốt nhất</th></tr>${rows.map(l => `<tr><td>${l.ch.kind === 'cd' ? 'CĐ ' + l.ch.rn + ' · Bài ' + l.no : (l.ch.grade ? 'K' + l.ch.grade + ' · ' : '') + lno(l)} ${l.title}</td><td class="${Store.d.done[l.id] ? 'done' : ''}">${Store.d.done[l.id] ? '✓ Đã học' : '–'}</td><td>${Store.d.quiz[l.id] !== undefined ? Store.d.quiz[l.id] + '/5' : '–'}</td></tr>`).join('')}</table></div>
   <div class="card" style="margin-top:16px"><h3>Bài kiểm tra chương và đề ôn tập</h3>${Store.d.tests.length ? `<table class="hist"><tr><th>Chương / Chuyên đề</th><th>Thời điểm</th><th>Điểm</th><th>Đúng</th></tr>${Store.d.tests.slice().reverse().map(t => `<tr><td>${cshort(t.ch)}</td><td>${new Date(t.at).toLocaleString('vi-VN')}</td><td><b>${t.score}</b></td><td>${t.right}/${t.n}</td></tr>`).join('')}</table>` : '<div class="empty">Chưa có bài kiểm tra nào.</div>'}</div>
   <div class="card" style="margin-top:16px"><h3>Trò chơi</h3>${Object.entries(GAMES).map(([k, g]) => `<p>${g.icon} ${g.title}: <b>${Store.d.games[k] ?? '–'}</b> (${g.best})</p>`).join('')}</div>
   <div class="card" style="margin-top:16px"><h3>📤 Gửi kết quả cho thầy</h3>${codeBox()}</div>${inApp() ? '<p style="color:var(--mute);font-size:14px">Kết quả được lưu vào tài khoản của em, đăng nhập trên máy khác vẫn thấy.</p>' : '<p style="color:var(--mute);font-size:14px">Kết quả được lưu trên trình duyệt của thiết bị này.</p><button class="btn ghost sm" id="rst">Xóa toàn bộ kết quả</button>'}`);

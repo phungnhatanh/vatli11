@@ -228,3 +228,6 @@ body:has(.modal.gate){overflow:hidden}
 .gk-lesson:hover{transform:translateY(-2px)}.gk-lesson .ic{font-size:34px}.gk-lesson>span:nth-child(2){flex:1}
 
 .th-banner{display:flex;gap:14px;align-items:center;margin:6px 0 16px;color:var(--ink);border:2px solid var(--brand)}.th-banner .ic{font-size:40px}.th-banner>span:nth-child(2){flex:1}
+
+.grade-tabs{display:flex;gap:10px;justify-content:center;margin:16px 0 0}
+.grade-tabs .btn{min-width:130px;font-size:17px}

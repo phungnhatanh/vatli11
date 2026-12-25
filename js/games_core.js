@@ -3,6 +3,8 @@
 /* Bài giảng song ngữ (PowerPoint) theo bài */
 const LECT = {};
 ['1.1','1.2','1.3','1.4','2.1','2.2','2.3','2.4','3.1','3.2','3.3','3.4','4.1','4.2','4.3','4.4'].forEach(id => { const [a, b] = id.split('.'); LECT[id] = `bai_giang/Chuong${a}_Bai${b}_song_ngu.pptx`; });
+/* Khối 10: Chương I–II, mã bài '101.1' … '102.9' */
+[[101, 3], [102, 9]].forEach(([c, n]) => { for (let b = 1; b <= n; b++) LECT[`${c}.${b}`] = `bai_giang/K10_Chuong${c - 100}_Bai${b}_song_ngu.pptx`; });
 const GK = {
   F: '"Be Vietnam Pro",system-ui,sans-serif',
   fmt(x, d = 2) { if (!isFinite(x)) return '–'; return String(Number((+x).toFixed(d))).replace('-', '−').replace('.', ','); },

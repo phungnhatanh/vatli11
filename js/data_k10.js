@@ -1,0 +1,3900 @@
+/* Vật lí 10 – sinh tự động từ bài giảng (gen_app_k10.py), đừng sửa tay. */
+CH.push(...[
+{
+"id": 101,
+"grade": 10,
+"n": 1,
+"color": "#0ea5e9",
+"icon": "🔭",
+"title": "Mở đầu",
+"en": "Introduction",
+"desc": "Đối tượng và phương pháp của Vật lí, an toàn phòng thí nghiệm, sai số phép đo.",
+"lessons": [
+{
+"id": "101.1",
+"title": "Làm quen với Vật lí",
+"sim": null,
+"phet": [
+[
+"Con lắc · Pendulum Lab",
+"pendulum-lab",
+"Tập làm nhà thực nghiệm: chỉ thay đổi một yếu tố (chiều dài, khối lượng, góc lệch) xem chu kì con lắc có thay đổi không."
+]
+],
+"en": {
+"title": "Getting started with physics",
+"sum": "Physics studies the forms of motion of matter and energy. It developed in three stages: pre-physics (observation and reasoning), classical physics (experiments, 17th–19th centuries) and modern physics (theoretical models of the microscopic world, late 19th century to now). Physics drove all four industrial revolutions. Physicists use the experimental method (problem → observation → prediction → experiment → conclusion) and the modelling method (physical, theoretical and mathematical models).",
+"vocab": [
+[
+"Vật lí",
+"physics"
+],
+[
+"vật chất",
+"matter"
+],
+[
+"năng lượng",
+"energy"
+],
+[
+"phương pháp thực nghiệm",
+"experimental method"
+],
+[
+"phương pháp mô hình",
+"modelling method"
+],
+[
+"giả thuyết",
+"hypothesis"
+],
+[
+"dự đoán",
+"prediction"
+],
+[
+"thí nghiệm",
+"experiment"
+],
+[
+"quan sát",
+"observation"
+],
+[
+"kết luận",
+"conclusion"
+],
+[
+"mô hình",
+"model"
+],
+[
+"định luật",
+"law"
+],
+[
+"thuyết (lí thuyết)",
+"theory"
+],
+[
+"cách mạng công nghiệp",
+"industrial revolution"
+]
+]
+},
+"goal": "Nêu được đối tượng nghiên cứu của Vật lí; mô tả các giai đoạn phát triển; phân tích vai trò của Vật lí; nêu ví dụ về phương pháp thực nghiệm và phương pháp mô hình.",
+"html": "<div class=\"prose\">\n<h3>1. Đối tượng nghiên cứu</h3><p>Vật lí nghiên cứu <b>các dạng vận động của vật chất và năng lượng</b>: cơ, nhiệt, điện, từ, quang, âm, nguyên tử – hạt nhân… Vật lí là nền tảng của các ngành khoa học tự nhiên khác.</p>\n<p>Mục tiêu môn học: hình thành <b>năng lực vật lí</b> – nhận thức vật lí; tìm hiểu thế giới tự nhiên dưới góc độ vật lí; vận dụng kiến thức, kĩ năng đã học.</p>\n<h3>2. Ba giai đoạn phát triển</h3><ul><li><b>Tiền Vật lí</b> (350 TCN – thế kỉ XVI): quan sát, suy luận (Aristotle).</li><li><b>Vật lí cổ điển</b> (XVII – cuối XIX): phương pháp thực nghiệm (Galilei, Newton, Faraday).</li><li><b>Vật lí hiện đại</b> (cuối XIX – nay): mô hình lí thuyết thế giới vi mô, kiểm chứng bằng thí nghiệm (Planck, Einstein).</li></ul>\n<h3>3. Vai trò</h3><p>Nhiệt động lực học → máy hơi nước (CMCN lần 1); cảm ứng điện từ → máy phát điện (lần 2); bán dẫn → máy tính (lần 3); vật lí hiện đại → AI, IoT, robot (lần 4). Vật lí còn ứng dụng trong y học, nông nghiệp, thông tin liên lạc.</p>\n<h3>4. Phương pháp nghiên cứu</h3><p><b>Thực nghiệm:</b> xác định vấn đề → quan sát → dự đoán → thí nghiệm kiểm tra → kết luận (sai thì dự đoán lại). Khi thí nghiệm chỉ thay đổi <b>một</b> yếu tố.</p>\n<p><b>Mô hình:</b> mô hình vật chất (quả địa cầu), mô hình lí thuyết (chất điểm, tia sáng), mô hình toán học (công thức, đồ thị). Mô hình chỉ đúng trong phạm vi nhất định.</p></div>",
+"ex": [
+{
+"q": "Hãy sắp xếp các lĩnh vực sau vào đúng đối tượng nghiên cứu: a) sự truyền âm; b) phản ứng giữa axit và bazơ; c) sự nóng chảy của nước đá; d) sự sinh sản của tế bào. Lĩnh vực nào thuộc Vật lí?",
+"en": [
+"Which of these belong to physics: sound, acid–base reactions, melting ice, cell division?",
+"",
+""
+],
+"sol": "<p>a) Truyền âm: Vật lí (âm học).</p><p>b) Phản ứng axit – bazơ: Hoá học (tạo chất mới).</p><p>c) Nóng chảy của nước đá: Vật lí (nhiệt học) – không tạo chất mới.</p><p>d) Sinh sản tế bào: Sinh học.</p><p>Physical changes do not form new substances.</p><p><b>Đáp số:</b> a và c thuộc Vật lí</p>",
+"hint": "Xét mỗi hiện tượng nói về chất, sự sống hay chuyển động và năng lượng."
+},
+{
+"q": "Nêu thành tựu Vật lí gắn với mỗi cuộc cách mạng công nghiệp và một thiết bị tiêu biểu.",
+"en": [
+"Name the physics behind each industrial revolution and one typical device.",
+"",
+""
+],
+"sol": "<p>Lần 1: nhiệt động lực học – máy hơi nước.</p><p>Lần 2: cảm ứng điện từ – máy phát điện, động cơ điện.</p><p>Lần 3: vật lí bán dẫn – transistor, máy tính.</p><p>Lần 4: vật lí hiện đại, công nghệ thông tin – robot, AI, IoT.</p><p><b>Đáp số:</b> Máy hơi nước · máy phát điện · máy tính · robot thông minh</p>",
+"hint": "Nhớ lần lượt các phát minh: máy hơi nước, điện, máy tính, công nghệ số."
+},
+{
+"q": "Một bạn muốn kiểm tra: “Thời gian rơi của tờ giấy phụ thuộc vào hình dạng”. Hãy thiết kế thí nghiệm theo phương pháp thực nghiệm.",
+"en": [
+"Design an experiment to test whether the shape of a sheet of paper affects its falling time.",
+"",
+""
+],
+"sol": "<p>Dùng 2 tờ giấy giống hệt nhau (cùng khối lượng), một tờ để phẳng, một tờ vo tròn.</p><p>Thả cùng độ cao (2 m), cùng lúc; đo thời gian rơi mỗi tờ 5 lần, lấy trung bình.</p><p>Chỉ thay đổi hình dạng, giữ nguyên khối lượng, độ cao.</p><p>Kết quả: tờ vo tròn rơi nhanh hơn ⇒ hình dạng ảnh hưởng qua sức cản không khí.</p><p><b>Đáp số:</b> Chỉ đổi một yếu tố: hình dạng</p>",
+"hint": "Chỉ thay đổi hình dạng tờ giấy, giữ nguyên các yếu tố còn lại (khối lượng, độ cao)."
+},
+{
+"q": "Một hòn đá rơi từ độ cao 20 m mất khoảng 2 s. Theo lập luận của Aristotle, một hòn đá nặng gấp 4 lần sẽ rơi hết bao lâu? Thực tế khoảng bao lâu?",
+"en": [
+"A stone falls 20 m in about 2 s. By Aristotle’s argument, how long would a stone four times heavier take? What really happens?",
+"",
+""
+],
+"sol": "<p>Aristotle: nặng gấp 4 lần thì rơi nhanh gấp 4 lần ⇒ t = 2 s / 4 = 0,5 s.</p><p>Thực tế (Galilei): bỏ qua sức cản không khí, mọi vật rơi như nhau ⇒ vẫn khoảng 2 s.</p><p>Experiment, not authority, decides.</p><p><b>Đáp số:</b> Aristotle: 0,5 s; thực tế ≈ 2 s</p>",
+"hint": "Theo Aristotle, vật nặng gấp mấy lần thì rơi nhanh gấp bấy nhiêu lần; sau đó so với kết luận của Galilei."
+},
+{
+"q": "Kể tên mô hình được dùng trong mỗi trường hợp: a) quả địa cầu; b) coi ô tô chạy trên đường dài là một chấm điểm; c) công thức s = v·t; d) biểu diễn ánh sáng bằng đường thẳng có mũi tên.",
+"en": [
+"Name the type of model: a globe; a car treated as a point; s = vt; a light ray.",
+"",
+""
+],
+"sol": "<p>a) Mô hình vật chất (thu nhỏ).</p><p>b) Mô hình lí thuyết: chất điểm.</p><p>c) Mô hình toán học.</p><p>d) Mô hình lí thuyết: tia sáng.</p><p><b>Đáp số:</b> a) vật chất  b) lí thuyết  c) toán học  d) lí thuyết</p>",
+"hint": "Phân biệt mô hình vật chất, mô hình lí thuyết và mô hình toán học."
+},
+{
+"q": "Từ đồ thị quãng đường – thời gian của chuyển động đều (s = 2t), hãy dự đoán quãng đường vật đi được sau 12 s và sau 1 phút.",
+"en": [
+"Using s = 2t, predict the distance after 12 s and after 1 minute.",
+"",
+""
+],
+"sol": "<p>s = 2·12 = 24 m.</p><p>1 phút = 60 s ⇒ s = 2·60 = 120 m.</p><p>A mathematical model lets us predict.</p><p><b>Đáp số:</b> 24 m; 120 m</p>",
+"hint": "Đồ thị đi qua gốc toạ độ: thay t vào s = 2t, nhớ đổi phút ra giây."
+}
+],
+"quiz": [
+{
+"q": "Lĩnh vực nào sau đây thuộc Vật lí?",
+"o": [
+"Nghiên cứu sự phát triển của vi khuẩn",
+"Nghiên cứu các dạng chuyển động và các dạng năng lượng",
+"Nghiên cứu phản ứng giữa các chất",
+"Nghiên cứu lịch sử các triều đại"
+],
+"a": 1,
+"e": "SBT KNTT 1.1.",
+"en": [
+"Which belongs to physics?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phát minh của Faraday về cảm ứng điện từ là cơ sở cho cuộc cách mạng công nghiệp lần thứ",
+"o": [
+"nhất",
+"ba",
+"hai",
+"tư"
+],
+"a": 2,
+"e": "Điện khí hoá – lần 2.",
+"en": [
+"Faraday’s discovery led to the revolution number",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nguyên nhân quan trọng nhất khiến Aristotle sai lầm về sự rơi của các vật là",
+"o": [
+"khoa học chưa phát triển",
+"quá tự tin vào bản thân",
+"không ai giúp đỡ",
+"không làm thí nghiệm kiểm tra"
+],
+"a": 3,
+"e": "SBT KNTT 1.4.",
+"en": [
+"Aristotle was wrong mainly because he",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Galilei làm thí nghiệm thả các vật nặng khác nhau ở",
+"o": [
+"tháp Eiffel",
+"tháp nghiêng Pisa",
+"Kim tự tháp",
+"tháp Big Ben"
+],
+"a": 1,
+"e": "Tháp nghiêng Pisa (Ý).",
+"en": [
+"Galileo dropped objects from",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Coi ô tô chạy trên quãng đường dài như một điểm là dùng",
+"o": [
+"mô hình chất điểm",
+"mô hình vật chất",
+"phương pháp thực nghiệm",
+"định luật Newton"
+],
+"a": 0,
+"e": "Mô hình lí thuyết.",
+"en": [
+"Treating a car as a point uses",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "101.2",
+"title": "Các quy tắc an toàn trong phòng thực hành Vật lí",
+"sim": null,
+"phet": [
+[
+"Bộ lắp mạch điện một chiều · Circuit Construction Kit: DC",
+"circuit-construction-kit-dc",
+"Thử nối tắt hai cực pin (đoản mạch): dòng điện rất lớn, dây nóng lên và bốc cháy – vì sao không được làm như vậy ngoài đời?"
+]
+],
+"en": {
+"title": "Safety rules in the physics laboratory",
+"sum": "Before using lab equipment, read its symbols and ratings: AC (∼) or DC (⎓), positive (+, red) and negative (−) terminals, input and output voltages, and the full-scale reading of meters. Start on the largest range; connect an ammeter in series and a voltmeter in parallel. Hazards include electric shock, short circuits and fire, burns and laser eye injury. Switch off before connecting, keep water and flammable liquids away from electricity, and never use water on an electrical fire.",
+"vocab": [
+[
+"an toàn",
+"safety"
+],
+[
+"nguy cơ, mối nguy",
+"hazard"
+],
+[
+"biện pháp phòng ngừa",
+"precaution"
+],
+[
+"kí hiệu",
+"symbol"
+],
+[
+"dòng điện một chiều (DC)",
+"direct current"
+],
+[
+"dòng điện xoay chiều (AC)",
+"alternating current"
+],
+[
+"cực dương / cực âm",
+"positive / negative terminal"
+],
+[
+"nối đất",
+"earthed / grounded"
+],
+[
+"giới hạn đo",
+"full-scale reading (range)"
+],
+[
+"thang đo",
+"scale, range"
+],
+[
+"đồng hồ đo điện đa năng",
+"multimeter"
+],
+[
+"chập điện (đoản mạch)",
+"short circuit"
+],
+[
+"điện giật",
+"electric shock"
+],
+[
+"cháy nổ",
+"fire and explosion"
+],
+[
+"bình chữa cháy",
+"fire extinguisher"
+]
+]
+},
+"goal": "Đọc được kí hiệu, thông số trên thiết bị; nêu được quy tắc an toàn; nhận biết nguy cơ mất an toàn và cách xử lí.",
+"html": "<div class=\"prose\">\n<h3>1. Kí hiệu trên thiết bị</h3><ul><li><b>DC</b> hoặc ⎓: dòng điện một chiều; <b>AC</b> hoặc ∼: dòng điện xoay chiều.</li><li><b>+</b> (đỏ): cực dương; <b>−</b> (xanh, đen): cực âm.</li><li><b>Input/Output</b>: đầu vào/đầu ra; ⏚: nối đất.</li><li>Biển tam giác vàng: cảnh báo (điện, laser, nhiệt độ cao); hình thoi viền đỏ: hoá chất nguy hiểm; tròn gạch đỏ: cấm.</li></ul>\n<h3>2. Dùng thiết bị đo điện</h3><p>Chọn đúng chức năng, thang đo; chưa biết giá trị thì chọn thang lớn nhất trước. Ampe kế mắc <b>nối tiếp</b>, vôn kế mắc <b>song song</b>, đúng cực. Ampe kế có chốt 0,6 A và 3 A: không đo vượt giới hạn đo.</p>\n<h3>3. Nguy cơ mất an toàn</h3><ul><li>Điện giật: tay ướt, rút phích bằng dây, dây sờn.</li><li>Cháy nổ: chập điện, cồn gần mạch điện, đèn cồn đổ.</li><li>Bỏng, tổn thương mắt do laser; hỏng thiết bị đo.</li></ul>\n<h3>4. Quy tắc và xử lí sự cố</h3><p>Làm theo hướng dẫn của giáo viên; tắt nguồn trước khi lắp, tháo mạch; dây gọn gàng; không để nước, chất dễ cháy gần thiết bị điện; thu dọn sau thí nghiệm. Bị điện giật: <b>ngắt điện trước</b>, tách nạn nhân bằng vật cách điện khô, gọi 115. Cháy điện: ngắt điện, dùng bình CO₂ hoặc cát, <b>không dùng nước</b>.</p></div>",
+"ex": [
+{
+"q": "Một bộ chuyển đổi điện áp ghi: “Input: 100–240 V ∼ 50/60 Hz; Output: 12 V DC 1,5 A”. Hãy cho biết ý nghĩa các kí hiệu và thông số.",
+"en": [
+"Explain the label: Input 100–240 V AC 50/60 Hz; Output 12 V DC 1.5 A.",
+"",
+""
+],
+"sol": "<p>Đầu vào: dùng điện xoay chiều (∼) từ 100 V đến 240 V, tần số 50 Hz hoặc 60 Hz.</p><p>Đầu ra: điện một chiều (DC) 12 V, dòng điện tối đa 1,5 A.</p><p>Input AC, output DC; the output current must not exceed 1.5 A.</p><p><b>Đáp số:</b> Vào AC 100–240 V; ra DC 12 V, tối đa 1,5 A</p>",
+"hint": "Tách hai phần Input (đầu vào) và Output (đầu ra); xem kí hiệu ∼ và DC."
+},
+{
+"q": "Ampe kế ở hình có hai chốt 0,6 A và 3 A. Kim chỉ vạch như hình. Đọc số chỉ trong hai trường hợp: a) dùng chốt 0,6 A; b) dùng chốt 3 A.",
+"en": [
+"Read the ammeter using a) the 0.6 A terminal; b) the 3 A terminal.",
+"",
+""
+],
+"sol": "<p>Thang 0,6 A: mỗi vạch nhỏ 0,01 A; kim chỉ vạch thứ 42 ⇒ I = 0,42 A.</p><p>Thang 3 A: mỗi vạch nhỏ 0,05 A ⇒ I = 42·0,05 = 2,10 A.</p><p>Same needle position, different scales.</p><p><b>Đáp số:</b> a) 0,42 A   b) 2,10 A</p>",
+"hint": "Giá trị một vạch = giới hạn đo của chốt đang dùng chia cho số vạch."
+},
+{
+"q": "Cần đo cường độ dòng điện qua bóng đèn khoảng 1,2 A bằng ampe kế có hai chốt 0,6 A và 3 A. Nên dùng chốt nào? Vì sao?",
+"en": [
+"A current of about 1.2 A: which terminal should you use?",
+"",
+""
+],
+"sol": "<p>1,2 A > 0,6 A ⇒ dùng chốt 0,6 A sẽ làm hỏng ampe kế.</p><p>Chọn chốt 3 A (giới hạn đo lớn hơn giá trị cần đo).</p><p>Choose a range larger than the expected value.</p><p><b>Đáp số:</b> Chốt 3 A</p>",
+"hint": "Chọn giới hạn đo lớn hơn giá trị cần đo nhưng gần nó nhất."
+},
+{
+"q": "Một bạn dùng đồng hồ đa năng để đo điện áp ổ cắm nhưng lại vặn núm ở thang A (đo dòng điện). Điều gì có thể xảy ra? Cần đặt núm thế nào?",
+"en": [
+"A student measures mains voltage with the meter set to amperes. What may happen?",
+"",
+""
+],
+"sol": "<p>Ở thang đo dòng điện, đồng hồ có điện trở rất nhỏ ⇒ cắm vào ổ điện gây đoản mạch, cháy cầu chì, hỏng đồng hồ, có thể gây bỏng.</p><p>Phải vặn núm sang V∼ (điện áp xoay chiều), thang lớn hơn 220 V; que đỏ cắm ở VΩ.</p><p>Wrong range = short circuit.</p><p><b>Đáp số:</b> Chọn V∼, thang > 220 V</p>",
+"hint": "Thang đo dòng điện có điện trở rất nhỏ: nghĩ xem điều gì xảy ra khi mắc thẳng vào ổ cắm."
+},
+{
+"q": "Quan sát 3 tình huống: a) hai kẹp cá sấu nối hai cực nguồn đặt sát nhau; b) chai cồn để cạnh mạch điện; c) cầm cốc nước sôi bằng tay trần. Nêu nguy cơ và cách khắc phục.",
+"en": [
+"Identify the hazard and the fix in each situation.",
+"",
+""
+],
+"sol": "<p>a) Kẹp chạm nhau → chập điện: để các kẹp xa nhau, ngắt nguồn khi chưa dùng.</p><p>b) Cồn đổ vào mạch → cháy: để chất dễ cháy xa thiết bị điện.</p><p>c) Bỏng tay: đeo găng cách nhiệt, dùng kẹp.</p><p><b>Đáp số:</b> Chập điện · cháy · bỏng</p>",
+"hint": "Xác định nguồn nguy hiểm trong mỗi hình: điện, lửa hay nhiệt."
+},
+{
+"q": "Khi thấy một bạn bị điện giật đang dính vào dây điện, em sẽ làm gì? Sắp xếp các việc theo đúng thứ tự.",
+"en": [
+"What should you do, in order, if a classmate is getting an electric shock?",
+"",
+""
+],
+"sol": "<p>1) Ngắt nguồn điện (cầu dao, công tắc).</p><p>2) Nếu không ngắt được: đứng trên vật khô, dùng gậy khô tách nạn nhân khỏi dây.</p><p>3) Báo giáo viên, gọi 115; sơ cứu nếu cần.</p><p>Không kéo bạn bằng tay trần!</p><p><b>Đáp số:</b> Ngắt điện → tách bằng vật cách điện → gọi trợ giúp</p>",
+"hint": "Việc đầu tiên phải bảo đảm an toàn cho chính mình: cắt nguồn điện."
+}
+],
+"quiz": [
+{
+"q": "Kí hiệu “DC” trên thiết bị cho biết",
+"o": [
+"dòng điện xoay chiều",
+"cực dương",
+"dụng cụ nối đất",
+"dòng điện một chiều"
+],
+"a": 3,
+"e": "Direct current.",
+"en": [
+"“DC” on a device means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi chưa biết giá trị cường độ dòng điện cần đo, nên",
+"o": [
+"chọn thang đo nhỏ nhất",
+"chọn thang đo lớn nhất rồi giảm dần",
+"mắc ampe kế song song",
+"không cần chọn thang"
+],
+"a": 1,
+"e": "Bảo vệ đồng hồ.",
+"en": [
+"If the current is unknown, you should",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thao tác nào sau đây AN TOÀN?",
+"o": [
+"Rút phích điện bằng cách kéo dây",
+"Cắm phích khi tay ướt",
+"Tắt công tắc nguồn trước khi lắp mạch",
+"Chiếu laser vào mắt bạn"
+],
+"a": 2,
+"e": "Ngắt nguồn trước.",
+"en": [
+"Which action is SAFE?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Không dùng nước dập đám cháy có điện vì",
+"o": [
+"nước làm lửa to hơn ngay",
+"nước dẫn điện, gây điện giật",
+"nước quá lạnh",
+"nước làm hỏng sàn"
+],
+"a": 1,
+"e": "Nước (có tạp chất) dẫn điện.",
+"en": [
+"Water must not be used on electrical fires because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ampe kế có chốt 0,6 A và 3 A. Để đo dòng khoảng 0,4 A cho chính xác nên dùng",
+"o": [
+"chốt 0,6 A",
+"chốt 3 A",
+"thang Ω",
+"thang V"
+],
+"a": 0,
+"e": "0,4 < 0,6 và thang nhỏ chính xác hơn.",
+"en": [
+"To measure about 0.4 A accurately use",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "101.3",
+"title": "Thực hành tính sai số trong phép đo. Ghi kết quả đo",
+"sim": null,
+"phet": [
+[
+"Phòng thí nghiệm dữ liệu ném xiên · Projectile Data Lab",
+"projectile-data-lab",
+"Bắn 20 lần cùng điều kiện: tầm xa có giống nhau không? Tính giá trị trung bình – đó là sai số ngẫu nhiên."
+]
+],
+"en": {
+"title": "Measurement uncertainty and recording results",
+"sum": "A direct measurement is read from an instrument; an indirect one is calculated from a formula. Systematic errors come from the instrument and shift all readings the same way; random errors scatter readings and are reduced by repeating and averaging. The absolute uncertainty is ΔA = ΔĀ + ΔA_instrument, where ΔĀ is the mean deviation; the relative uncertainty is δA = ΔA/Ā × 100%. For sums and differences add absolute uncertainties; for products and quotients add relative uncertainties. Record the result as A = Ā ± ΔA.",
+"vocab": [
+[
+"phép đo trực tiếp",
+"direct measurement"
+],
+[
+"phép đo gián tiếp",
+"indirect measurement"
+],
+[
+"sai số",
+"error, uncertainty"
+],
+[
+"sai số hệ thống",
+"systematic error"
+],
+[
+"sai số ngẫu nhiên",
+"random error"
+],
+[
+"sai số dụng cụ",
+"instrument uncertainty"
+],
+[
+"độ chia nhỏ nhất (ĐCNN)",
+"smallest division"
+],
+[
+"giá trị trung bình",
+"mean (average) value"
+],
+[
+"sai số tuyệt đối",
+"absolute uncertainty"
+],
+[
+"sai số tỉ đối",
+"relative (percentage) uncertainty"
+],
+[
+"độ chính xác",
+"accuracy"
+],
+[
+"độ chụm (độ lặp lại)",
+"precision"
+],
+[
+"thị sai",
+"parallax"
+],
+[
+"chữ số có nghĩa",
+"significant figures"
+],
+[
+"làm tròn",
+"rounding"
+]
+]
+},
+"goal": "Phân biệt phép đo trực tiếp, gián tiếp; nêu được sai số hệ thống, ngẫu nhiên; tính được sai số tuyệt đối, tỉ đối và ghi đúng kết quả đo.",
+"html": "<div class=\"prose\">\n<h3>1. Phép đo trực tiếp và gián tiếp</h3><p><b>Trực tiếp</b>: đọc kết quả trên dụng cụ đo (thước, đồng hồ, cân). <b>Gián tiếp</b>: tính qua công thức từ các đại lượng đo trực tiếp (v = s/t, ρ = m/V).</p>\n<h3>2. Sai số</h3><ul><li><b>Sai số hệ thống</b>: do cấu tạo dụng cụ; sai số dụng cụ thường lấy bằng nửa hoặc một ĐCNN. Sai số điểm 0.</li><li><b>Sai số ngẫu nhiên</b>: không rõ nguyên nhân (thao tác, môi trường, giác quan); khắc phục bằng đo nhiều lần.</li></ul>\n<h3>3. Tính sai số</h3><p>Ā = (A₁ + … + Aₙ)/n; ΔAᵢ = |Ā − Aᵢ|; ΔĀ = (ΔA₁ + … + ΔAₙ)/n.</p><p>ΔA = ΔĀ + ΔA<sub>dc</sub>; δA = ΔA/Ā · 100%.</p>\n<p>Tổng, hiệu: ΔF = ΔX + ΔY. Tích, thương: δF = δX + δY. Luỹ thừa: F = XᵐYⁿ/Zᵏ ⇒ δF = mδX + nδY + kδZ.</p>\n<h3>4. Ghi kết quả</h3><p><b>A = Ā ± ΔA</b>; ΔA viết đến chữ số có nghĩa tới đơn vị ĐCNN, Ā viết đến cùng bậc thập phân với ΔA. Ví dụ: v = (0,186 ± 0,002) m/s.</p></div>",
+"ex": [
+{
+"q": "Phép đo nào là trực tiếp, phép đo nào là gián tiếp? a) Đo chiều dài bàn bằng thước. b) Đo thể tích hộp từ ba cạnh. c) Đo khối lượng bằng cân. d) Đo khối lượng riêng ρ = m/V.",
+"en": [
+"Which are direct and which are indirect measurements?",
+"",
+""
+],
+"sol": "<p>Trực tiếp: a) chiều dài bằng thước; c) khối lượng bằng cân.</p><p>Gián tiếp: b) V = abc; d) ρ = m/V (tính qua công thức).</p><p>Direct: a, c. Indirect: b, d.</p><p><b>Đáp số:</b> Trực tiếp: a, c · Gián tiếp: b, d</p>",
+"hint": "Hỏi: đại lượng đọc được ngay trên dụng cụ hay phải tính qua công thức?"
+},
+{
+"q": "Đo chiều dài bút chì bằng thước có ĐCNN 1 mm (hình). Lấy sai số dụng cụ bằng nửa ĐCNN. Ghi kết quả đo và tính sai số tỉ đối.",
+"en": [
+"Record the length of the pencil and its percentage uncertainty.",
+"",
+""
+],
+"sol": "<p>Đầu bút chì ở vạch 7,4 cm ⇒ <span style=\"text-decoration:overline\">L</span> = 7,40 cm.</p><p>ΔL = 0,5 mm = 0,05 cm ⇒ L = (7,40 ± 0,05) cm.</p><p>δL = 0,05/7,40 · 100% ≈ 0,68%.</p><p><b>Đáp số:</b> L = (7,40 ± 0,05) cm; δL ≈ 0,68%</p>",
+"hint": "Sai số dụng cụ bằng nửa độ chia nhỏ nhất; sai số tỉ đối = Δx/x."
+},
+{
+"q": "Đo thời gian xe chạy từ A đến B 5 lần: 3,49 s; 3,51 s; 3,48 s; 3,52 s; 3,50 s. Đồng hồ có sai số dụng cụ 0,01 s. Tính <span style=\"text-decoration:overline\">t</span>, Δt và ghi kết quả.",
+"en": [
+"Five timings of the toy car. Find the mean, the uncertainty and record the result.",
+"",
+""
+],
+"sol": "<p><span style=\"text-decoration:overline\">t</span> = (3,49 + 3,51 + 3,48 + 3,52 + 3,50)/5 = 3,50 s.</p><p>Δt₁…Δt₅ = 0,01; 0,01; 0,02; 0,02; 0 ⇒ Δ<span style=\"text-decoration:overline\">t</span> = 0,06/5 = 0,012 s.</p><p>Δt = 0,012 + 0,01 = 0,022 s ≈ 0,02 s ⇒ t = (3,50 ± 0,02) s; δt ≈ 0,63%.</p><p><b>Đáp số:</b> t = (3,50 ± 0,02) s</p>",
+"hint": "Tính trung bình, rồi trung bình các độ lệch, cuối cùng cộng sai số dụng cụ."
+},
+{
+"q": "Quãng đường AB đo được s = (0,650 ± 0,002) m, thời gian t = (3,50 ± 0,02) s. Tính tốc độ trung bình của xe và ghi kết quả.",
+"en": [
+"Find the speed of the car with its uncertainty.",
+"",
+""
+],
+"sol": "<p><span style=\"text-decoration:overline\">v</span> = 0,650/3,50 ≈ 0,186 m/s.</p><p>δv = δs + δt = 0,002/0,650 + 0,02/3,50 ≈ 0,31% + 0,57% = 0,88%.</p><p>Δv = 0,88% · 0,186 ≈ 0,0016 m/s ≈ 0,002 m/s ⇒ v = (0,186 ± 0,002) m/s.</p><p><b>Đáp số:</b> v = (0,186 ± 0,002) m/s</p>",
+"hint": "Với phép chia, các sai số tỉ đối cộng lại."
+},
+{
+"q": "Một quãng đường gồm hai đoạn s₁ = (1,20 ± 0,01) m và s₂ = (0,85 ± 0,01) m. Tính s = s₁ + s₂ và sai số tuyệt đối.",
+"en": [
+"Find the total distance and its absolute uncertainty.",
+"",
+""
+],
+"sol": "<p>s = 1,20 + 0,85 = 2,05 m.</p><p>Tổng ⇒ Δs = Δs₁ + Δs₂ = 0,01 + 0,01 = 0,02 m.</p><p>s = (2,05 ± 0,02) m.</p><p><b>Đáp số:</b> s = (2,05 ± 0,02) m</p>",
+"hint": "Với phép cộng, các sai số tuyệt đối cộng lại."
+},
+{
+"q": "Đo gia tốc rơi tự do theo g = 2h/t² với h = (0,800 ± 0,001) m, t = (0,404 ± 0,005) s. Tính g và ghi kết quả.",
+"en": [
+"Find g = 2h/t² and its uncertainty.",
+"",
+""
+],
+"sol": "<p><span style=\"text-decoration:overline\">g</span> = 2·0,800/0,404² ≈ 9,80 m/s².</p><p>δg = δh + 2δt = 0,001/0,800 + 2·0,005/0,404 ≈ 0,13% + 2,48% ≈ 2,6%.</p><p>Δg = 2,6% · 9,80 ≈ 0,25 m/s² ⇒ g = (9,8 ± 0,3) m/s².</p><p><b>Đáp số:</b> g = (9,8 ± 0,3) m/s²</p>",
+"hint": "δg = δh + 2δt, sau đó Δg = δg · g."
+}
+],
+"quiz": [
+{
+"q": "Phép đo nào sau đây là phép đo trực tiếp?",
+"o": [
+"Đo chiều dài bằng thước",
+"Đo tốc độ bằng cách đo s và t",
+"Đo khối lượng riêng qua m và V",
+"Đo gia tốc qua công thức"
+],
+"a": 0,
+"e": "Đọc trực tiếp trên thước.",
+"en": [
+"Which is a direct measurement?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để giảm sai số ngẫu nhiên, ta nên",
+"o": [
+"dùng một lần đo thật cẩn thận",
+"đổi đơn vị đo",
+"làm tròn kết quả",
+"đo nhiều lần và lấy giá trị trung bình"
+],
+"a": 3,
+"e": "Đo nhiều lần.",
+"en": [
+"To reduce random error,",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sai số tỉ đối của phép đo được tính bằng",
+"o": [
+"ΔA·Ā",
+"ΔA/Ā·100%",
+"Ā/ΔA",
+"Ā − ΔA"
+],
+"a": 1,
+"e": "Công thức (3.3).",
+"en": [
+"Relative uncertainty is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đại lượng F = X + Y. Sai số tuyệt đối của F là",
+"o": [
+"ΔX − ΔY",
+"ΔX·ΔY",
+"ΔX + ΔY",
+"(ΔX + ΔY)/2"
+],
+"a": 2,
+"e": "Cộng sai số tuyệt đối.",
+"en": [
+"If F = X + Y, then ΔF =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đại lượng F = X·Y. Sai số tỉ đối của F là",
+"o": [
+"δX − δY",
+"δX + δY",
+"δX·δY",
+"ΔX + ΔY"
+],
+"a": 1,
+"e": "Cộng sai số tỉ đối.",
+"en": [
+"If F = XY, then δF =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 15,
+"qs": [
+{
+"q": "Đối tượng nghiên cứu của Vật lí là",
+"o": [
+"sự biến đổi các chất thành chất mới",
+"sự sống của sinh vật",
+"các dạng vận động của vật chất và năng lượng",
+"các hiện tượng xã hội"
+],
+"a": 2,
+"e": "Theo SGK.",
+"en": [
+"Physics studies",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thành tựu vật lí mở đầu cho cuộc cách mạng công nghiệp lần thứ nhất là nghiên cứu về",
+"o": [
+"lực vạn vật hấp dẫn",
+"cảm ứng điện từ",
+"thuyết tương đối",
+"nhiệt động lực học"
+],
+"a": 3,
+"e": "Máy hơi nước dựa trên nhiệt động lực học.",
+"en": [
+"The first industrial revolution was based on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thứ tự đúng các bước của phương pháp thực nghiệm là",
+"o": [
+"vấn đề → quan sát → dự đoán → thí nghiệm → kết luận",
+"vấn đề → dự đoán → quan sát → thí nghiệm → kết luận",
+"quan sát → vấn đề → thí nghiệm → dự đoán → kết luận",
+"thí nghiệm → vấn đề → dự đoán → quan sát → kết luận"
+],
+"a": 0,
+"e": "SBT KNTT 1.3.",
+"en": [
+"The correct order of the experimental method:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Giai đoạn Vật lí cổ điển kéo dài từ",
+"o": [
+"350 TCN đến thế kỉ XVI",
+"cuối thế kỉ XIX đến nay",
+"thế kỉ XX đến nay",
+"thế kỉ XVII đến cuối thế kỉ XIX"
+],
+"a": 3,
+"e": "Theo sơ đồ SGK.",
+"en": [
+"Classical physics lasted from",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quả địa cầu là ví dụ về",
+"o": [
+"mô hình toán học",
+"mô hình lí thuyết",
+"mô hình vật chất",
+"định luật"
+],
+"a": 2,
+"e": "Mô hình thu nhỏ.",
+"en": [
+"A globe is an example of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Kí hiệu “AC” hoặc “∼” cho biết",
+"o": [
+"dòng điện một chiều",
+"đầu vào",
+"dòng điện xoay chiều",
+"đầu ra"
+],
+"a": 2,
+"e": "Alternating current.",
+"en": [
+"“AC” means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trên ampe kế, chốt màu đỏ (dấu +) là",
+"o": [
+"cực dương",
+"cực âm",
+"chốt nối đất",
+"chốt tắt máy"
+],
+"a": 0,
+"e": "Theo Bảng 2.1.",
+"en": [
+"The red (+) terminal is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hình tam giác màu vàng có tia chớp màu đen là biển báo",
+"o": [
+"chất độc",
+"tia laser",
+"chất dễ cháy",
+"nguy hiểm về điện"
+],
+"a": 3,
+"e": "Biển cảnh báo điện.",
+"en": [
+"A yellow triangle with a lightning bolt warns of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ampe kế được mắc vào mạch",
+"o": [
+"song song với vật cần đo",
+"trực tiếp vào hai cực nguồn",
+"tuỳ ý",
+"nối tiếp với vật cần đo"
+],
+"a": 3,
+"e": "Nối tiếp.",
+"en": [
+"An ammeter is connected",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi có cháy do chập điện, việc làm đầu tiên là",
+"o": [
+"ngắt nguồn điện",
+"dội nước",
+"mở cửa sổ",
+"chạy ra ngoài ngay"
+],
+"a": 0,
+"e": "Ngắt điện.",
+"en": [
+"In an electrical fire, first",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đo thể tích hình hộp bằng cách đo ba cạnh rồi tính V = abc là phép đo",
+"o": [
+"trực tiếp",
+"không có sai số",
+"chỉ có sai số hệ thống",
+"gián tiếp"
+],
+"a": 3,
+"e": "Tính qua công thức.",
+"en": [
+"Measuring V = abc is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sai số hệ thống chủ yếu do",
+"o": [
+"thao tác bấm đồng hồ",
+"đặc điểm cấu tạo của dụng cụ đo",
+"điều kiện môi trường thay đổi",
+"người đo mệt mỏi"
+],
+"a": 1,
+"e": "Theo SGK.",
+"en": [
+"Systematic error is mainly caused by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sai số dụng cụ thường được lấy bằng",
+"o": [
+"hai lần ĐCNN",
+"mười lần ĐCNN",
+"nửa hoặc một ĐCNN",
+"giá trị lớn nhất của thang đo"
+],
+"a": 2,
+"e": "Theo SGK.",
+"en": [
+"Instrument uncertainty is usually",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thước có ĐCNN 1 mm. Lấy sai số dụng cụ bằng nửa ĐCNN thì sai số dụng cụ là",
+"o": [
+"0,5 mm",
+"1 mm",
+"0,1 mm",
+"2 mm"
+],
+"a": 0,
+"e": "1 mm / 2.",
+"en": [
+"Smallest division 1 mm; half of it is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Kết quả đo đại lượng A được ghi là",
+"o": [
+"A = Ā ± ΔA",
+"A = ΔA ± Ā",
+"A = Ā · ΔA",
+"A = Ā/ΔA"
+],
+"a": 0,
+"e": "Cách ghi kết quả.",
+"en": [
+"A result is recorded as",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+},
+{
+"id": 102,
+"grade": 10,
+"n": 2,
+"color": "#f97316",
+"icon": "🚀",
+"title": "Động học",
+"en": "Kinematics",
+"desc": "Độ dịch chuyển, vận tốc, gia tốc, đồ thị, rơi tự do và chuyển động ném.",
+"lessons": [
+{
+"id": "102.1",
+"title": "Độ dịch chuyển và quãng đường đi được",
+"sim": null,
+"phet": [
+[
+"Cộng vectơ · Vector Addition",
+"vector-addition",
+"Đặt vectơ 3 đơn vị theo trục x và 4 đơn vị theo trục y: vectơ tổng dài bao nhiêu, hợp với trục x góc bao nhiêu?"
+]
+],
+"en": {
+"title": "Displacement and distance travelled",
+"sum": "To locate a moving object we use a frame of reference: a coordinate system attached to a reference point, a time origin and a clock. Displacement is a vector from the initial position to the final position; along a straight line d = x₂ − x₁, and its sign shows the direction. Distance travelled is a scalar that is never negative and depends on the path. The magnitude of displacement equals the distance only for straight-line motion without turning back. Displacements add as vectors; for two perpendicular displacements d = √(d₁² + d₂²).",
+"vocab": [
+[
+"chuyển động",
+"motion"
+],
+[
+"chất điểm",
+"point particle"
+],
+[
+"vật mốc",
+"reference point"
+],
+[
+"hệ toạ độ",
+"coordinate system"
+],
+[
+"mốc thời gian",
+"time origin"
+],
+[
+"hệ quy chiếu",
+"frame of reference"
+],
+[
+"vị trí",
+"position"
+],
+[
+"độ dịch chuyển",
+"displacement"
+],
+[
+"quãng đường đi được",
+"distance travelled"
+],
+[
+"đại lượng vectơ",
+"vector quantity"
+],
+[
+"đại lượng vô hướng",
+"scalar quantity"
+],
+[
+"độ lớn",
+"magnitude"
+],
+[
+"hướng",
+"direction"
+],
+[
+"tổng hợp",
+"resultant, combine"
+],
+[
+"tỉ xích",
+"scale (of a map)"
+]
+]
+},
+"goal": "Định nghĩa độ dịch chuyển; phân biệt độ dịch chuyển với quãng đường; tổng hợp hai độ dịch chuyển cùng phương và vuông góc.",
+"html": "<div class=\"prose\">\n<h3>1. Vị trí và hệ quy chiếu</h3><p>Chuyển động là sự thay đổi vị trí theo thời gian so với vật mốc. <b>Hệ quy chiếu</b> = hệ toạ độ gắn với vật mốc + mốc thời gian + đồng hồ. Vật có kích thước rất nhỏ so với quãng đường đi được coi là <b>chất điểm</b>.</p>\n<h3>2. Độ dịch chuyển</h3><p>Là <b>đại lượng vectơ</b> nối vị trí đầu với vị trí cuối, cho biết độ dài và hướng của sự thay đổi vị trí. Trên trục Ox: <b>d = x₂ − x₁</b> (d &gt; 0: theo chiều dương; d &lt; 0: theo chiều âm).</p>\n<h3>3. Phân biệt với quãng đường</h3><ul><li>Quãng đường s: vô hướng, s ≥ 0, phụ thuộc đường đi.</li><li>Độ dịch chuyển chỉ phụ thuộc vị trí đầu và vị trí cuối; có thể bằng 0.</li><li>d = s khi vật chuyển động thẳng, không đổi chiều; nói chung d ≤ s.</li></ul>\n<h3>4. Tổng hợp độ dịch chuyển</h3><p>d⃗ = d⃗₁ + d⃗₂. Cùng hướng: d = d₁ + d₂; ngược hướng: d = |d₁ − d₂|; vuông góc: d = √(d₁² + d₂²), tan α = d₂/d₁.</p></div>",
+"ex": [
+{
+"q": "Theo Hình 4.7: nhà N (x = 0), trạm xăng X (400 m), siêu thị S (800 m), trường T (1200 m). Bạn A đi từ nhà qua trạm xăng tới siêu thị, quay về nhà rồi đi đến trường. Tính s và d: a) từ trạm xăng đến siêu thị; b) cả chuyến đi.",
+"en": [
+"Find distance and displacement for (a) X → S, (b) the whole trip.",
+"",
+""
+],
+"sol": "<p>a) X → S: s = 800 − 400 = 400 m; d = 400 m (chiều dương).</p><p>b) s = 800 + 800 + 1200 = 2800 m.</p><p>d = x<sub>cuối</sub> − x<sub>đầu</sub> = 1200 − 0 = 1200 m (hướng từ nhà đến trường).</p><p><b>Đáp số:</b> a) 400 m; 400 m   b) s = 2800 m; d = 1200 m</p>",
+"hint": "Quãng đường cộng mọi đoạn đã đi; độ dịch chuyển chỉ xét điểm đầu và điểm cuối."
+},
+{
+"q": "Một người đi 70 m về phía Đông rồi quay lại đi 30 m về phía Tây. Tính quãng đường và độ dịch chuyển.",
+"en": [
+"A person walks 70 m east then 30 m west. Find s and d.",
+"",
+""
+],
+"sol": "<p>s = 70 + 30 = 100 m.</p><p>Chọn chiều dương hướng Đông: d = 70 − 30 = 40 m > 0 ⇒ 40 m hướng Đông.</p><p><b>Đáp số:</b> s = 100 m; d = 40 m (Đông)</p>",
+"hint": "Chọn chiều dương là hướng Đông, đoạn quay về mang dấu âm."
+},
+{
+"q": "Một học sinh chạy đúng 1 vòng sân điền kinh dài 400 m rồi dừng tại vạch xuất phát. Tính quãng đường và độ dịch chuyển.",
+"en": [
+"One lap of a 400 m track. Find s and d.",
+"",
+""
+],
+"sol": "<p>s = 400 m.</p><p>Vị trí cuối trùng vị trí đầu ⇒ d = 0.</p><p>Back to the start: zero displacement.</p><p><b>Đáp số:</b> s = 400 m; d = 0</p>",
+"hint": "Điểm cuối trùng điểm đầu thì độ dịch chuyển bằng bao nhiêu?"
+},
+{
+"q": "Một người đi xe đạp 300 m về phía Đông rồi rẽ trái đi 400 m về phía Bắc. Tính quãng đường, độ lớn và hướng của độ dịch chuyển.",
+"en": [
+"300 m east then 400 m north. Find s, d and its direction.",
+"",
+""
+],
+"sol": "<p>s = 300 + 400 = 700 m.</p><p>d=√<span class=\"ov\">300<sup>2</sup>+400<sup>2</sup></span>=500 m</p><p>tan α = 400/300 ⇒ α ≈ 53° (lệch từ hướng Đông về phía Bắc).</p><p><b>Đáp số:</b> s = 700 m; d = 500 m, hướng Đông 53° Bắc</p>",
+"hint": "Hai đoạn vuông góc: dùng định lí Pythagore và tan của góc."
+},
+{
+"q": "Trên trục Ox, một vật đi từ toạ độ x₁ = 30 m đến x₂ = 10 m. Tính độ dịch chuyển và nêu ý nghĩa của dấu.",
+"en": [
+"From x₁ = 30 m to x₂ = 10 m. Find d and explain its sign.",
+"",
+""
+],
+"sol": "<p>d = x₂ − x₁ = 10 − 30 = −20 m.</p><p>d < 0: vật dịch chuyển 20 m theo chiều âm của trục Ox.</p><p><b>Đáp số:</b> d = −20 m</p>",
+"hint": "d = x₂ − x₁; dấu cho biết chiều so với trục Ox."
+},
+{
+"q": "Một người đi bộ 50 m về phía Đông rồi 50 m về phía Nam. Tính độ dịch chuyển tổng hợp.",
+"en": [
+"50 m east then 50 m south. Find the resultant displacement.",
+"",
+""
+],
+"sol": "<p>d=√<span class=\"ov\">50<sup>2</sup>+50<sup>2</sup></span>≈70,7 m</p><p>tan α = 50/50 = 1 ⇒ α = 45°: hướng Đông – Nam.</p><p>Quãng đường s = 100 m > d.</p><p><b>Đáp số:</b> d ≈ 70,7 m, hướng Đông – Nam</p>",
+"hint": "Vẽ hai vectơ nối đuôi nhau rồi tìm vectơ tổng."
+}
+],
+"quiz": [
+{
+"q": "Độ dịch chuyển là đại lượng",
+"o": [
+"vô hướng, luôn dương",
+"vectơ, cho biết độ dài và hướng thay đổi vị trí",
+"vô hướng, có thể âm",
+"chỉ có độ lớn"
+],
+"a": 1,
+"e": "Theo định nghĩa.",
+"en": [
+"Displacement is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Độ lớn của độ dịch chuyển bằng quãng đường đi được khi vật",
+"o": [
+"chuyển động tròn",
+"chuyển động thẳng, có đổi chiều",
+"chuyển động thẳng, không đổi chiều",
+"đứng yên rồi chuyển động"
+],
+"a": 2,
+"e": "Theo SGK.",
+"en": [
+"Displacement equals distance when the object",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một người đi 6 km về phía Đông rồi 2 km về phía Tây. Độ dịch chuyển là",
+"o": [
+"4 km, hướng Đông",
+"8 km, hướng Đông",
+"4 km, hướng Tây",
+"8 km, hướng Tây"
+],
+"a": 0,
+"e": "6 − 2 = 4 km Đông.",
+"en": [
+"6 km east then 2 km west. Displacement:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trên trục Ox, vật đi từ x₁ = 5 m đến x₂ = −3 m. Độ dịch chuyển là",
+"o": [
+"8 m",
+"−8 m",
+"2 m",
+"−2 m"
+],
+"a": 1,
+"e": "−3 − 5.",
+"en": [
+"From x₁ = 5 m to x₂ = −3 m:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đi 3 km về phía Bắc rồi 4 km về phía Đông. Độ lớn độ dịch chuyển là",
+"o": [
+"7 km",
+"1 km",
+"12 km",
+"5 km"
+],
+"a": 3,
+"e": "√(9 + 16).",
+"en": [
+"3 km north then 4 km east. |d| =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.2",
+"title": "Tốc độ và vận tốc",
+"sim": null,
+"phet": [
+[
+"Cộng vectơ · Vector Addition",
+"vector-addition",
+"Đặt một vectơ dài 5 nằm ngang và một vectơ dài 5 thẳng đứng: đọc độ lớn và góc của vectơ tổng."
+]
+],
+"en": {
+"title": "Speed and velocity",
+"sum": "Average speed is the distance travelled divided by the time taken (v = s/t); it is a scalar. A speedometer shows the instantaneous speed. Average velocity is displacement divided by time (v⃗ = d⃗/t); it is a vector with the direction of the displacement. Speed equals the magnitude of velocity only for straight-line motion in one direction. Velocities add as vectors: v⃗₁,₃ = v⃗₁,₂ + v⃗₂,₃. For collinear velocities add or subtract; for perpendicular velocities use Pythagoras.",
+"vocab": [
+[
+"tốc độ",
+"speed"
+],
+[
+"tốc độ trung bình",
+"average speed"
+],
+[
+"tốc độ tức thời",
+"instantaneous speed"
+],
+[
+"tốc kế",
+"speedometer"
+],
+[
+"vận tốc",
+"velocity"
+],
+[
+"vận tốc trung bình",
+"average velocity"
+],
+[
+"vận tốc tức thời",
+"instantaneous velocity"
+],
+[
+"khoảng thời gian",
+"time interval"
+],
+[
+"vận tốc tương đối",
+"relative velocity"
+],
+[
+"vận tốc kéo theo",
+"velocity of the frame"
+],
+[
+"vận tốc tổng hợp",
+"resultant velocity"
+],
+[
+"xuôi dòng / ngược dòng",
+"downstream / upstream"
+],
+[
+"dòng chảy",
+"current"
+],
+[
+"cùng phương",
+"collinear"
+],
+[
+"vuông góc",
+"perpendicular"
+]
+]
+},
+"goal": "Tính được tốc độ trung bình, vận tốc trung bình; phân biệt tốc độ và vận tốc; tổng hợp hai vận tốc cùng phương và vuông góc.",
+"html": "<div class=\"prose\">\n<h3>1. Tốc độ</h3><p><b>Tốc độ trung bình</b>: v = s/t hoặc v = Δs/Δt (đơn vị m/s, km/h; 1 m/s = 3,6 km/h). <b>Tốc độ tức thời</b> là tốc độ tại một thời điểm – số chỉ của tốc kế.</p>\n<h3>2. Vận tốc</h3><p><b>Vận tốc trung bình</b>: v⃗ = d⃗/t = Δd⃗/Δt – đại lượng vectơ, cùng hướng với độ dịch chuyển. <b>Vận tốc tức thời</b>: v⃗ₜ = Δd⃗/Δt với Δt rất nhỏ.</p>\n<p>Tốc độ là vô hướng (dùng quãng đường), vận tốc là vectơ (dùng độ dịch chuyển). Chuyển động thẳng theo một hướng: tốc độ = độ lớn vận tốc.</p>\n<h3>3. Tổng hợp vận tốc</h3><p><b>v⃗₁,₃ = v⃗₁,₂ + v⃗₂,₃</b>. Cùng chiều: v₁,₃ = v₁,₂ + v₂,₃; ngược chiều: v₁,₃ = |v₁,₂ − v₂,₃|; vuông góc: v₁,₃ = √(v₁,₂² + v₂,₃²).</p></div>",
+"ex": [
+{
+"q": "Dựa vào Bảng 5.1 (100 m: 9,98 s; 200 m: 19,94 s; 400 m: 43,45 s), tính tốc độ trung bình ở mỗi cự li. Vận động viên chạy nhanh nhất ở cự li nào?",
+"en": [
+"Find the average speed for each race. Which is fastest?",
+"",
+""
+],
+"sol": "<p>100 m: v = 100/9,98 ≈ 10,02 m/s.</p><p>200 m: v = 200/19,94 ≈ 10,03 m/s.</p><p>400 m: v = 400/43,45 ≈ 9,21 m/s.</p><p><b>Đáp số:</b> Nhanh nhất ở cự li 200 m</p>",
+"hint": "Tốc độ trung bình = quãng đường : thời gian, tính riêng cho từng cự li."
+},
+{
+"q": "Bố chở bạn A đi học bằng xe máy, xuất phát lúc 7 h và đến trường lúc 7 h 30 min. Quãng đường từ nhà đến trường dài 15 km. Tính tốc độ trung bình. Số chỉ trên tốc kế lúc 7 h 15 min là tốc độ gì?",
+"en": [
+"Average speed for 15 km in 30 min? What does the speedometer show?",
+"",
+""
+],
+"sol": "<p>t = 30 min = 0,5 h ⇒ v = 15/0,5 = 30 km/h.</p><p>Số chỉ tốc kế tại một thời điểm là tốc độ tức thời.</p><p><b>Đáp số:</b> v = 30 km/h; tốc kế: tốc độ tức thời</p>",
+"hint": "Đổi thời gian ra giờ; tốc kế chỉ tốc độ tức thời."
+},
+{
+"q": "Bạn A đi từ nhà đến trường theo lộ trình A → B → C (Hình 5.2): AB = 400 m hết 6 phút, BC = 300 m (vuông góc với AB) hết 4 phút. Tính tốc độ trung bình và vận tốc trung bình.",
+"en": [
+"Find the average speed and the average velocity along A → B → C.",
+"",
+""
+],
+"sol": "<p>s = 700 m; t = 10 phút = 600 s ⇒ tốc độ tb v = 700/600 ≈ 1,17 m/s.</p><p>d=√<span class=\"ov\">400<sup>2</sup>+300<sup>2</sup></span>=500 m</p><p>Vận tốc tb: 500/600 ≈ 0,83 m/s, hướng từ A đến C.</p><p><b>Đáp số:</b> v ≈ 1,17 m/s;  v⃗ ≈ 0,83 m/s (hướng A → C)</p>",
+"hint": "Tốc độ dùng quãng đường AB + BC; vận tốc dùng độ dịch chuyển AC."
+},
+{
+"q": "Đoàn tàu chạy thẳng với vận tốc 36 km/h so với mặt đường. Hành khách đi với vận tốc 1 m/s so với sàn tàu. Tính vận tốc của hành khách so với mặt đường khi: a) đi về đầu tàu; b) đi về cuối tàu.",
+"en": [
+"Passenger on a train: velocity relative to the ground walking (a) forwards, (b) backwards.",
+"",
+""
+],
+"sol": "<p>v<sub>2,3</sub>=36 km/h = 10 m/s;  v<sub>1,2</sub>=1 m/s.</p><p>a) Cùng chiều:  v<sub>1,3</sub>=1+10=11 m/s, theo hướng tàu chạy.</p><p>b) Ngược chiều:  v<sub>1,3</sub>=10−1=9 m/s, vẫn theo hướng tàu chạy.</p><p><b>Đáp số:</b> a) 11 m/s   b) 9 m/s</p>",
+"hint": "Cộng vận tốc: đổi về cùng đơn vị, cùng chiều thì cộng, ngược chiều thì trừ."
+},
+{
+"q": "Một máy bay bay theo hướng Bắc với vận tốc 200 m/s so với không khí thì gặp gió thổi từ phía Đông sang phía Tây với vận tốc 20 m/s. Xác định vận tốc tổng hợp của máy bay.",
+"en": [
+"A plane flies north at 200 m/s; wind blows west at 20 m/s. Find the resultant velocity.",
+"",
+""
+],
+"sol": "<p>v=√<span class=\"ov\">200<sup>2</sup>+20<sup>2</sup></span>≈201 m/s</p><p>tan α = 20/200 = 0,1 ⇒ α ≈ 5,7°.</p><p>Hướng: lệch về phía Tây một góc 5,7° so với hướng Bắc.</p><p><b>Đáp số:</b> v ≈ 201 m/s, Bắc lệch Tây 5,7°</p>",
+"hint": "Hai vận tốc vuông góc: cộng vectơ và tìm góc lệch."
+},
+{
+"q": "Ca nô chạy hết tốc lực trên mặt nước yên lặng đạt 21,5 km/h. Ca nô chạy xuôi dòng 1 giờ rồi quay lại thì mất 2 giờ 30 phút mới về tới vị trí ban đầu. Tính vận tốc chảy của dòng sông.",
+"en": [
+"A boat (21.5 km/h in still water) goes downstream for 1 h and needs 2.5 h to return. Find the current.",
+"",
+""
+],
+"sol": "<p>Gọi u là vận tốc dòng nước. Quãng đường xuôi bằng quãng đường ngược:</p><p>(21,5+u)⋅1=(21,5−u)⋅2,5</p><p>⇒ 3,5u = 32,25 ⇒ u ≈ 9,2 km/h.</p><p><b>Đáp số:</b> u ≈ 9,2 km/h</p>",
+"hint": "Gọi vận tốc dòng nước là u; quãng đường xuôi bằng quãng đường ngược."
+}
+],
+"quiz": [
+{
+"q": "Tốc độ trung bình được tính bằng",
+"o": [
+"độ dịch chuyển chia thời gian",
+"quãng đường nhân thời gian",
+"quãng đường đi được chia thời gian",
+"thời gian chia quãng đường"
+],
+"a": 2,
+"e": "v = s/t.",
+"en": [
+"Average speed equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vận tốc trung bình được tính bằng",
+"o": [
+"độ dịch chuyển chia thời gian",
+"quãng đường chia thời gian",
+"độ dịch chuyển nhân thời gian",
+"tốc độ nhân thời gian"
+],
+"a": 0,
+"e": "v⃗ = d⃗/t.",
+"en": [
+"Average velocity equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Số chỉ của tốc kế trên xe máy cho biết",
+"o": [
+"tốc độ trung bình",
+"tốc độ tức thời",
+"vận tốc trung bình",
+"quãng đường đã đi"
+],
+"a": 1,
+"e": "Tốc độ tại thời điểm đó.",
+"en": [
+"A speedometer shows the",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tàu chạy 10 m/s; hành khách đi về cuối tàu với vận tốc 1 m/s so với tàu. Vận tốc hành khách so với đường là",
+"o": [
+"11 m/s",
+"10 m/s",
+"9 m/s",
+"1 m/s"
+],
+"a": 2,
+"e": "10 − 1.",
+"en": [
+"Train 10 m/s; passenger walks backwards at 1 m/s. Velocity relative to the ground:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai vận tốc vuông góc có độ lớn 3 m/s và 4 m/s. Vận tốc tổng hợp có độ lớn",
+"o": [
+"7 m/s",
+"1 m/s",
+"12 m/s",
+"5 m/s"
+],
+"a": 3,
+"e": "√(9 + 16).",
+"en": [
+"Perpendicular 3 m/s and 4 m/s. Resultant:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.3",
+"title": "Thực hành: đo tốc độ của vật chuyển động",
+"sim": null,
+"phet": [],
+"en": {
+"title": "Practical: measuring speed",
+"sum": "Speed is found from v = s/t. A hand-held stopwatch suffers from human reaction time (0.1–0.3 s), so electronic timing is used. A digital timer with two light gates (MODE A↔B) gives the time between the gates, hence the average speed. A single gate (MODE A or B) gives the time a ball of diameter d blocks the beam, so the instantaneous speed is v ≈ d/t. A 50 Hz ticker-timer prints dots every 0.02 s; even spacing means constant speed, increasing spacing means speeding up. Short times give large percentage uncertainties.",
+"vocab": [
+[
+"đồng hồ đo thời gian hiện số",
+"digital timer"
+],
+[
+"cổng quang điện",
+"light gate / photogate"
+],
+[
+"chùm tia hồng ngoại",
+"infrared beam"
+],
+[
+"nam châm điện",
+"electromagnet"
+],
+[
+"máng nhôm",
+"aluminium track"
+],
+[
+"viên bi thép",
+"steel ball"
+],
+[
+"thước cặp",
+"vernier calliper"
+],
+[
+"đường kính",
+"diameter"
+],
+[
+"đồng hồ cần rung",
+"ticker-timer"
+],
+[
+"băng giấy",
+"ticker-tape"
+],
+[
+"cảm biến chuyển động",
+"motion sensor"
+],
+[
+"chế độ đo",
+"mode"
+],
+[
+"độ chia nhỏ nhất",
+"resolution"
+],
+[
+"thời gian phản ứng",
+"reaction time"
+]
+]
+},
+"goal": "Mô tả các phương pháp đo tốc độ; đo tốc độ trung bình và tốc độ tức thời bằng cổng quang điện và đồng hồ hiện số; xử lí số liệu và sai số.",
+"html": "<div class=\"prose\">\n<h3>1. Các cách đo tốc độ</h3><p>v = s/t. Đồng hồ bấm giây có sai số lớn do thời gian phản ứng của người (0,1 – 0,3 s). Dùng <b>đồng hồ đo thời gian hiện số</b> với <b>cổng quang điện</b> (ĐCNN 0,001 s), <b>đồng hồ cần rung</b> (50 Hz, hai chấm cách nhau 0,02 s), cảm biến chuyển động…</p>\n<h3>2. Đồng hồ MC964</h3><p>MODE A (B): thời gian vật chắn cổng nối ổ A (B). MODE A + B: tổng thời gian chắn hai cổng. MODE A ↔ B: thời gian vật đi từ cổng A đến cổng B. MODE T: chu kì dao động.</p>\n<h3>3. Thí nghiệm</h3><p><b>Tốc độ trung bình</b> giữa hai cổng E, F: v = s/t (MODE A ↔ B). <b>Tốc độ tức thời</b> tại F: v ≈ d/t, d là đường kính viên bi (MODE B).</p>\n<p>Số liệu mẫu: s = 0,500 m, t = 0,712 s ⇒ v = (0,702 ± 0,005) m/s; d = 20,00 mm, t ≈ 0,0183 s ⇒ v<sub>F</sub> = (1,09 ± 0,09) m/s.</p></div>",
+"ex": [
+{
+"q": "Vì sao trong thí nghiệm đo tốc độ, người ta dùng cổng quang điện và đồng hồ hiện số mà không dùng đồng hồ bấm giây?",
+"en": [
+"Why use light gates instead of a stopwatch?",
+"",
+""
+],
+"sol": "<p>Thời gian cần đo chỉ khoảng 0,01 – 1 s.</p><p>Thời gian phản ứng của tay người khoảng 0,1 – 0,3 s ⇒ sai số rất lớn.</p><p>Cổng quang điện tự động bật/tắt đồng hồ, ĐCNN 0,001 s.</p><p><b>Đáp số:</b> Loại bỏ sai số do phản ứng của người</p>",
+"hint": "So sánh sai số do phản xạ của người bấm với thời gian cần đo."
+},
+{
+"q": "Hai cổng quang E, F cách nhau 50,0 cm. Ba lần đo thời gian viên bi đi từ E đến F: 0,712 s; 0,715 s; 0,709 s. Tính tốc độ trung bình của viên bi.",
+"en": [
+"Gates 50.0 cm apart; times 0.712, 0.715, 0.709 s. Find the average speed.",
+"",
+""
+],
+"sol": "<p><span style=\"text-decoration:overline\">t</span>=<span class=\"fr\"><span>0,712+0,715+0,709</span><span>3</span></span>=0,712 s</p><p><span style=\"text-decoration:overline\">v</span>=<span class=\"fr\"><span>0,500</span><span>0,712</span></span>≈0,702 m/s</p><p><b>Đáp số:</b> v ≈ 0,70 m/s</p>",
+"hint": "Lấy trung bình ba lần đo thời gian trước khi tính tốc độ."
+},
+{
+"q": "Viên bi đường kính 20,0 mm chắn cổng quang F trong 0,018 s. Tính tốc độ tức thời của viên bi tại F.",
+"en": [
+"A 20.0 mm ball blocks gate F for 0.018 s. Find its instantaneous speed.",
+"",
+""
+],
+"sol": "<p>v<sub>F</sub>≈<span class=\"fr\"><span>d</span><span>t</span></span>=<span class=\"fr\"><span>0,0200</span><span>0,018</span></span>≈1,11 m/s</p><p>Coi gần đúng là tốc độ tức thời vì t rất nhỏ.</p><p><b>Đáp số:</b> v<sub>F</sub> ≈ 1,1 m/s</p>",
+"hint": "Khoảng thời gian chắn cổng rất nhỏ: v ≈ đường kính : thời gian chắn."
+},
+{
+"q": "Băng giấy của đồng hồ cần rung 50 Hz: 5 khoảng giữa các chấm dài tổng cộng 3,6 cm. Tính tốc độ trung bình của xe trong khoảng thời gian đó.",
+"en": [
+"Five dot spaces (50 Hz) cover 3.6 cm. Find the average speed.",
+"",
+""
+],
+"sol": "<p>Mỗi khoảng 0,02 s ⇒ 5 khoảng: t = 0,1 s.</p><p>v=<span class=\"fr\"><span>0,036</span><span>0,1</span></span>=0,36 m/s</p><p><b>Đáp số:</b> v = 0,36 m/s</p>",
+"hint": "Tần số 50 Hz: hai chấm liên tiếp cách nhau 0,02 s."
+},
+{
+"q": "Một xe lăn gắn tấm chắn dài 5,0 cm đi qua một cổng quang. Đồng hồ chỉ 0,40 s. Tính tốc độ trung bình của xe khi qua cổng (theo Cambridge).",
+"en": [
+"A trolley with a 5.0 cm card passes a light gate in 0.40 s. Find its average speed.",
+"",
+""
+],
+"sol": "<p>v=<span class=\"fr\"><span>0,050</span><span>0,40</span></span>=0,125 m/s</p><p>= 12,5 cm/s.</p><p><b>Đáp số:</b> v = 0,125 m/s</p>",
+"hint": "Đổi chiều dài tấm chắn ra mét rồi chia cho thời gian."
+},
+{
+"q": "Với số liệu Bảng 6.1 (s = 0,500 ± 0,001 m; t = 0,712 ± 0,003 s), tính sai số tỉ đối và viết kết quả đo tốc độ trung bình.",
+"en": [
+"Find the percentage uncertainty and write the result.",
+"",
+""
+],
+"sol": "<p>δv=<span class=\"fr\"><span>0,001</span><span>0,500</span></span>+<span class=\"fr\"><span>0,003</span><span>0,712</span></span>≈0,0062</p><p>δv ≈ 0,62 %;  Δv = 0,702 × 0,0062 ≈ 0,005 m/s.</p><p><b>Đáp số:</b> v = (0,702 ± 0,005) m/s</p>",
+"hint": "δv = δs + δt."
+}
+],
+"quiz": [
+{
+"q": "Để đo tốc độ trung bình của viên bi giữa hai cổng quang E, F, đồng hồ MC964 cần đặt ở chế độ",
+"o": [
+"A",
+"A ↔ B",
+"B",
+"T"
+],
+"a": 1,
+"e": "Đo thời gian từ cổng A đến cổng B.",
+"en": [
+"To time the ball between gates E and F, use MODE",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồng hồ cần rung 50 Hz in hai chấm liên tiếp cách nhau",
+"o": [
+"0,01 s",
+"0,02 s",
+"0,05 s",
+"0,1 s"
+],
+"a": 1,
+"e": "1/50 s.",
+"en": [
+"A 50 Hz ticker-timer prints dots every",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ tức thời của viên bi tại cổng quang được tính gần đúng bằng",
+"o": [
+"s/t, s là chiều dài máng",
+"tích d nhân t",
+"thương t chia d",
+"d/t, d là đường kính viên bi"
+],
+"a": 3,
+"e": "v ≈ d/t.",
+"en": [
+"The instantaneous speed at a gate ≈",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trên băng giấy, khoảng cách giữa các chấm tăng dần chứng tỏ vật",
+"o": [
+"đứng yên",
+"chuyển động đều",
+"chuyển động chậm dần",
+"chuyển động nhanh dần"
+],
+"a": 3,
+"e": "Cùng 0,02 s đi được quãng đường dài hơn.",
+"en": [
+"Increasing dot spacing means the object is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vì sao phép đo tốc độ tức thời bằng cổng quang thường có sai số tỉ đối lớn?",
+"o": [
+"vì d quá lớn",
+"vì viên bi quá nặng",
+"vì máng quá dài",
+"vì thời gian chắn rất nhỏ so với ĐCNN của đồng hồ"
+],
+"a": 3,
+"e": "Δt/t lớn.",
+"en": [
+"Why is the instantaneous-speed measurement less precise?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.4",
+"title": "Đồ thị độ dịch chuyển – thời gian",
+"sim": null,
+"phet": [
+[
+"Vẽ đường thẳng · Graphing Lines",
+"graphing-lines",
+"Kéo đường thẳng qua gốc toạ độ; thay đổi hệ số góc (slope) và quan sát độ dốc – như vận tốc trên đồ thị d – t."
+]
+],
+"en": {
+"title": "Displacement–time graphs",
+"sum": "In one-way straight-line motion, displacement equals distance and velocity has the same size as speed. When the object reverses, the distance still increases but the displacement decreases and the velocity is negative. For uniform motion d = v·t, so the displacement–time graph is a straight line. A horizontal line means the object is at rest; a line going up means positive velocity; a line going down means negative velocity. Velocity equals the gradient: v = Δd/Δt.",
+"vocab": [
+[
+"chuyển động thẳng",
+"straight-line motion"
+],
+[
+"đồ thị độ dịch chuyển – thời gian",
+"displacement–time graph"
+],
+[
+"trục tung",
+"vertical axis"
+],
+[
+"trục hoành",
+"horizontal axis"
+],
+[
+"độ dốc",
+"slope / gradient"
+],
+[
+"hệ số góc",
+"gradient"
+],
+[
+"đường thẳng qua gốc toạ độ",
+"straight line through the origin"
+],
+[
+"đứng yên",
+"stationary / at rest"
+],
+[
+"đổi chiều",
+"change direction"
+],
+[
+"chiều dương",
+"positive direction"
+],
+[
+"bảng số liệu",
+"data table"
+],
+[
+"vị trí",
+"position"
+],
+[
+"điểm xuất phát",
+"starting point"
+],
+[
+"gặp nhau",
+"meet"
+]
+]
+},
+"goal": "Vẽ được đồ thị độ dịch chuyển – thời gian; mô tả chuyển động từ đồ thị; tính vận tốc từ độ dốc.",
+"html": "<div class=\"prose\">\n<h3>1. Chuyển động thẳng</h3><p>Chuyển động thẳng theo một chiều: d = s, độ lớn vận tốc bằng tốc độ. Khi đổi chiều: quãng đường vẫn tăng, độ dịch chuyển giảm (có thể âm), vận tốc âm.</p>\n<h3>2. Đồ thị độ dịch chuyển – thời gian</h3><p>Chuyển động thẳng đều: d = v.t ⇒ đồ thị là đường thẳng. Đồ thị cho biết khi nào vật chuyển động, đứng yên (đường nằm ngang), nhanh (dốc), chậm (ít dốc), đổi chiều (đường đi xuống).</p>\n<h3>3. Vận tốc và độ dốc</h3><p><b>v = Δd/Δt</b> = độ dốc của đồ thị. Ví dụ người bơi (Hình 7.2): đoạn OA có v = (50 − 20)/(25 − 10) = 2 m/s; đoạn BC có v = −1 m/s.</p></div>",
+"ex": [
+{
+"q": "Bạn A đi từ nhà đến trường (1 000 m) rồi quay lại siêu thị cách trường 200 m; cứ 100 m đi hết 25 s. Tính quãng đường, độ dịch chuyển, tốc độ và vận tốc trong mỗi giai đoạn.",
+"en": [
+"Student A: home → school (1000 m) → supermarket (back 200 m). Find s, d, speed and velocity.",
+"",
+""
+],
+"sol": "<p>v=<span class=\"fr\"><span>100</span><span>25</span></span>=4 m/s</p><p>Nhà → trường: s = d = 1 000 m; vận tốc 4 m/s.</p><p>Trường → siêu thị: s = 200 m; d = −200 m; vận tốc −4 m/s.</p><p><b>Đáp số:</b> Tốc độ 4 m/s; vận tốc +4 m/s rồi −4 m/s</p>",
+"hint": "Chia chuyển động thành từng giai đoạn; quay lại thì độ dịch chuyển giảm."
+},
+{
+"q": "Dựa vào đồ thị Hình 7.2, tính vận tốc của người bơi trên các đoạn OA, BC và vận tốc trung bình cả quá trình 60 s.",
+"en": [
+"From Figure 7.2, find the velocity on OA, BC and over the whole 60 s.",
+"",
+""
+],
+"sol": "<p>OA:  v=<span class=\"fr\"><span>50</span><span>25</span></span>=2 m/s</p><p>BC:  v=<span class=\"fr\"><span>25−50</span><span>60−35</span></span>=−1 m/s</p><p>Cả quá trình:  v=<span class=\"fr\"><span>25</span><span>60</span></span>≈0,42 m/s</p><p><b>Đáp số:</b> 2 m/s;  −1 m/s;  ≈ 0,42 m/s</p>",
+"hint": "Vận tốc bằng độ dốc của đoạn đồ thị d – t."
+},
+{
+"q": "Xe ô tô đồ chơi chạy bằng pin: t = 0, 1, 2, 3, 4, 5 s ứng với d = 1, 3, 5, 7, 7, 7 m. Vẽ đồ thị, mô tả chuyển động và tính vận tốc của xe trong 3 s đầu.",
+"en": [
+"Toy car data. Plot the graph, describe the motion and find the velocity in the first 3 s.",
+"",
+""
+],
+"sol": "<p>Ban đầu xe đã cách điểm mốc 1 m.</p><p>v=<span class=\"fr\"><span>7−1</span><span>3</span></span>=2 m/s</p><p>Từ giây thứ 3 đến giây thứ 5: xe đứng yên.</p><p><b>Đáp số:</b> v = 2 m/s trong 3 s đầu, sau đó đứng yên</p>",
+"hint": "Đánh dấu các điểm (t; d); đoạn nằm ngang nghĩa là xe đứng yên."
+},
+{
+"q": "Đồ thị Hình 7.4 (xe điều khiển từ xa). Mô tả chuyển động của xe và xác định vị trí của xe so với điểm xuất phát ở giây thứ 2, 4, 8 và 10.",
+"en": [
+"Figure 7.4: describe the motion; find the position at t = 2, 4, 8, 10 s.",
+"",
+""
+],
+"sol": "<p>0 – 2 s: chuyển động thẳng đều, v = 4/2 = 2 m/s.   2 – 4 s: đứng yên.</p><p>4 – 9 s:  v=<span class=\"fr\"><span>−1−4</span><span>5</span></span>=−1 m/s</p><p>9 – 10 s: đứng yên.   Vị trí: 4 m; 4 m; 0 m; −1 m.</p><p><b>Đáp số:</b> d = 4 m; 4 m; 0 m; −1 m</p>",
+"hint": "Đọc giá trị d trên đồ thị tại từng thời điểm; xét độ dốc từng đoạn."
+},
+{
+"q": "Với đồ thị Hình 7.4, tính quãng đường đi được và độ dịch chuyển của xe sau 10 s. Vì sao hai giá trị khác nhau?",
+"en": [
+"Distance and displacement after 10 s. Why are they different?",
+"",
+""
+],
+"sol": "<p>Quãng đường: s = 4 + 5 = 9 m.</p><p>Độ dịch chuyển: d = −1 − 0 = −1 m.</p><p>Khác nhau vì xe đổi chiều chuyển động.</p><p><b>Đáp số:</b> s = 9 m;  d = −1 m</p>",
+"hint": "Quãng đường cộng độ dài các đoạn đi (kể cả đi về); độ dịch chuyển = d cuối − d đầu."
+},
+{
+"q": "Đồ thị d – t của hai xe (1) và (2) chuyển động trên cùng một đường thẳng như hình. Tính vận tốc mỗi xe; xác định thời điểm và vị trí hai xe gặp nhau.",
+"en": [
+"Two cars: find each velocity, and when and where they meet.",
+"",
+""
+],
+"sol": "<p>Xe 1:  v<sub>1</sub>=<span class=\"fr\"><span>40</span><span>4</span></span>=10 m/s</p><p>Xe 2:  v<sub>2</sub>=<span class=\"fr\"><span>20−60</span><span>4</span></span>=−10 m/s</p><p>Hai đường cắt nhau tại t = 3 s, d = 30 m.</p><p><b>Đáp số:</b> Gặp nhau lúc 3 s, cách gốc 30 m</p>",
+"hint": "Hai xe gặp nhau tại giao điểm của hai đường đồ thị."
+}
+],
+"quiz": [
+{
+"q": "Độ dốc của đồ thị độ dịch chuyển – thời gian cho biết",
+"o": [
+"vận tốc",
+"quãng đường",
+"thời gian",
+"gia tốc"
+],
+"a": 0,
+"e": "v = Δd/Δt.",
+"en": [
+"The gradient of a d–t graph gives the",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồ thị độ dịch chuyển – thời gian là một đường nằm ngang. Vật",
+"o": [
+"chuyển động đều",
+"chuyển động nhanh dần",
+"đứng yên",
+"đổi chiều"
+],
+"a": 2,
+"e": "d không đổi.",
+"en": [
+"A horizontal d–t graph means the object is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồ thị d – t là đoạn thẳng từ gốc O đến điểm (5 s; 20 m). Vận tốc của vật là",
+"o": [
+"100 m/s",
+"0,25 m/s",
+"4 m/s",
+"25 m/s"
+],
+"a": 2,
+"e": "20/5.",
+"en": [
+"Line from O to (5 s, 20 m). Velocity:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Theo Hình 7.2, vận tốc của người bơi trên đoạn BC là",
+"o": [
+"1 m/s",
+"−1 m/s",
+"2 m/s",
+"−2 m/s"
+],
+"a": 1,
+"e": "(25 − 50)/25.",
+"en": [
+"Figure 7.2, velocity on BC:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồ thị d – t của xe đồ chơi đi qua (0; 1 m) và (3 s; 7 m). Vận tốc của xe là",
+"o": [
+"2,33 m/s",
+"3 m/s",
+"2 m/s",
+"7 m/s"
+],
+"a": 2,
+"e": "(7 − 1)/3.",
+"en": [
+"Through (0, 1 m) and (3 s, 7 m). Velocity:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.5",
+"title": "Chuyển động biến đổi. Gia tốc",
+"sim": null,
+"phet": [
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Thẻ Motion/Acceleration: bật “Speeds” và “Acceleration”, đẩy xe và quan sát chiều mũi tên gia tốc khi xe nhanh dần, chậm dần."
+]
+],
+"en": {
+"title": "Changing motion. Acceleration",
+"sum": "Motion with changing velocity is non-uniform (accelerated) motion. Acceleration is the rate of change of velocity: a = Δv/Δt, unit m/s². Acceleration is a vector. If a and v point in the same direction (a·v > 0) the object speeds up; if they point in opposite directions (a·v < 0) it slows down. A negative acceleration does not always mean slowing down: when v < 0 and a < 0 the object speeds up in the negative direction.",
+"vocab": [
+[
+"chuyển động biến đổi",
+"non-uniform motion"
+],
+[
+"nhanh dần",
+"speeding up"
+],
+[
+"chậm dần",
+"slowing down"
+],
+[
+"gia tốc",
+"acceleration"
+],
+[
+"gia tốc trung bình",
+"average acceleration"
+],
+[
+"gia tốc tức thời",
+"instantaneous acceleration"
+],
+[
+"độ biến thiên vận tốc",
+"change in velocity"
+],
+[
+"vận tốc ban đầu",
+"initial velocity"
+],
+[
+"vận tốc lúc sau",
+"final velocity"
+],
+[
+"tốc kế",
+"speedometer"
+],
+[
+"giảm tốc",
+"decelerate"
+],
+[
+"cùng chiều",
+"same direction"
+],
+[
+"ngược chiều",
+"opposite direction"
+],
+[
+"mét trên giây bình phương",
+"metre per second squared"
+]
+]
+},
+"goal": "Lấy ví dụ chuyển động biến đổi; định nghĩa, công thức và đơn vị của gia tốc; phân biệt nhanh dần và chậm dần.",
+"html": "<div class=\"prose\">\n<h3>1. Chuyển động biến đổi</h3><p>Chuyển động có vận tốc thay đổi gọi là chuyển động biến đổi: <b>nhanh dần</b> (vận tốc tăng) hoặc <b>chậm dần</b> (vận tốc giảm).</p>\n<h3>2. Gia tốc</h3><p><b>a = Δv/Δt = (v<sub>t</sub> − v<sub>0</sub>)/(t − t<sub>0</sub>)</b>, đơn vị m/s². Gia tốc cho biết vận tốc thay đổi nhanh hay chậm. Gia tốc là đại lượng vectơ: a⃗ = Δv⃗/Δt.</p>\n<p>a⃗ cùng chiều v⃗ (a.v &gt; 0): nhanh dần. a⃗ ngược chiều v⃗ (a.v &lt; 0): chậm dần.</p>\n<h3>3. Ví dụ</h3><p>Xe máy 10 m/s → 12 m/s trong 5 s: a = 0,4 m/s². Sau đó chậm dần với |a| = 0,4 m/s² thì dừng sau 30 s.</p></div>",
+"ex": [
+{
+"q": "Dựa vào Bảng 8.1 (t = 0; 2; 4; 6; 8 s ứng với v = 0; 2,50; 5,28; 8,33; 12,50 m/s): a) tính độ biến thiên vận tốc sau 8 s; b) tính gia tốc trong 4 s đầu và 4 s cuối. So sánh.",
+"en": [
+"Table 8.1: change in velocity after 8 s; acceleration in the first and last 4 s.",
+"",
+""
+],
+"sol": "<p>a) Δv = 12,50 − 0 = 12,50 m/s.</p><p>a<sub>1</sub>=<span class=\"fr\"><span>5,28</span><span>4</span></span>≈1,32 m/s²</p><p>a<sub>2</sub>=<span class=\"fr\"><span>12,50−5,28</span><span>4</span></span>≈1,8 m/s²</p><p>Trong 4 s cuối vận tốc thay đổi nhanh hơn.</p><p><b>Đáp số:</b> Δv = 12,5 m/s;  a₁ ≈ 1,32 m/s²;  a₂ ≈ 1,8 m/s²</p>",
+"hint": "a = Δv/Δt, lấy đúng vận tốc ở đầu và cuối mỗi khoảng thời gian."
+},
+{
+"q": "Một xe máy đang chuyển động thẳng với vận tốc 10 m/s thì tăng tốc. Sau 5 s xe đạt 12 m/s. a) Tính gia tốc của xe. b) Sau khi đạt 12 m/s, xe chuyển động chậm dần với gia tốc có độ lớn bằng gia tốc trên thì sau bao lâu xe dừng lại?",
+"en": [
+"A motorbike speeds up from 10 to 12 m/s in 5 s. Find a; then how long to stop?",
+"",
+""
+],
+"sol": "<p>a)  a=<span class=\"fr\"><span>12−10</span><span>5</span></span>=0,4 m/s²</p><p>b)  Δt′=<span class=\"fr\"><span>0−12</span><span>−0,4</span></span>=30 s</p><p><b>Đáp số:</b> a = 0,4 m/s²;  dừng lại sau 30 s</p>",
+"hint": "Chậm dần thì gia tốc ngược dấu với vận tốc."
+},
+{
+"q": "Hình 8.1: ô tô đồ chơi có vận tốc 0; 5; 29; 49; 30 km/h tại các thời điểm 0; 1; 4; 6; 7 s. Tính gia tốc trên 4 đoạn đường. Đoạn 4 có gì đặc biệt?",
+"en": [
+"Figure 8.1: find the acceleration on each of the four stages.",
+"",
+""
+],
+"sol": "<p>Độ biến thiên vận tốc đổi ra m/s: 5 km/h ≈ 1,39 m/s; 24 km/h ≈ 6,67 m/s; 20 km/h ≈ 5,56 m/s; −19 km/h ≈ −5,28 m/s.</p><p>a<sub>1</sub>=<span class=\"fr\"><span>1,39</span><span>1</span></span>≈1,39 m/s²;   a<sub>2</sub>=<span class=\"fr\"><span>6,67</span><span>3</span></span>≈2,22 m/s²</p><p>a<sub>3</sub>=<span class=\"fr\"><span>5,56</span><span>2</span></span>≈2,78 m/s²;   a<sub>4</sub>=−<span class=\"fr\"><span>5,28</span><span>1</span></span>=−5,28 m/s²</p><p>Đoạn 4: gia tốc ngược chiều vận tốc, xe chuyển động chậm dần.</p><p><b>Đáp số:</b> 1,39; 2,22; 2,78; −5,28 m/s²</p>",
+"hint": "Đổi km/h sang m/s trước khi tính a = Δv/Δt."
+},
+{
+"q": "Một con báo đang chạy với vận tốc 30 m/s thì chuyển động chậm dần khi tới gần một con suối. Sau 3 s, vận tốc của nó giảm còn 9 m/s. Tính gia tốc của con báo.",
+"en": [
+"A cheetah slows from 30 m/s to 9 m/s in 3 s. Find its acceleration.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>9−30</span><span>3</span></span>=−7 m/s²</p><p>a < 0, v > 0: chuyển động chậm dần.</p><p><b>Đáp số:</b> a = −7 m/s²</p>",
+"hint": "a = (v − v₀)/t; chú ý dấu âm."
+},
+{
+"q": "Đồ thị Hình 8.2 mô tả vận tốc của một ô tô theo thời gian; ban đầu xe chạy về phía Bắc. Tính gia tốc: a) trong 4 s đầu; b) từ 4 s đến 12 s; c) từ 12 s đến 20 s; d) từ 20 s đến 28 s.",
+"en": [
+"Figure 8.2: find the acceleration in each stage.",
+"",
+""
+],
+"sol": "<p>a) a = 20/4 = 5 m/s²: nhanh dần (hướng Bắc).   b) a = 0: chuyển động đều.</p><p>c) a = (0 − 20)/8 = −2,5 m/s²: chậm dần.</p><p>d) a = (−20 − 0)/8 = −2,5 m/s²: v < 0, a < 0 ⇒ nhanh dần theo chiều ngược lại (hướng Nam).</p><p><b>Đáp số:</b> 5;  0;  −2,5;  −2,5 m/s²</p>",
+"hint": "Chọn chiều dương là hướng Bắc; gia tốc là độ dốc của đồ thị v – t."
+},
+{
+"q": "Một đoàn tàu giảm vận tốc từ 60 m/s xuống 20 m/s trong 50 s. Tính độ lớn gia tốc (theo Cambridge, Worked example 3).",
+"en": [
+"A train slows from 60 m/s to 20 m/s in 50 s. Find the magnitude of the deceleration.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>20−60</span><span>50</span></span>=−0,80 m/s²</p><p>Độ lớn gia tốc 0,80 m/s²; dấu “−” cho biết tàu chậm dần.</p><p><b>Đáp số:</b> |a| = 0,80 m/s²</p>",
+"hint": "Δv = v sau − v trước, rồi lấy độ lớn của a."
+}
+],
+"quiz": [
+{
+"q": "Gia tốc là đại lượng cho biết",
+"o": [
+"sự thay đổi nhanh hay chậm của vận tốc",
+"quãng đường đi được trong 1 s",
+"vị trí của vật",
+"hướng chuyển động"
+],
+"a": 0,
+"e": "Định nghĩa.",
+"en": [
+"Acceleration tells us",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chuyển động là nhanh dần khi",
+"o": [
+"a.v < 0",
+"a = 0",
+"v = 0",
+"a.v > 0"
+],
+"a": 3,
+"e": "a⃗ cùng chiều v⃗.",
+"en": [
+"Motion is speeding up when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ô tô tăng vận tốc từ 0 lên 20 m/s trong 10 s. Gia tốc là",
+"o": [
+"2 m/s²",
+"200 m/s²",
+"0,5 m/s²",
+"20 m/s²"
+],
+"a": 0,
+"e": "20/10.",
+"en": [
+"0 to 20 m/s in 10 s. a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ô tô đang chạy 72 km/h thì hãm phanh, dừng lại sau 4 s. Gia tốc là",
+"o": [
+"−18 m/s²",
+"5 m/s²",
+"−5 m/s²",
+"−0,2 m/s²"
+],
+"a": 2,
+"e": "−20/4.",
+"en": [
+"72 km/h to rest in 4 s. a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Theo Hình 8.2, từ giây 20 đến giây 28 ô tô",
+"o": [
+"chậm dần theo chiều dương",
+"đứng yên",
+"chuyển động đều",
+"nhanh dần theo chiều âm"
+],
+"a": 3,
+"e": "v < 0, a < 0.",
+"en": [
+"Figure 8.2, from 20 s to 28 s the car",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.6",
+"title": "Chuyển động thẳng biến đổi đều",
+"sim": null,
+"phet": [
+[
+"Đồ thị giải tích · Calculus Grapher",
+"calculus-grapher",
+"Vẽ một đường thẳng xiên làm đồ thị v – t; bật “Integral” (diện tích) và quan sát: diện tích dưới đường thẳng tăng theo hàm bậc hai của t."
+]
+],
+"en": {
+"title": "Uniformly accelerated motion",
+"sum": "Uniformly accelerated motion is straight-line motion with constant acceleration. Speeding up: a·v > 0; slowing down: a·v < 0. Equations: v = v0 + at; d = v0t + ½at²; v² − v0² = 2ad. The v–t graph is a straight line: its gradient is the acceleration and the area under it is the displacement (areas below the time axis count as negative).",
+"vocab": [
+[
+"chuyển động thẳng biến đổi đều",
+"uniformly accelerated motion"
+],
+[
+"nhanh dần đều",
+"uniformly speeding up"
+],
+[
+"chậm dần đều",
+"uniformly slowing down"
+],
+[
+"gia tốc không đổi",
+"constant acceleration"
+],
+[
+"vận tốc ban đầu",
+"initial velocity (u, v₀)"
+],
+[
+"vận tốc tức thời",
+"instantaneous velocity"
+],
+[
+"hệ số góc",
+"gradient / slope"
+],
+[
+"diện tích dưới đồ thị",
+"area under the graph"
+],
+[
+"hình thang",
+"trapezium"
+],
+[
+"phương trình chuyển động",
+"equations of motion"
+],
+[
+"quãng đường phanh",
+"braking distance"
+],
+[
+"thời gian phản ứng",
+"reaction time"
+],
+[
+"hãm phanh",
+"brake"
+],
+[
+"dừng lại",
+"come to rest"
+]
+]
+},
+"goal": "Gia tốc không đổi; công thức vận tốc, độ dịch chuyển; đồ thị v – t: hệ số góc là gia tốc, diện tích là độ dịch chuyển.",
+"html": "<div class=\"prose\">\n<h3>1. Gia tốc</h3><p>Chuyển động thẳng biến đổi đều có <b>gia tốc không đổi</b>: a = Δv/Δt = hằng số. Nhanh dần đều: a.v &gt; 0; chậm dần đều: a.v &lt; 0.</p>\n<h3>2. Các công thức</h3><p><b>v = v<sub>0</sub> + a.t</b>; &nbsp; <b>d = v<sub>0</sub>.t + ½.a.t²</b>; &nbsp; <b>v² − v<sub>0</sub>² = 2.a.d</b>.</p>\n<h3>3. Đồ thị v – t</h3><p>Là đoạn thẳng xiên. Hệ số góc = gia tốc. Diện tích giới hạn bởi đồ thị và trục t = độ dịch chuyển (phần dưới trục t mang dấu âm).</p>\n<h3>4. Ví dụ</h3><p>Xe đạp qua vạch đích 10 m/s, chậm dần đều 20 m thì dừng: a = −2,5 m/s², t = 4 s, v<sub>tb</sub> = 5 m/s.</p></div>",
+"ex": [
+{
+"q": "Đồ thị Hình 9.2 mô tả vận tốc của một bạn đi trong siêu thị. Mô tả chuyển động của bạn trong từng giai đoạn và tính gia tốc ở các giai đoạn vận tốc thay đổi.",
+"en": [
+"Figure 9.2: describe the motion and find the acceleration in each stage.",
+"",
+""
+],
+"sol": "<p>0 – 4 s: đi đều, v = 1,5 m/s.    4 – 6 s: chậm dần đều, a = −1,5 : 2 = −0,75 m/s².</p><p>6 – 7 s: đứng yên.    7 – 8 s: nhanh dần đều theo chiều ngược lại, a = −0,5 m/s².</p><p>8 – 9 s: đi đều theo chiều ngược lại, v = −0,5 m/s.</p><p>9 – 10 s: chậm dần đều, a = +0,5 m/s² (a và v trái dấu) rồi dừng lại.</p><p><b>Đáp số:</b> Đều – chậm dần – nghỉ – nhanh dần (ngược lại) – đều – chậm dần</p>",
+"hint": "Đoạn dốc lên: nhanh dần; nằm ngang: đều; dốc xuống: chậm dần."
+},
+{
+"q": "Tính độ dịch chuyển của chuyển động có đồ thị v – t ở Hình 9.3b (vận tốc tăng đều từ 4 m/s đến 16 m/s trong 6 s). Tính gia tốc dựa vào đồ thị.",
+"en": [
+"Figure 9.3b: find the displacement and the acceleration.",
+"",
+""
+],
+"sol": "<p>Độ dịch chuyển bằng diện tích hình thang:</p><p>d=<span class=\"fr\"><span>(4+16)×6</span><span>2</span></span>=60 m</p><p>Gia tốc bằng hệ số góc của đồ thị:</p><p>a=<span class=\"fr\"><span>16−4</span><span>6</span></span>=2 m/s²</p><p><b>Đáp số:</b> d = 60 m;  a = 2 m/s²</p>",
+"hint": "Độ dịch chuyển bằng diện tích hình thang dưới đồ thị."
+},
+{
+"q": "Dùng đồ thị Hình 9.4: a) mô tả chuyển động; b) tính độ dịch chuyển trong 4 s đầu, 2 s tiếp theo và 3 s cuối; c) tính gia tốc trong 4 s đầu và từ giây thứ 4 đến giây thứ 6. Kiểm tra bằng công thức.",
+"en": [
+"Figure 9.4: describe the motion, find displacements and accelerations.",
+"",
+""
+],
+"sol": "<p>a) 0 – 4 s: chậm dần đều;  4 – 6 s: nhanh dần đều theo chiều âm;  6 – 9 s: đều theo chiều âm.</p><p>b) Theo diện tích: +16 m;  −4 m;  −12 m.</p><p>c)  a<sub>1</sub>=<span class=\"fr\"><span>0−8</span><span>4</span></span>=−2 m/s²;   a<sub>2</sub>=<span class=\"fr\"><span>−4−0</span><span>2</span></span>=−2 m/s²</p><p>Kiểm tra:  d<sub>1</sub>=8×4+<span class=\"fr\"><span>(−2)×4<sup>2</sup></span><span>2</span></span>=16 m</p><p><b>Đáp số:</b> d = 16 m; −4 m; −12 m;  a = −2 m/s²</p>",
+"hint": "Tính diện tích từng phần dưới đồ thị; gia tốc là độ dốc."
+},
+{
+"q": "Đồ thị Hình 9.5 mô tả chuyển động của một chú chó con chạy trong ngõ thẳng và hẹp. a) Mô tả chuyển động. b) Tính quãng đường đi được và độ dịch chuyển sau 2 s; 4 s; 7 s và 10 s.",
+"en": [
+"Figure 9.5: a puppy in a narrow lane. Find distance and displacement.",
+"",
+""
+],
+"sol": "<p>a) 0 – 2 s: đều 1 m/s;  2 – 4 s: nhanh dần đều (a = 1 m/s²);  4 – 7 s: chậm dần đều (a = −1 m/s²);  7 – 8 s: đứng yên;  8 – 9 s: nhanh dần đều theo chiều âm;  9 – 10 s: đều, v = −1 m/s.</p><p>b) Sau 2 s: s = d = 2 m.   Sau 4 s: s = d = 6 m.   Sau 7 s: s = d = 10,5 m.</p><p>Sau 10 s: s = 10,5 + 1,5 = 12 m;  d = 10,5 − 1,5 = 9 m.</p><p><b>Đáp số:</b> s = 2; 6; 10,5; 12 m  ·  d = 2; 6; 10,5; 9 m</p>",
+"hint": "Diện tích phía dưới trục thời gian ứng với đi ngược chiều dương."
+},
+{
+"q": "Một vận động viên đua xe đạp vượt qua vạch đích với tốc độ 10 m/s, sau đó đi chậm dần đều thêm 20 m mới dừng lại. a) Tính gia tốc. b) Tính thời gian để dừng lại kể từ khi cán đích. c) Tính vận tốc trung bình trên quãng đường dừng xe.",
+"en": [
+"A cyclist crosses the line at 10 m/s and stops after 20 m. Find a, t and average velocity.",
+"",
+""
+],
+"sol": "<p>a)  a=<span class=\"fr\"><span>0−10<sup>2</sup></span><span>2×20</span></span>=−2,5 m/s²</p><p>b)  t=<span class=\"fr\"><span>0−10</span><span>−2,5</span></span>=4 s</p><p>c)  v<sub>tb</sub>=<span class=\"fr\"><span>20</span><span>4</span></span>=5 m/s</p><p>Gia tốc âm: ngược chiều chuyển động.</p><p><b>Đáp số:</b> a = −2,5 m/s²;  t = 4 s;  v<sub>tb</sub> = 5 m/s</p>",
+"hint": "Dùng v² − v₀² = 2as với vận tốc cuối bằng 0."
+},
+{
+"q": "Ô tô đang chạy thẳng với vận tốc 8,0 m/s thì tăng tốc với gia tốc 1,0 m/s² trên quãng đường 18 m (theo Cambridge, Worked example 5). Tính vận tốc của ô tô ở cuối quãng đường đó.",
+"en": [
+"A car at 8.0 m/s accelerates at 1.0 m/s² for 18 m. Find its final velocity.",
+"",
+""
+],
+"sol": "<p>Không biết thời gian: dùng hệ thức (9.5).</p><p>v<sup>2</sup>=8,0<sup>2</sup>+2×1,0×18=100</p><p>v=10 m/s</p><p><b>Đáp số:</b> v = 10 m/s</p>",
+"hint": "Chưa biết thời gian: dùng v² = v₀² + 2as."
+},
+{
+"q": "Đoàn tàu đang chạy với vận tốc 20 m/s thì tăng tốc với gia tốc 0,50 m/s² trong 30 s (theo Cambridge, Worked example 6). Tính quãng đường tàu đi được trong thời gian này.",
+"en": [
+"A train at 20 m/s accelerates at 0.50 m/s² for 30 s. Find the distance travelled.",
+"",
+""
+],
+"sol": "<p>d=20×30+<span class=\"fr\"><span>0,50×30<sup>2</sup></span><span>2</span></span></p><p>d=600+225=825 m</p><p><b>Đáp số:</b> d = 825 m</p>",
+"hint": "Dùng s = v₀t + ½at²."
+}
+],
+"quiz": [
+{
+"q": "Công thức vận tốc của chuyển động thẳng biến đổi đều là",
+"o": [
+"v<sub>t</sub>=v<sub>0</sub> t+a",
+"v<sub>t</sub>=a t<sup>2</sup>",
+"v<sub>t</sub>=v<sub>0</sub>−a t<sup>2</sup>",
+"v<sub>t</sub>=v<sub>0</sub>+a t"
+],
+"a": 3,
+"e": "(9.2).",
+"en": [
+"The velocity equation is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức độ dịch chuyển của chuyển động thẳng biến đổi đều là",
+"o": [
+"d=v<sub>0</sub>+a t",
+"d=<span class=\"fr\"><span>1</span><span>2</span></span> v<sub>0</sub> t<sup>2</sup>",
+"d=v<sub>0</sub> t+<span class=\"fr\"><span>1</span><span>2</span></span> a t<sup>2</sup>",
+"d=v<sub>0</sub> t+a t<sup>2</sup>"
+],
+"a": 2,
+"e": "(9.4).",
+"en": [
+"The displacement equation is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xe bắt đầu chuyển động nhanh dần đều từ trạng thái nghỉ với gia tốc 2 m/s². Vận tốc của xe sau 5 s là",
+"o": [
+"2,5 m/s",
+"10 m/s",
+"25 m/s",
+"7 m/s"
+],
+"a": 1,
+"e": "v = 2 × 5.",
+"en": [
+"From rest, a = 2 m/s². v after 5 s?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ô tô đang chạy 20 m/s thì hãm phanh, chuyển động chậm dần đều với gia tốc −4 m/s². Thời gian đến khi dừng là",
+"o": [
+"80 s",
+"0,2 s",
+"5 s",
+"4 s"
+],
+"a": 2,
+"e": "20/4.",
+"en": [
+"20 m/s, a = −4 m/s². Time to stop?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cũng ô tô đó (20 m/s, a = −4 m/s²), quãng đường từ lúc hãm phanh đến khi dừng là",
+"o": [
+"50 m",
+"100 m",
+"25 m",
+"80 m"
+],
+"a": 0,
+"e": "20²/(2 × 4).",
+"en": [
+"Braking distance?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.7",
+"title": "Sự rơi tự do",
+"sim": null,
+"phet": [
+[
+"Chuyển động ném · Projectile Motion",
+"projectile-motion",
+"Thẻ Lab: đặt góc bắn 90°, bật/tắt “Air Resistance” với các vật khác nhau (quả bóng, lông...) và so sánh chuyển động."
+]
+],
+"en": {
+"title": "Free fall",
+"sum": "Objects fall at different rates in air because of air resistance, not because of their weight. Free fall is falling under gravity alone. It is uniformly accelerated motion, vertically downward, with acceleration g ≈ 9.8 m/s², the same for all objects at the same place (g depends on latitude and altitude). Equations (from rest, downward positive): v = gt, s = ½gt², v² = 2gs.",
+"vocab": [
+[
+"sự rơi tự do",
+"free fall"
+],
+[
+"rơi tự do",
+"fall freely"
+],
+[
+"trọng lực",
+"weight / gravity"
+],
+[
+"lực cản không khí",
+"air resistance"
+],
+[
+"gia tốc rơi tự do",
+"acceleration of free fall (g)"
+],
+[
+"chân không",
+"vacuum"
+],
+[
+"ống Newton",
+"Newton’s tube"
+],
+[
+"dây dọi",
+"plumb line"
+],
+[
+"phương thẳng đứng",
+"vertical"
+],
+[
+"ảnh hoạt nghiệm",
+"multiflash (strobe) photograph"
+],
+[
+"thả rơi",
+"drop"
+],
+[
+"chạm đất",
+"hit the ground"
+],
+[
+"vĩ độ",
+"latitude"
+],
+[
+"độ cao",
+"altitude"
+]
+]
+},
+"goal": "Yếu tố ảnh hưởng đến sự rơi; định nghĩa và đặc điểm của rơi tự do; công thức v = gt, s = ½gt².",
+"html": "<div class=\"prose\">\n<h3>1. Sự rơi trong không khí</h3><p>Vật rơi nhanh hay chậm phụ thuộc vào <b>lực cản không khí</b> so với trọng lực, không phải do nặng hay nhẹ. Trong chân không mọi vật rơi như nhau (ống Newton).</p>\n<h3>2. Sự rơi tự do</h3><p>Là sự rơi chỉ dưới tác dụng của trọng lực. Đặc điểm: phương thẳng đứng, chiều từ trên xuống; chuyển động thẳng nhanh dần đều; cùng một nơi mọi vật rơi với cùng gia tốc <b>g ≈ 9,8 m/s²</b>.</p>\n<h3>3. Công thức</h3><p><b>v = g.t</b>; &nbsp; <b>s = ½.g.t²</b>; &nbsp; <b>v² = 2.g.s</b>.</p>\n<h3>4. Ví dụ</h3><p>Hòn bi rơi 3,1 s: h ≈ 47,1 m, chạm đất với v ≈ 30,4 m/s; trong 0,5 s cuối rơi được ≈ 14,0 m.</p></div>",
+"ex": [
+{
+"q": "Một người thả một hòn bi từ trên cao xuống đất và đo được thời gian rơi là 3,1 s. Bỏ qua sức cản không khí, lấy g = 9,8 m/s². a) Tính độ cao của nơi thả và vận tốc lúc chạm đất. b) Tính quãng đường rơi được trong 0,5 s cuối trước khi chạm đất.",
+"en": [
+"A marble falls for 3.1 s. Find the height, the impact speed and the distance in the last 0.5 s.",
+"",
+""
+],
+"sol": "<p>a)  h=<span class=\"fr\"><span>9,8×3,1<sup>2</sup></span><span>2</span></span>≈47,1 m</p><p>v=9,8×3,1≈30,4 m/s</p><p>b) Trong 2,6 s đầu, bi rơi được:</p><p>h′=<span class=\"fr\"><span>9,8×2,6<sup>2</sup></span><span>2</span></span>≈33,1 m</p><p>Δh=47,1−33,1≈14,0 m</p><p><b>Đáp số:</b> h ≈ 47,1 m;  v ≈ 30,4 m/s;  Δh ≈ 14,0 m</p>",
+"hint": "h = ½gt²; v = gt."
+},
+{
+"q": "Một quả trứng rơi từ mép bàn cao 0,80 m xuống sàn (theo Cambridge, câu hỏi 17). Lấy g = 9,8 m/s². a) Tính thời gian rơi. b) Tính vận tốc khi chạm sàn.",
+"en": [
+"An egg falls off a 0.80 m table. Find the time and the impact velocity.",
+"",
+""
+],
+"sol": "<p>a)  t=√<span class=\"ov\"><span class=\"fr\"><span>2h</span><span>g</span></span></span>=√<span class=\"ov\"><span class=\"fr\"><span>2×0,80</span><span>9,8</span></span></span>≈0,40 s</p><p>b)  v=g t=9,8×0,40≈4,0 m/s</p><p><b>Đáp số:</b> t ≈ 0,40 s;  v ≈ 4,0 m/s</p>",
+"hint": "Từ h = ½gt² suy ra t, rồi v = gt."
+},
+{
+"q": "Một vật rơi tự do, lấy g = 9,8 m/s². Tính quãng đường vật rơi được trong giây thứ 3.",
+"en": [
+"Find the distance fallen during the 3rd second.",
+"",
+""
+],
+"sol": "<p>Quãng đường trong giây thứ 3 = quãng đường sau 3 s trừ quãng đường sau 2 s:</p><p>Δs=<span class=\"fr\"><span>9,8×(3<sup>2</sup>−2<sup>2</sup>)</span><span>2</span></span></p><p>Δs=4,9×5=24,5 m</p><p><b>Đáp số:</b> Δs = 24,5 m</p>",
+"hint": "Lấy quãng đường rơi sau 3 s trừ quãng đường rơi sau 2 s."
+},
+{
+"q": "Đo độ sâu giếng cạn: thả một hòn đá từ miệng giếng, sau 3,0 s thì nghe tiếng đá chạm đáy. Tốc độ âm trong không khí 340 m/s, g = 9,8 m/s². a) Nếu bỏ qua thời gian âm truyền lên, độ sâu là bao nhiêu? b) Kể cả thời gian âm truyền, độ sâu là bao nhiêu?",
+"en": [
+"A stone is dropped into a dry well; the splash is heard after 3.0 s. Find the depth.",
+"",
+""
+],
+"sol": "<p>a)  h=<span class=\"fr\"><span>9,8×3,0<sup>2</sup></span><span>2</span></span>≈44,1 m</p><p>b) Thời gian rơi t₁ cộng thời gian âm truyền lên t₂ bằng 3,0 s:</p><p>√<span class=\"ov\"><span class=\"fr\"><span>2h</span><span>9,8</span></span></span>+<span class=\"fr\"><span>h</span><span>340</span></span>=3,0</p><p>Giải (thử dần hoặc máy tính): h ≈ 40,7 m (rơi 2,88 s, âm truyền 0,12 s).</p><p><b>Đáp số:</b> a) ≈ 44,1 m;  b) ≈ 40,7 m</p>",
+"hint": "Thời gian 3,0 s gồm thời gian đá rơi và thời gian âm đi lên: t₁ + t₂ = 3,0."
+},
+{
+"q": "Trên Mặt Trăng (g ≈ 1,6 m/s²), phi hành gia thả chiếc búa từ độ cao 1,5 m. Tính thời gian búa rơi đến mặt đất. So sánh với khi thả trên Trái Đất (g = 9,8 m/s²).",
+"en": [
+"On the Moon a hammer falls 1.5 m. Find the time; compare with Earth.",
+"",
+""
+],
+"sol": "<p>Mặt Trăng:  t=√<span class=\"ov\"><span class=\"fr\"><span>2×1,5</span><span>1,6</span></span></span>≈1,4 s</p><p>Trái Đất:  t=√<span class=\"ov\"><span class=\"fr\"><span>2×1,5</span><span>9,8</span></span></span>≈0,55 s</p><p>Trên Mặt Trăng búa rơi chậm hơn khoảng 2,5 lần, nhưng búa và lông chim vẫn rơi như nhau.</p><p><b>Đáp số:</b> ≈ 1,4 s (Mặt Trăng);  ≈ 0,55 s (Trái Đất)</p>",
+"hint": "t = √(2h/g); so sánh bằng cách lập tỉ số."
+}
+],
+"quiz": [
+{
+"q": "Sự rơi tự do là sự rơi",
+"o": [
+"trong không khí",
+"của vật nặng",
+"chỉ dưới tác dụng của trọng lực",
+"với vận tốc không đổi"
+],
+"a": 2,
+"e": "Định nghĩa.",
+"en": [
+"Free fall is falling",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Rơi tự do là chuyển động",
+"o": [
+"thẳng nhanh dần đều",
+"thẳng đều",
+"thẳng chậm dần đều",
+"tròn đều"
+],
+"a": 0,
+"e": "Gia tốc g không đổi.",
+"en": [
+"Free fall is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong ống đã hút hết không khí, viên bi chì và chiếc lông chim thả cùng lúc sẽ",
+"o": [
+"bi chì rơi nhanh hơn",
+"lông chim rơi nhanh hơn",
+"lông chim lơ lửng",
+"rơi nhanh như nhau"
+],
+"a": 3,
+"e": "Chỉ chịu trọng lực.",
+"en": [
+"In a vacuum tube, lead ball and feather",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một vật rơi tự do từ trạng thái nghỉ, g = 9,8 m/s². Vận tốc sau 2 s là",
+"o": [
+"19,6 m/s",
+"9,8 m/s",
+"39,2 m/s",
+"4,9 m/s"
+],
+"a": 0,
+"e": "9,8 × 2.",
+"en": [
+"v after 2 s?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thả rơi tự do một vật từ độ cao 45 m, lấy g = 10 m/s². Vận tốc lúc chạm đất là",
+"o": [
+"900 m/s",
+"45 m/s",
+"15 m/s",
+"30 m/s"
+],
+"a": 3,
+"e": "√(2 × 10 × 45).",
+"en": [
+"Impact speed from 45 m (g = 10)?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.8",
+"title": "Thực hành: Đo gia tốc rơi tự do",
+"sim": null,
+"phet": [
+[
+"Con lắc · Pendulum Lab",
+"pendulum-lab",
+"Đo chu kì T của con lắc chiều dài L rồi tính g = 4π²L/T². Thử đổi sang “Moon” và so sánh."
+]
+],
+"en": {
+"title": "Practical: measuring g",
+"sum": "A steel cylinder held by an electromagnet is released from rest and falls through a light gate. A digital timer in mode A↔B measures the fall time t over the distance s. Then g = 2s/t². Repeat for several distances; the graph of s against t² is a straight line through the origin with gradient g/2. Percentage uncertainty: δg = δs + 2δt. A typical result is g = 9.78 ± 0.09 m/s².",
+"vocab": [
+[
+"gia tốc rơi tự do",
+"acceleration of free fall"
+],
+[
+"nam châm điện",
+"electromagnet"
+],
+[
+"trụ thép",
+"steel cylinder"
+],
+[
+"viên bi thép",
+"steel ball-bearing"
+],
+[
+"cổng quang điện",
+"light gate"
+],
+[
+"đồng hồ đo thời gian hiện số",
+"digital timer"
+],
+[
+"công tắc kép",
+"double switch"
+],
+[
+"máng đứng",
+"vertical rail"
+],
+[
+"dây dọi",
+"plumb line"
+],
+[
+"sai số hệ thống",
+"systematic error"
+],
+[
+"sai số ngẫu nhiên",
+"random error"
+],
+[
+"hệ số góc",
+"gradient"
+],
+[
+"sai số tỉ đối",
+"percentage uncertainty"
+],
+[
+"cửa sập",
+"trapdoor"
+]
+]
+},
+"goal": "Thiết kế phương án, đo gia tốc rơi tự do bằng đồng hồ đo thời gian hiện số và cổng quang điện; xử lí số liệu và sai số.",
+"html": "<div class=\"prose\">\n<h3>1. Phương án</h3><p>Thả trụ thép không vận tốc đầu (nam châm điện), đo quãng đường rơi s và thời gian rơi t (đồng hồ hiện số MODE A ↔ B, cổng quang điện). Tính <b>g = 2s/t²</b>.</p>\n<h3>2. Số liệu mẫu</h3><p>s = 0,400 m, t = 0,286 s ⇒ g ≈ 9,78 m/s². Năm quãng đường cho g trung bình ≈ 9,78 m/s².</p>\n<h3>3. Sai số</h3><p><b>δg = δs + 2δt</b>; Δg = g.δg ≈ 0,09 m/s². Kết quả: <b>g = 9,78 ± 0,09 m/s²</b>.</p>\n<h3>4. Đồ thị</h3><p>Đồ thị s – t² là đường thẳng qua gốc toạ độ, hệ số góc bằng g/2: rơi tự do là chuyển động nhanh dần đều.</p></div>",
+"ex": [
+{
+"q": "Trụ thép rơi từ nghỉ qua quãng đường 0,500 m trong thời gian trung bình 0,320 s. Tính gia tốc rơi tự do.",
+"en": [
+"A steel cylinder falls 0.500 m in 0.320 s from rest. Find g.",
+"",
+""
+],
+"sol": "<p>g=<span class=\"fr\"><span>2s</span><span>t<sup>2</sup></span></span>=<span class=\"fr\"><span>2×0,500</span><span>0,320<sup>2</sup></span></span></p><p>g≈9,77 m/s²</p><p><b>Đáp số:</b> g ≈ 9,77 m/s²</p>",
+"hint": "Từ s = ½gt² suy ra g = 2s/t²."
+},
+{
+"q": "Với s = 0,600 ± 0,0005 m và t = 0,350 ± 0,001 s, tính g, sai số tỉ đối và sai số tuyệt đối của g.",
+"en": [
+"s = 0.600 ± 0.0005 m, t = 0.350 ± 0.001 s. Find g and its uncertainty.",
+"",
+""
+],
+"sol": "<p>g=<span class=\"fr\"><span>2×0,600</span><span>0,350<sup>2</sup></span></span>≈9,80 m/s²</p><p>δg=<span class=\"fr\"><span>0,0005</span><span>0,600</span></span>+2×<span class=\"fr\"><span>0,001</span><span>0,350</span></span>≈0,08%+0,57%≈0,65%</p><p>Δg≈9,80×0,0065≈0,06 m/s²</p><p><b>Đáp số:</b> g = 9,80 ± 0,06 m/s²</p>",
+"hint": "δg = δs + 2δt."
+},
+{
+"q": "Một học sinh thả hòn đá từ đỉnh vách đá cao khoảng 30 m; bạn khác bấm đồng hồ được 2,6 s (theo Cambridge, Worked example 8). Ước lượng g. Vì sao kết quả nhỏ hơn 9,8 m/s²?",
+"en": [
+"A stone falls about 30 m from a cliff in 2.6 s. Estimate g. Why is it less than 9.8 m/s²?",
+"",
+""
+],
+"sol": "<p>g=<span class=\"fr\"><span>2×30</span><span>2,6<sup>2</sup></span></span>≈8,9 m/s²</p><p>Có thể vách đá cao hơn ước lượng, bấm đồng hồ chậm (thời gian phản ứng), và có lực cản không khí.</p><p><b>Đáp số:</b> g ≈ 8,9 m/s²</p>",
+"hint": "g = 2h/t²; nghĩ đến thời gian phản xạ khi bấm đồng hồ."
+},
+{
+"q": "Phương án 2: trụ thép dài d = 2,00 cm chắn cổng quang trong 0,0102 s (MODE B); cổng quang cách điểm thả 0,200 m. Tính vận tốc của trụ thép khi qua cổng và gia tốc rơi tự do.",
+"en": [
+"Method 2: a 2.00 cm cylinder blocks the gate for 0.0102 s, 0.200 m below release. Find v and g.",
+"",
+""
+],
+"sol": "<p>v≈<span class=\"fr\"><span>0,0200</span><span>0,0102</span></span>≈1,96 m/s</p><p>g=<span class=\"fr\"><span>v<sup>2</sup></span><span>2s</span></span>=<span class=\"fr\"><span>1,96<sup>2</sup></span><span>2×0,200</span></span>≈9,6 m/s²</p><p>Kết quả hơi nhỏ vì d chia Δt là vận tốc trung bình khi trụ đi qua cổng, chưa đúng là vận tốc tức thời.</p><p><b>Đáp số:</b> v ≈ 1,96 m/s;  g ≈ 9,6 m/s²</p>",
+"hint": "v = d/Δt, sau đó g = v²/(2s)."
+}
+],
+"quiz": [
+{
+"q": "Trong thí nghiệm đo gia tốc rơi tự do, công thức dùng để tính g là",
+"o": [
+"g=<span class=\"fr\"><span>s</span><span>t</span></span>",
+"g=<span class=\"fr\"><span>2s</span><span>t<sup>2</sup></span></span>",
+"g=<span class=\"fr\"><span>s</span><span>t<sup>2</sup></span></span>",
+"g=2s t<sup>2</sup>"
+],
+"a": 1,
+"e": "s = ½gt².",
+"en": [
+"Formula used to find g",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồng hồ đo thời gian hiện số cần đặt ở chế độ nào để đo thời gian rơi từ lúc ngắt nam châm đến lúc vật chắn cổng quang?",
+"o": [
+"MODE A ↔ B",
+"MODE A",
+"MODE B",
+"MODE A + B"
+],
+"a": 0,
+"e": "Đo từ A đến B.",
+"en": [
+"Timer mode from release to the gate",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồ thị quãng đường s theo t² của vật rơi tự do có dạng",
+"o": [
+"đường parabol",
+"đường thẳng song song trục t²",
+"đường thẳng qua gốc toạ độ",
+"đường hypebol"
+],
+"a": 2,
+"e": "s = (g/2)t².",
+"en": [
+"The s–t² graph is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức sai số tỉ đối của g (g = 2s/t²) là",
+"o": [
+"δg=δs+δt",
+"δg=δs+2δt",
+"δg=δs−2δt",
+"δg=2δs+δt"
+],
+"a": 1,
+"e": "t có bậc 2.",
+"en": [
+"Percentage uncertainty in g",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nếu thời gian đo được luôn lớn hơn thời gian rơi thật thì giá trị g tính được sẽ",
+"o": [
+"lớn hơn giá trị thật",
+"đúng bằng giá trị thật",
+"nhỏ hơn giá trị thật",
+"bằng 0"
+],
+"a": 2,
+"e": "g tỉ lệ nghịch với t².",
+"en": [
+"If t is always too large, g will be",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "102.9",
+"title": "Chuyển động ném",
+"sim": null,
+"phet": [
+[
+"Chuyển động ném · Projectile Motion",
+"projectile-motion",
+"Giữ v₀, đổi góc 30°, 45°, 60° và so sánh tầm xa. Sau đó bật sức cản không khí."
+]
+],
+"en": {
+"title": "Projectile motion",
+"sum": "Projectile motion is made of two independent motions: uniform motion horizontally and motion with acceleration g vertically. For horizontal projection from height H: t = √(2H/g), L = v0·t. For projection at angle α: H = v0² sin²α/(2g) and L = v0² sin2α/g. The path is a parabola; 45° gives the greatest range when air resistance is negligible.",
+"vocab": [
+[
+"chuyển động ném",
+"projectile motion"
+],
+[
+"ném ngang",
+"horizontal projection"
+],
+[
+"ném xiên",
+"projection at an angle"
+],
+[
+"vật bị ném",
+"projectile"
+],
+[
+"quỹ đạo",
+"trajectory / path"
+],
+[
+"đường parabol",
+"parabola"
+],
+[
+"chuyển động thành phần",
+"component of motion"
+],
+[
+"phương thẳng đứng",
+"vertical direction"
+],
+[
+"phương nằm ngang",
+"horizontal direction"
+],
+[
+"vận tốc ban đầu",
+"initial velocity"
+],
+[
+"thời gian bay",
+"time of flight"
+],
+[
+"tầm cao",
+"maximum height"
+],
+[
+"tầm xa",
+"range"
+],
+[
+"ảnh hoạt nghiệm",
+"multiflash photograph"
+]
+]
+},
+"goal": "Phân tích chuyển động ném thành hai chuyển động thành phần; tính thời gian rơi, tầm cao, tầm xa.",
+"html": "<div class=\"prose\">\n<h3>1. Ý tưởng chính</h3><p>Phương ngang: thẳng đều. Phương thẳng đứng: gia tốc g. Hai chuyển động <b>độc lập</b>.</p>\n<h3>2. Ném ngang</h3><p>v<sub>x</sub> = v<sub>0</sub>, v<sub>y</sub> = gt. Thời gian rơi <b>t = √(2H/g)</b>, tầm xa <b>L = v<sub>0</sub>√(2H/g)</b>.</p>\n<h3>3. Ném xiên</h3><p>v<sub>0x</sub> = v<sub>0</sub>cos α, v<sub>0y</sub> = v<sub>0</sub>sin α. Tầm cao <b>H = v<sub>0</sub>²sin²α/(2g)</b>, tầm xa <b>L = v<sub>0</sub>²sin 2α/g</b>.</p>\n<h3>4. Lưu ý</h3><p>Ở điểm cao nhất vận tốc nằm ngang, gia tốc vẫn bằng g. Công thức chỉ đúng khi bỏ qua sức cản không khí.</p></div>",
+"ex": [
+{
+"q": "Từ đài quan sát ven biển, một người ném hòn đá theo phương ngang ra biển với vận tốc 12 m/s. Vị trí ném cao 40 m so với mặt biển. Lấy g = 9,8 m/s². a) Sau bao lâu đá chạm mặt biển? b) Tầm xa là bao nhiêu?",
+"en": [
+"A stone is thrown horizontally at 12 m/s from 40 m above the sea. Find the time of fall and the range.",
+"",
+""
+],
+"sol": "<p>t=√<span class=\"ov\"><span class=\"fr\"><span>2H</span><span>g</span></span></span>=√<span class=\"ov\">2×<span class=\"fr\"><span>40</span><span>9,8</span></span></span>≈2,86 s</p><p>L=v<sub>0</sub> t≈12×2,86≈34,3 m</p><p><b>Đáp số:</b> t ≈ 2,86 s;  L ≈ 34,3 m</p>",
+"hint": "Theo phương thẳng đứng vật rơi tự do: tìm t trước, rồi L = v₀t."
+},
+{
+"q": "Máy bay bay ngang ở độ cao 490 m với vận tốc 100 m/s thì thả một gói hàng cứu trợ. Lấy g = 9,8 m/s². Tính thời gian rơi, tầm xa và vận tốc của gói hàng khi chạm đất.",
+"en": [
+"A plane at 490 m flying at 100 m/s drops a package. Find the time of fall, range and landing velocity.",
+"",
+""
+],
+"sol": "<p>t=√<span class=\"ov\">2×<span class=\"fr\"><span>490</span><span>9,8</span></span></span>=10 s;    L=100×10=1000 m</p><p>v<sub>y</sub>=g t=98 m/s</p><p>v=√<span class=\"ov\">100<sup>2</sup>+98<sup>2</sup></span>≈140 m/s</p><p>Vận tốc chúc xuống dưới phương ngang góc α với tan α = 98/100, tức α ≈ 44°.</p><p><b>Đáp số:</b> t = 10 s;  L = 1 000 m;  v ≈ 140 m/s</p>",
+"hint": "Gói hàng có vận tốc ngang bằng vận tốc máy bay; ghép v_x và v_y."
+},
+{
+"q": "Một người nhảy xa với vận tốc ban đầu 7,5 m/s theo phương xiên 30° so với phương ngang, vị trí dậm nhảy ngang với hố nhảy. Lấy g = 9,8 m/s². Tính: hai thành phần vận tốc đầu, tầm cao, thời gian bay và tầm xa.",
+"en": [
+"A long jumper takes off at 7.5 m/s, 30° above the horizontal. Find the velocity components, height, time and range.",
+"",
+""
+],
+"sol": "<p>v<sub>0x</sub>=7,5 cos 30°≈6,50 m/s;    v<sub>0y</sub>=7,5 sin 30°=3,75 m/s</p><p>H=<span class=\"fr\"><span>3,75<sup>2</sup></span><span>2×9,8</span></span>≈0,717 m</p><p>t=2×<span class=\"fr\"><span>3,75</span><span>9,8</span></span>≈0,765 s</p><p>L=v<sub>0x</sub> t≈4,97 m</p><p>Sách giáo khoa cho tầm xa 4,98 m vì làm tròn ở các bước giữa.</p><p><b>Đáp số:</b> H ≈ 0,72 m;  t ≈ 0,77 s;  L ≈ 4,97 m</p>",
+"hint": "Phân tích v₀ thành v₀cos α và v₀sin α."
+},
+{
+"q": "Bắn viên bi với vận tốc 4 m/s hướng lên, xiên 45° so với phương ngang. Lấy g = 9,8 m/s². a) Tìm v<sub>x</sub>, v<sub>y</sub> lúc bắn, sau 0,1 s và sau 0,2 s. b) Khi nào bi lên cao nhất, tầm cao bằng bao nhiêu?",
+"en": [
+"A marble is fired at 4 m/s, 45°. Find the velocity components at 0, 0.1 s, 0.2 s and the maximum height.",
+"",
+""
+],
+"sol": "<p>v<sub>x</sub>=4 cos 45°≈2,83 m/s (không đổi)</p><p>v<sub>y</sub> (m/s):  lúc bắn 2,83;  sau 0,1 s là 1,85;  sau 0,2 s là 0,87.</p><p>t<sub>1</sub>=<span class=\"fr\"><span>2,83</span><span>9,8</span></span>≈0,29 s</p><p>H=<span class=\"fr\"><span>2,83<sup>2</sup></span><span>2×9,8</span></span>≈0,41 m</p><p><b>Đáp số:</b> t₁ ≈ 0,29 s;  H ≈ 0,41 m</p>",
+"hint": "v_x không đổi; v_y = v₀sin α − gt; đỉnh quỹ đạo có v_y = 0."
+},
+{
+"q": "Với viên bi ở ví dụ 4: a) Ở đâu vận tốc của bi nhỏ nhất, gia tốc ở đó bằng bao nhiêu? b) Khi nào bi chạm sàn (ngang mức bắn), vận tốc khi đó? c) Tầm xa?",
+"en": [
+"Where is the speed smallest? When does the marble land, how fast, and how far?",
+"",
+""
+],
+"sol": "<p>a) Nhỏ nhất ở điểm cao nhất (t ≈ 0,29 s), bằng 2,83 m/s; gia tốc ở đó vẫn là 9,8 m/s² hướng xuống.</p><p>b) t=2t<sub>1</sub>≈0,58 s</p><p>Vận tốc chạm sàn 4 m/s, chúc xuống 45° so với phương ngang.</p><p>c) L=<span class=\"fr\"><span>4<sup>2</sup>×sin 90°</span><span>9,8</span></span>≈1,63 m</p><p><b>Đáp số:</b> t ≈ 0,58 s;  v = 4 m/s;  L ≈ 1,63 m</p>",
+"hint": "Ở đỉnh chỉ còn thành phần ngang; chuyển động đi lên và đi xuống đối xứng."
+}
+],
+"quiz": [
+{
+"q": "Cùng một độ cao, bi A ném ngang đúng lúc bi B được thả rơi. Bỏ qua sức cản không khí thì",
+"o": [
+"bi A chạm đất trước",
+"bi B chạm đất trước",
+"hai bi chạm đất cùng lúc",
+"bi nặng hơn chạm đất trước"
+],
+"a": 2,
+"e": "Cùng chuyển động thẳng đứng.",
+"en": [
+"A is thrown horizontally as B is dropped",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thời gian rơi của vật ném ngang phụ thuộc vào",
+"o": [
+"vận tốc ném",
+"khối lượng vật",
+"tầm xa",
+"độ cao lúc ném"
+],
+"a": 3,
+"e": "t = √(2H/g).",
+"en": [
+"The time of fall depends on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ném ngang với v₀ = 15 m/s từ vị trí cách đất 19,6 m. Lấy g = 9,8 m/s². Tầm xa là",
+"o": [
+"15 m",
+"60 m",
+"19,6 m",
+"30 m"
+],
+"a": 3,
+"e": "t = 2 s.",
+"en": [
+"v₀ = 15 m/s, H = 19.6 m. Range?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tại điểm cao nhất của chuyển động ném xiên, vận tốc của vật",
+"o": [
+"bằng 0",
+"nằm ngang, bằng v₀cos α",
+"bằng v₀",
+"hướng thẳng đứng"
+],
+"a": 1,
+"e": "v<sub>y</sub> = 0.",
+"en": [
+"At the highest point the velocity is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ném cùng vận tốc đầu với góc 30° và 60° thì",
+"o": [
+"hai tầm xa bằng nhau",
+"góc 60° xa hơn",
+"góc 30° xa hơn",
+"hai tầm cao bằng nhau"
+],
+"a": 0,
+"e": "sin 60° = sin 120°.",
+"en": [
+"Angles 30° and 60°, same speed",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Quãng đường đi được là đại lượng",
+"o": [
+"vectơ",
+"vô hướng, có thể âm",
+"luôn bằng độ dịch chuyển",
+"vô hướng, không âm"
+],
+"a": 3,
+"e": "Vô hướng.",
+"en": [
+"Distance travelled is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hệ quy chiếu gồm",
+"o": [
+"vật mốc và thước đo",
+"chỉ một mốc thời gian",
+"hệ toạ độ gắn với vật mốc, mốc thời gian và đồng hồ",
+"chỉ một hệ toạ độ"
+],
+"a": 2,
+"e": "Theo SGK.",
+"en": [
+"A frame of reference consists of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "36 km/h bằng",
+"o": [
+"10 m/s",
+"3,6 m/s",
+"100 m/s",
+"129,6 m/s"
+],
+"a": 0,
+"e": "36/3,6.",
+"en": [
+"36 km/h equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vận tốc là đại lượng",
+"o": [
+"vô hướng, luôn dương",
+"vectơ",
+"vô hướng, có thể âm",
+"không có đơn vị"
+],
+"a": 1,
+"e": "Có hướng.",
+"en": [
+"Velocity is a",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai vận tốc v⃗<sub>1,2</sub> và v⃗<sub>2,3</sub> cùng chiều thì độ lớn v<sub>1,3</sub> bằng",
+"o": [
+"v<sub>1,2</sub>+v<sub>2,3</sub>",
+"|v<sub>1,2</sub>−v<sub>2,3</sub>|",
+"√<span class=\"ov\">v<sub>1,2</sub><sup>2</sup>+v<sub>2,3</sub><sup>2</sup></span>",
+"v<sub>1,2</sub>⋅v<sub>2,3</sub>"
+],
+"a": 0,
+"e": "Cộng.",
+"en": [
+"Same direction: v<sub>1,3</sub> =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chế độ A của đồng hồ MC964 đo",
+"o": [
+"thời gian vật chắn cổng quang nối ổ A",
+"thời gian vật đi từ A đến B",
+"chu kì dao động",
+"tổng thời gian chắn hai cổng"
+],
+"a": 0,
+"e": "Thời gian chắn tia của cổng A.",
+"en": [
+"MODE A measures",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dụng cụ dùng để đo đường kính viên bi trong thí nghiệm là",
+"o": [
+"thước cặp",
+"thước mét",
+"cân",
+"đồng hồ hiện số"
+],
+"a": 0,
+"e": "Thước cặp.",
+"en": [
+"The ball diameter is measured with a",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồ thị độ dịch chuyển – thời gian của chuyển động thẳng đều là",
+"o": [
+"đường cong",
+"đường thẳng",
+"đường tròn",
+"parabol"
+],
+"a": 1,
+"e": "d = v.t.",
+"en": [
+"The d–t graph for uniform motion is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai đường thẳng qua gốc trên đồ thị d – t; đường (1) dốc hơn đường (2). Kết luận đúng là",
+"o": [
+"vật (1) nhanh hơn",
+"vật (2) nhanh hơn",
+"hai vật nhanh như nhau",
+"vật (1) đứng yên"
+],
+"a": 0,
+"e": "Dốc hơn ⇒ v lớn hơn.",
+"en": [
+"Line (1) is steeper than line (2). So",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi vật đổi chiều chuyển động thì",
+"o": [
+"quãng đường giảm",
+"cả hai đều giảm",
+"độ dịch chuyển có thể giảm còn quãng đường vẫn tăng",
+"vận tốc không đổi"
+],
+"a": 2,
+"e": "s luôn tăng.",
+"en": [
+"When the object reverses",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của gia tốc trong hệ SI là",
+"o": [
+"m/s",
+"m²/s",
+"km/h",
+"m/s²"
+],
+"a": 3,
+"e": "m/s².",
+"en": [
+"The SI unit of acceleration is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xe giảm vận tốc từ 20 m/s xuống 10 m/s trong 5 s. Gia tốc là",
+"o": [
+"2 m/s²",
+"−2 m/s²",
+"−10 m/s²",
+"6 m/s²"
+],
+"a": 1,
+"e": "(10 − 20)/5.",
+"en": [
+"20 to 10 m/s in 5 s. a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chuyển động thẳng biến đổi đều là chuyển động thẳng có",
+"o": [
+"vận tốc không đổi",
+"gia tốc không đổi",
+"gia tốc tăng đều",
+"quãng đường tăng đều theo thời gian"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Uniformly accelerated motion has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hệ số góc của đồ thị vận tốc – thời gian cho biết",
+"o": [
+"gia tốc",
+"độ dịch chuyển",
+"quãng đường",
+"thời gian"
+],
+"a": 0,
+"e": "a = Δv/Δt.",
+"en": [
+"The gradient of a v–t graph gives",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chuyển động nào sau đây được coi là rơi tự do?",
+"o": [
+"Quả tạ rơi trong không khí",
+"Chiếc lá đang rơi",
+"Hạt bụi bay trong không khí",
+"Vận động viên đang nhảy dù"
+],
+"a": 0,
+"e": "Lực cản không đáng kể so với trọng lực.",
+"en": [
+"Which is free fall?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức quãng đường của vật rơi tự do (thả không vận tốc đầu) là",
+"o": [
+"s=g t",
+"s=<span class=\"fr\"><span>1</span><span>2</span></span> g t<sup>2</sup>",
+"s=g t<sup>2</sup>",
+"s=2g t<sup>2</sup>"
+],
+"a": 1,
+"e": "s = ½gt².",
+"en": [
+"Distance in free fall",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nam châm điện trong thí nghiệm dùng để",
+"o": [
+"đo thời gian rơi",
+"tăng gia tốc của vật",
+"giữ và thả trụ thép không vận tốc đầu",
+"đo quãng đường"
+],
+"a": 2,
+"e": "Ngắt điện thì vật rơi với v₀ = 0.",
+"en": [
+"The electromagnet is used to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hệ số góc của đồ thị s theo t² bằng",
+"o": [
+"g/2",
+"g",
+"2g",
+"√g"
+],
+"a": 0,
+"e": "s = (g/2)t².",
+"en": [
+"The gradient of s against t² equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chuyển động ném ngang là chuyển động",
+"o": [
+"có vận tốc đầu nằm ngang và chịu tác dụng của trọng lực",
+"chỉ theo phương nằm ngang",
+"thẳng đều theo mọi phương",
+"rơi tự do không vận tốc đầu"
+],
+"a": 0,
+"e": "Định nghĩa.",
+"en": [
+"Horizontal projection is motion with",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quỹ đạo của vật bị ném (bỏ qua sức cản) là",
+"o": [
+"đường parabol",
+"đường thẳng",
+"đường tròn",
+"đường hypebol"
+],
+"a": 0,
+"e": "y tỉ lệ với x².",
+"en": [
+"The trajectory is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+}
+]);
+Object.assign(VIDEOS, {
+"101.1": [
+{
+"id": "E43-CfukEgs",
+"t": "BBC Human Universe – Brian Cox: quả bowling và lông vũ rơi trong buồng chân không lớn nhất thế giới",
+"en": "BBC Human Universe: bowling ball and feathers in a vacuum chamber",
+"n": "Khi còn không khí, lông vũ rơi chậm; hút hết không khí thì quả bowling và lông vũ rơi như nhau.",
+"ne": ""
+},
+{
+"id": "ZUgYc6Bi46w",
+"t": "Galileo’s Inclined Plane Experiment – dựng lại thí nghiệm mặt phẳng nghiêng của Galilei",
+"en": "Galileo’s inclined plane experiment",
+"n": "Galilei dùng mặt phẳng nghiêng để làm chậm sự rơi, đo được quãng đường tỉ lệ với bình phương thời gian.",
+"ne": ""
+},
+{
+"id": "69yqDAUdp_4",
+"t": "Thầy Nguyễn Chí Sơn – Bài 1: Làm quen với Vật lí (KNTT)",
+"en": "Lesson 1: Getting started with physics (Vietnamese)",
+"n": "Ôn lại nội dung Bài 1 theo sách Kết nối tri thức.",
+"ne": ""
+}
+],
+"101.2": [
+{
+"id": "PmbSpyezE4s",
+"t": "OLM – Bài 2: Các quy tắc an toàn trong phòng thực hành Vật lí (KNTT)",
+"en": "Lesson 2: Safety rules in the physics lab (OLM)",
+"n": "Nhận biết kí hiệu, thông số trên thiết bị và các nguy cơ mất an toàn.",
+"ne": ""
+},
+{
+"id": "xOeaGeBV5hA",
+"t": "Quy tắc an toàn trong phòng thí nghiệm vật lí (KNTT)",
+"en": "Physics lab safety rules",
+"n": "Ghi lại 5 quy tắc em thấy quan trọng nhất.",
+"ne": ""
+}
+],
+"101.3": [
+{
+"id": "Eh4-emk0twU",
+"t": "Thầy Nguyễn Chí Sơn – Bài 3: Thực hành tính sai số trong phép đo (KNTT)",
+"en": "Lesson 3: Measurement uncertainty – theory and examples",
+"n": "Ghi lại công thức tính Ā, ΔA, δA và cách ghi kết quả.",
+"ne": ""
+},
+{
+"id": "34gF3qyrl0I",
+"t": "Thầy Lâm – Bài 3: Tính sai số trong phép đo, ghi kết quả (KNTT)",
+"en": "Practical: calculating uncertainties in measurements",
+"n": "Theo dõi cách lập bảng và xử lí số liệu 5 lần đo.",
+"ne": ""
+}
+],
+"102.1": [
+{
+"id": "B3qWCi9gdFE",
+"t": "The Physics Classroom – Distance vs. Displacement",
+"en": "Displacement and distance travelled",
+"n": "So sánh quãng đường và độ dịch chuyển trong các ví dụ của video.",
+"ne": ""
+},
+{
+"id": "9z-EIcdJ9VY",
+"t": "Physics in Motion (GPB) – What are distance and displacement?",
+"en": "Displacement vs distance – lecture",
+"n": "Ghi lại khi nào độ lớn độ dịch chuyển bằng quãng đường.",
+"ne": ""
+}
+],
+"102.2": [
+{
+"id": "BLuI118nhzc",
+"t": "MythBusters – bắn quả bóng từ xe tải đang chạy (vận tốc tổng hợp)",
+"en": "Speed and velocity – a common misconception",
+"n": "Ghi lại điểm khác nhau giữa tốc độ và vận tốc.",
+"ne": ""
+}
+],
+"102.3": [
+{
+"id": "kKk7R-KNwKI",
+"t": "Thầy Khiêm – Thực hành đo tốc độ của vật chuyển động, Bài 6 (KNTT)",
+"en": "Practical: measuring speed (KNTT, Lesson 6)",
+"n": "Theo dõi cách lắp cổng quang và chọn MODE trên đồng hồ.",
+"ne": ""
+},
+{
+"id": "Nuh4UyaCPUg",
+"t": "Thí nghiệm đo tốc độ tức thời bằng cổng quang điện",
+"en": "Measuring instantaneous speed with a light gate",
+"n": "Ghi lại thời gian chắn cổng và tính v = d/t.",
+"ne": ""
+},
+{
+"id": "BpPVG-QrRYM",
+"t": "Cổng quang điện và đồng hồ đo thời gian hiện số",
+"en": "Light gates and the digital timer",
+"n": "Liệt kê các MODE của đồng hồ đo thời gian.",
+"ne": ""
+}
+],
+"102.4": [
+{
+"id": "Mjnu5ePzXDM",
+"t": "Flipping Physics – đi bộ để vẽ đồ thị vị trí – thời gian",
+"en": "Walking a position–time graph (Flipping Physics)",
+"n": "Đi bộ thế nào để đồ thị là đường nằm ngang? đường dốc xuống?",
+"ne": ""
+},
+{
+"id": "WLd_BugIULc",
+"t": "Cách tính vận tốc từ đồ thị độ dịch chuyển – thời gian (KNTT)",
+"en": "Velocity from a displacement–time graph (KNTT)",
+"n": "Ghi lại cách chọn hai điểm để tính độ dốc.",
+"ne": ""
+}
+],
+"102.5": [
+{
+"id": "fhOqbAF1Uis",
+"t": "Flipping Physics – đồ thị vị trí, vận tốc, gia tốc khi đi bộ",
+"en": "Position, velocity and acceleration while walking",
+"n": "Khi nào gia tốc dương, âm, bằng 0?",
+"ne": ""
+},
+{
+"id": "MW152L4fFzI",
+"t": "Measuring acceleration with a ticker-timer – đo gia tốc bằng băng giấy",
+"en": "Measuring acceleration with a ticker-timer",
+"n": "Khoảng cách các chấm thay đổi thế nào khi xe nhanh dần?",
+"ne": ""
+}
+],
+"102.6": [
+{
+"id": "NiaoU2UX8mg",
+"t": "Gia tốc xe lăn xuống dốc đo bằng cổng quang (light gates)",
+"en": "Acceleration of a trolley measured with light gates",
+"n": "Vận tốc tăng thêm bao nhiêu sau mỗi khoảng thời gian bằng nhau?",
+"ne": ""
+},
+{
+"id": "ZUgYc6Bi46w",
+"t": "Galileo’s Inclined Plane Experiment – dựng lại thí nghiệm mặt phẳng nghiêng của Galilei",
+"en": "Galileo’s inclined plane experiment",
+"n": "Quãng đường đi được tỉ lệ thế nào với thời gian?",
+"ne": ""
+}
+],
+"102.7": [
+{
+"id": "E43-CfukEgs",
+"t": "BBC Human Universe – Brian Cox: quả bowling và lông vũ rơi trong buồng chân không lớn nhất thế giới",
+"en": "Bowling ball and feather in a huge vacuum chamber",
+"n": "Khi hút hết không khí, quả bowling và lông vũ rơi thế nào?",
+"ne": ""
+},
+{
+"id": "Oo8TaPVsn9Y",
+"t": "Apollo 15: phi hành gia David Scott thả búa và lông chim trên Mặt Trăng",
+"en": "Apollo 15 hammer and feather drop on the Moon",
+"n": "Vì sao trên Mặt Trăng búa và lông chim chạm đất cùng lúc?",
+"ne": ""
+},
+{
+"id": "15Ny84e4tn0",
+"t": "Bài 10: Thí nghiệm về sự rơi tự do (KNTT)",
+"en": "Free-fall experiments (KNTT lesson 10)",
+"n": "Ghi lại kết quả ba thí nghiệm rơi trong không khí.",
+"ne": ""
+}
+],
+"102.8": [
+{
+"id": "MlOjCh3YesI",
+"t": "Bài 11: Thực hành đo gia tốc rơi tự do (KNTT)",
+"en": "Practical: measuring g (KNTT lesson 11)",
+"n": "Theo dõi cách chỉnh máng thẳng đứng và chọn MODE A ↔ B.",
+"ne": ""
+},
+{
+"id": "JhkmjNrmLGc",
+"t": "Bộ thí nghiệm đo tốc độ – gia tốc (đồng hồ hiện số, cổng quang)",
+"en": "Digital timer and light gate kit",
+"n": "Ổ A, ổ B nối với những bộ phận nào?",
+"ne": ""
+}
+],
+"102.9": [
+{
+"id": "oXiZn6GoF70",
+"t": "Simultaneous bullets – bi ném ngang và bi thả rơi chạm đất cùng lúc (quay chậm)",
+"en": "Dropped and horizontally launched balls",
+"n": "Hai bi có chạm đất cùng lúc không? Giải thích.",
+"ne": ""
+},
+{
+"id": "auB1TXyVZhY",
+"t": "Thí nghiệm “Thợ săn và con khỉ” (UW-Madison)",
+"en": "The monkey and hunter demonstration",
+"n": "Vì sao viên đạn vẫn trúng con khỉ đang rơi?",
+"ne": ""
+}
+]
+});
