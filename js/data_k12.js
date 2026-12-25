@@ -4375,6 +4375,2361 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 123,
+"grade": 12,
+"n": 3,
+"color": "#2563eb",
+"icon": "🧲",
+"title": "Từ trường",
+"en": "Magnetic field",
+"desc": "Từ trường, lực từ, cảm ứng điện từ, dòng điện xoay chiều, máy biến áp và sóng điện từ.",
+"lessons": [
+{
+"id": "123.1",
+"title": "Từ trường",
+"sim": null,
+"phet": [
+[
+"Nam châm và la bàn · Magnet and Compass",
+"magnet-and-compass",
+"Di chuyển la bàn quanh nam châm, vẽ lại đường sức."
+],
+[
+"Nam châm và nam châm điện",
+"magnets-and-electromagnets",
+"Đổi chiều dòng điện, quan sát cực của ống dây."
+]
+],
+"en": {
+"title": "Magnetic field",
+"sum": "A magnetic field surrounds magnets and currents and exerts forces on other magnets and currents. Field lines are closed curves whose direction is given by the right-hand grip rule. The field inside a long solenoid is nearly uniform.",
+"vocab": [
+[
+"từ trường",
+"magnetic field"
+],
+[
+"nam châm",
+"magnet"
+],
+[
+"cực Bắc",
+"north pole"
+],
+[
+"cực Nam",
+"south pole"
+],
+[
+"đường sức từ",
+"magnetic field line"
+],
+[
+"từ phổ",
+"field pattern"
+],
+[
+"cảm ứng từ",
+"magnetic flux density"
+],
+[
+"tương tác từ",
+"magnetic interaction"
+],
+[
+"kim nam châm",
+"compass needle"
+],
+[
+"mạt sắt",
+"iron filings"
+],
+[
+"ống dây",
+"solenoid"
+],
+[
+"dòng điện thẳng",
+"straight current"
+],
+[
+"từ trường đều",
+"uniform field"
+],
+[
+"lực từ",
+"magnetic force"
+]
+]
+},
+"goal": "Tương tác từ; từ trường; đường sức từ; quy tắc nắm tay phải.",
+"html": "<div class=\"prose\">\n<h3>1. Từ trường</h3><p>Tồn tại quanh nam châm và dòng điện; tác dụng <b>lực từ</b> lên nam châm, dòng điện đặt trong nó.</p>\n<h3>2. Cảm ứng từ</h3><p>B hướng từ cực Nam sang cực Bắc của kim nam châm thử.</p>\n<h3>3. Đường sức từ</h3><p>Khép kín, không cắt nhau; dày ở chỗ mạnh. Dây thẳng: đường tròn; ống dây: đều trong lòng ống. Dùng <b>quy tắc nắm tay phải</b>.</p></div>",
+"ex": [
+{
+"q": "Dây dẫn thẳng đứng, dòng điện đi từ dưới lên. Nhìn từ trên xuống, đường sức từ quay theo chiều nào?",
+"en": [
+"A vertical wire carries current upwards. Seen from above, which way do the field lines go?",
+"",
+""
+],
+"sol": "<p>Nhìn từ trên xuống, dòng điện hướng về phía mắt (đi ra).</p><p>Ngón cái chỉ lên, các ngón khum ngược chiều kim đồng hồ.</p><p><b>Đáp số:</b> Ngược chiều kim đồng hồ</p>",
+"hint": "Nhìn ngược chiều dòng điện."
+},
+{
+"q": "Kim nam châm đặt ngay dưới một dây dẫn nằm ngang theo hướng Nam – Bắc, dòng điện chạy từ Nam đến Bắc. Cực Bắc của kim bị lệch về phía nào?",
+"en": [
+"A wire runs south–north with current towards north. Which way does the north end of a compass below it turn?",
+"",
+""
+],
+"sol": "<p>Nắm tay phải, ngón cái chỉ về Bắc: ở phía dưới dây, B hướng về phía Tây.</p><p>Cực Bắc của kim quay về phía Tây (lệch khỏi hướng Bắc).</p><p><b>Đáp số:</b> Lệch về phía Tây</p>",
+"hint": "Xét B ngay dưới dây."
+},
+{
+"q": "Ống dây nhìn từ đầu bên trái thấy dòng điện chạy ngược chiều kim đồng hồ. Đầu bên trái là cực gì?",
+"en": [
+"Seen from its left end, the current in a coil is anticlockwise. What pole is that end?",
+"",
+""
+],
+"sol": "<p>Các ngón khum ngược chiều kim đồng hồ thì ngón cái chỉ về phía người nhìn.</p><p>Đường sức đi ra khỏi đầu trái nên đó là cực Bắc.</p><p><b>Đáp số:</b> Cực Bắc (N)</p>",
+"hint": "Nắm tay phải cho ống dây."
+},
+{
+"q": "Hai dây dẫn song song mang dòng điện cùng chiều. Chúng hút hay đẩy nhau? Giải thích bằng từ trường.",
+"en": [
+"Two parallel wires carry currents in the same direction. Attract or repel?",
+"",
+""
+],
+"sol": "<p>Ở khoảng giữa hai dây, từ trường do hai dòng ngược chiều nhau nên yếu đi.</p><p>Phía ngoài mạnh hơn, đẩy hai dây vào trong: hai dây hút nhau.</p><p><b>Đáp số:</b> Hút nhau</p>",
+"hint": "So sánh từ trường ở giữa hai dây."
+},
+{
+"q": "Tại một điểm có hai từ trường B₁ = 3 mT và B₂ = 4 mT vuông góc nhau. Tính cảm ứng từ tổng hợp.",
+"en": [
+"Two perpendicular fields of 3 mT and 4 mT act at a point. Find the resultant.",
+"",
+""
+],
+"sol": "<p>B=√<span class=\"ov\">B<sub>1</sub><sup>2</sup>+B<sub>2</sub><sup>2</sup></span></p><p>B=√<span class=\"ov\">9+16</span>=5 mT</p><p><b>Đáp số:</b> B = 5 mT</p>",
+"hint": "Cộng vectơ vuông góc."
+},
+{
+"q": "Cực Bắc địa từ của Trái Đất nằm gần cực Nam hay cực Bắc địa lí? Vì sao?",
+"en": [
+"Is Earth’s magnetic north pole near the geographic south or north pole?",
+"",
+""
+],
+"sol": "<p>Cực Bắc của kim la bàn chỉ về phía bắc địa lí.</p><p>Kim bị cực Nam của “nam châm Trái Đất” hút, nên gần cực Bắc địa lí là một cực từ Nam.</p><p><b>Đáp số:</b> Gần cực Bắc địa lí là cực Nam của nam châm Trái Đất</p>",
+"hint": "Kim la bàn bị cực khác tên hút."
+}
+],
+"quiz": [
+{
+"q": "Tính chất cơ bản của từ trường là",
+"o": [
+"làm nóng mọi vật",
+"hút mọi kim loại",
+"tác dụng lực lên điện tích đứng yên",
+"tác dụng lực từ lên nam châm, dòng điện đặt trong nó"
+],
+"a": 3,
+"e": "Mục 1.",
+"en": [
+"The basic property of a magnetic field",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để phát hiện từ trường người ta dùng",
+"o": [
+"kim nam châm thử",
+"điện tích thử đứng yên",
+"nhiệt kế",
+"lực kế đo trọng lượng"
+],
+"a": 0,
+"e": "Kim nam châm.",
+"en": [
+"A field is detected with",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường sức từ ngoài nam châm thẳng đi",
+"o": [
+"ra từ cực Nam, vào cực Bắc",
+"thẳng ra vô cực ở cả hai đầu",
+"ra từ cực Bắc, vào cực Nam",
+"song song với trục mọi nơi"
+],
+"a": 2,
+"e": "Quy ước.",
+"en": [
+"Outside a bar magnet, lines go",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường sức từ của dòng điện thẳng dài là",
+"o": [
+"đường thẳng song song dây",
+"đường thẳng toả ra từ dây",
+"hypebol",
+"đường tròn đồng tâm quanh dây"
+],
+"a": 3,
+"e": "Hình vẽ.",
+"en": [
+"Field lines of a straight wire",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong lòng ống dây dài mang dòng điện, từ trường",
+"o": [
+"gần như đều",
+"bằng không",
+"toả theo bán kính",
+"tròn quanh trục ống"
+],
+"a": 0,
+"e": "Hình ống dây.",
+"en": [
+"Inside a long solenoid the field is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "123.2",
+"title": "Lực từ. Cảm ứng từ",
+"sim": null,
+"phet": [
+[
+"Nam châm và nam châm điện",
+"magnets-and-electromagnets",
+"Tăng dòng điện, quan sát từ trường mạnh lên."
+],
+[
+"Máy phát điện · Generator",
+"generator",
+"Đọc số đo B tại nhiều vị trí quanh nam châm."
+]
+],
+"en": {
+"title": "Magnetic force and flux density",
+"sum": "A current-carrying conductor in a magnetic field experiences a force F = BIL sin α, perpendicular to both the wire and the field; its direction follows the left-hand rule. Flux density B = F/(IL sin α) is measured in tesla.",
+"vocab": [
+[
+"lực từ",
+"magnetic force"
+],
+[
+"cảm ứng từ",
+"magnetic flux density"
+],
+[
+"tesla",
+"tesla"
+],
+[
+"quy tắc bàn tay trái",
+"left-hand rule"
+],
+[
+"cường độ dòng điện",
+"current"
+],
+[
+"chiều dài đoạn dây",
+"length of wire"
+],
+[
+"góc hợp",
+"angle"
+],
+[
+"nam châm điện",
+"electromagnet"
+],
+[
+"lực kế",
+"force meter"
+],
+[
+"biến trở",
+"variable resistor"
+],
+[
+"vuông góc",
+"perpendicular"
+],
+[
+"song song",
+"parallel"
+],
+[
+"tỉ lệ thuận",
+"proportional"
+],
+[
+"sai số",
+"uncertainty"
+]
+]
+},
+"goal": "Quy tắc bàn tay trái; F = BILsinα; đơn vị tesla.",
+"html": "<div class=\"prose\">\n<h3>1. Lực từ</h3><p><b>F = BILsinα</b>, vuông góc với dây và B; chiều theo <b>quy tắc bàn tay trái</b>.</p>\n<h3>2. Cảm ứng từ</h3><p>B = F/(ILsinα), đơn vị tesla (T).</p>\n<h3>3. Đo B</h3><p>Đo lực lên khung dây bằng lực kế hoặc cân điện tử.</p></div>",
+"ex": [
+{
+"q": "Đoạn dây dài 1 m mang dòng điện 3 A đặt trong từ trường đều B = 5·10⁻² T, hợp với B góc 60°. Tính lực từ.",
+"en": [
+"A 1 m wire carrying 3 A makes 60° with B = 5×10⁻² T. Find F.",
+"",
+""
+],
+"sol": "<p>F=B I L sin α</p><p>F=5·10<sup>-2</sup>×3×1×sin 60°≈0,13 N</p><p><b>Đáp số:</b> F ≈ 0,13 N</p>",
+"hint": "sin 60°."
+},
+{
+"q": "Dây dài 10 cm, dòng 10 A, B = 5·10⁻² T. Khi lực từ bằng 0,043 N thì dây hợp với B góc bao nhiêu?",
+"en": [
+"L = 10 cm, I = 10 A, B = 0.05 T. For F = 0.043 N, find the angle.",
+"",
+""
+],
+"sol": "<p>sin α=<span class=\"fr\"><span>F</span><span>B I L</span></span>=<span class=\"fr\"><span>0,043</span><span>0,05×10×0,1</span></span>=0,86</p><p>α≈60°</p><p><b>Đáp số:</b> Khoảng 60°</p>",
+"hint": "Rút sin α."
+},
+{
+"q": "Một dây dài 50 cm có 10¹⁸ electron chạy qua mỗi giây, đặt vuông góc với B = 5 mT. Tính I và F.",
+"en": [
+"A 50 cm wire passes 10¹⁸ electrons per second, at 90° to B = 5 mT. Find I and F.",
+"",
+""
+],
+"sol": "<p>I=n e=10<sup>18</sup>×1,6·10<sup>-19</sup>=0,16 A</p><p>F=B I L=5·10<sup>-3</sup>×0,16×0,5=4·10<sup>-4</sup> N</p><p><b>Đáp số:</b> I = 0,16 A; F = 4·10⁻⁴ N</p>",
+"hint": "I = n·e mỗi giây."
+},
+{
+"q": "Thanh MN dài 20 cm, khối lượng 10 g, treo nằm ngang trong từ trường đều B = 0,25 T vuông góc thanh. Dòng điện bằng bao nhiêu thì lực từ cân bằng trọng lực (g = 9,8 m/s²)?",
+"en": [
+"A 20 cm, 10 g rod is in B = 0.25 T. What current makes the magnetic force balance its weight?",
+"",
+""
+],
+"sol": "<p>B I L=m g</p><p>I=<span class=\"fr\"><span>0,01×9,8</span><span>0,25×0,2</span></span>=1,96 A</p><p><b>Đáp số:</b> I = 1,96 A</p>",
+"hint": "F = P = mg."
+},
+{
+"q": "Đặt dây dẫn vuông góc với B, I = 2 A, chiều dài trong từ trường 5 cm, lực đo được 0,03 N. Tính B.",
+"en": [
+"F = 0.03 N on 5 cm of wire carrying 2 A at 90°. Find B.",
+"",
+""
+],
+"sol": "<p>B=<span class=\"fr\"><span>F</span><span>I L</span></span>=<span class=\"fr\"><span>0,03</span><span>2×0,05</span></span>=0,3 T</p><p><b>Đáp số:</b> B = 0,3 T</p>",
+"hint": "B = F/(IL)."
+},
+{
+"q": "Khung dây vuông cạnh 10 cm, 200 vòng, dòng 0,5 A; một cạnh vuông góc với B = 0,02 T. Tính lực từ lên cạnh đó.",
+"en": [
+"A square coil (10 cm, 200 turns, 0.5 A) has one side at 90° to B = 0.02 T. Find the force on that side.",
+"",
+""
+],
+"sol": "<p>F=N B I L=200×0,02×0,5×0,1=0,2 N</p><p><b>Đáp số:</b> F = 0,2 N</p>",
+"hint": "Nhân số vòng."
+}
+],
+"quiz": [
+{
+"q": "Lực từ lên đoạn dây dẫn có độ lớn",
+"o": [
+"F=B I L cos α",
+"F=B <span class=\"fr\"><span>L</span><span>I</span></span>",
+"F=B I L sin α",
+"F=I <span class=\"fr\"><span>L</span><span>B</span></span>"
+],
+"a": 2,
+"e": "Định luật Ampe.",
+"en": [
+"Size of the force",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực từ lên dây dẫn đặt song song với đường sức",
+"o": [
+"bằng không",
+"cực đại",
+"bằng BIL",
+"ngược chiều dòng điện"
+],
+"a": 0,
+"e": "sin 0 = 0.",
+"en": [
+"Wire parallel to the field",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 T bằng",
+"o": [
+"1 N·A/m",
+"1 N/(A·m)",
+"1 A·m/N",
+"1 N·m/A"
+],
+"a": 1,
+"e": "B = F/(IL).",
+"en": [
+"1 T equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng I gấp đôi, L giảm một nửa thì F",
+"o": [
+"tăng 4 lần",
+"không đổi",
+"giảm 2 lần",
+"tăng 2 lần"
+],
+"a": 1,
+"e": "F ∝ IL.",
+"en": [
+"I doubled, L halved",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dòng 4 A, dây 0,5 m vuông góc B = 0,1 T. Lực từ bằng",
+"o": [
+"2 N",
+"0,8 N",
+"0,02 N",
+"0,2 N"
+],
+"a": 3,
+"e": "0,1×4×0,5.",
+"en": [
+"F = ?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "123.3",
+"title": "Từ thông. Cảm ứng điện từ",
+"sim": null,
+"phet": [
+[
+"Định luật Faraday · Faraday’s Law",
+"faradays-law",
+"Di chuyển nam châm nhanh, chậm, đứng yên; quan sát vôn kế."
+],
+[
+"Phòng thí nghiệm điện từ Faraday",
+"faradays-electromagnetic-lab",
+"Đổi số vòng dây và tốc độ nam châm."
+]
+],
+"en": {
+"title": "Magnetic flux and induction",
+"sum": "Magnetic flux Φ = BS cos α is measured in webers. A changing flux through a closed circuit induces a current whose direction opposes the change (Lenz). Faraday’s law: e = −N ΔΦ/Δt.",
+"vocab": [
+[
+"từ thông",
+"magnetic flux"
+],
+[
+"vêbe",
+"weber"
+],
+[
+"pháp tuyến",
+"normal"
+],
+[
+"cảm ứng điện từ",
+"electromagnetic induction"
+],
+[
+"dòng điện cảm ứng",
+"induced current"
+],
+[
+"suất điện động cảm ứng",
+"induced e.m.f."
+],
+[
+"định luật Lenz",
+"Lenz’s law"
+],
+[
+"định luật Faraday",
+"Faraday’s law"
+],
+[
+"cuộn dây",
+"coil"
+],
+[
+"vòng dây",
+"turn"
+],
+[
+"điện kế",
+"galvanometer"
+],
+[
+"biến thiên",
+"change"
+],
+[
+"tốc độ biến thiên",
+"rate of change"
+],
+[
+"chống lại",
+"oppose"
+]
+]
+},
+"goal": "Φ = BScosα; định luật Lenz; định luật Faraday.",
+"html": "<div class=\"prose\">\n<h3>1. Từ thông</h3><p><b>Φ = BScosα</b> (Wb), α là góc giữa B và pháp tuyến.</p>\n<h3>2. Cảm ứng điện từ, định luật Lenz</h3><p>Φ biến thiên thì có dòng cảm ứng; từ trường của nó <b>chống lại</b> sự biến thiên.</p>\n<h3>3. Định luật Faraday</h3><p><b>e = −NΔΦ/Δt</b>; thanh chuyển động: |e| = Blv.</p></div>",
+"ex": [
+{
+"q": "Vòng dây diện tích 40 cm² trong từ trường đều B = 0,1 T, mặt vòng dây hợp với B góc 30°. Tính từ thông.",
+"en": [
+"A 40 cm² loop whose plane makes 30° with B = 0.1 T. Find the flux.",
+"",
+""
+],
+"sol": "<p>Góc giữa pháp tuyến và B là α = 60°.</p><p>Φ=B S cos α=0,1×40·10<sup>-4</sup>×0,5=2·10<sup>-4</sup> Wb</p><p><b>Đáp số:</b> Φ = 2·10⁻⁴ Wb</p>",
+"hint": "α là góc giữa B và pháp tuyến."
+},
+{
+"q": "Từ thông qua cuộn dây 100 vòng giảm đều từ 4·10⁻³ Wb xuống 1·10⁻³ Wb trong 0,05 s. Tính độ lớn suất điện động cảm ứng.",
+"en": [
+"Flux through a 100-turn coil falls from 4 to 1 mWb in 0.05 s. Find the e.m.f.",
+"",
+""
+],
+"sol": "<p>|e|=N <span class=\"fr\"><span>|ΔΦ|</span><span>Δt</span></span>=100×<span class=\"fr\"><span>3·10<sup>-3</sup></span><span>0,05</span></span>=6 V</p><p><b>Đáp số:</b> 6 V</p>",
+"hint": "N|ΔΦ|/Δt."
+},
+{
+"q": "Cuộn dây 200 vòng, diện tích 25 cm², đặt vuông góc với B. B tăng đều từ 0 đến 0,4 T trong 0,1 s. Tính |e|.",
+"en": [
+"N = 200, A = 25 cm², B rises from 0 to 0.4 T in 0.1 s. Find |e|.",
+"",
+""
+],
+"sol": "<p>|e|=N S <span class=\"fr\"><span>|ΔB|</span><span>Δt</span></span>=200×25·10<sup>-4</sup>×<span class=\"fr\"><span>0,4</span><span>0,1</span></span>=2 V</p><p><b>Đáp số:</b> 2 V</p>",
+"hint": "Φ = BS."
+},
+{
+"q": "Cuộn dây ở ví dụ 3 có điện trở 10 Ω, nối kín. Tính cường độ dòng điện cảm ứng và nhiệt lượng toả ra trong 0,1 s.",
+"en": [
+"The coil above has 10 Ω. Find the current and the heat in 0.1 s.",
+"",
+""
+],
+"sol": "<p>i=<span class=\"fr\"><span>|e|</span><span>R</span></span>=<span class=\"fr\"><span>2</span><span>10</span></span>=0,2 A</p><p>Q=R i<sup>2</sup> t=10×0,04×0,1=0,04 J</p><p><b>Đáp số:</b> i = 0,2 A; Q = 0,04 J</p>",
+"hint": "i = e/R."
+},
+{
+"q": "Thanh MN dài 0,5 m trượt đều 4 m/s trên hai ray, trong từ trường đều B = 0,2 T vuông góc mặt ray. Tính |e|.",
+"en": [
+"A 0.5 m rod slides at 4 m/s in B = 0.2 T normal to the rails. Find |e|.",
+"",
+""
+],
+"sol": "<p>|e|=B l v=0,2×0,5×4=0,4 V</p><p><b>Đáp số:</b> 0,4 V</p>",
+"hint": "e = Blv."
+},
+{
+"q": "Đưa cực Nam của nam châm lại gần một vòng dây kín. Mặt vòng dây phía nam châm là cực gì? Vòng dây bị hút hay đẩy?",
+"en": [
+"A south pole approaches a loop. What pole faces it? Is the loop attracted or repelled?",
+"",
+""
+],
+"sol": "<p>Từ thông tăng nên dòng cảm ứng chống lại: mặt đối diện phải đẩy nam châm ra.</p><p>Mặt đó là cực Nam; vòng dây bị đẩy ra xa.</p><p><b>Đáp số:</b> Cực Nam; bị đẩy</p>",
+"hint": "Lenz: chống lại."
+}
+],
+"quiz": [
+{
+"q": "Từ thông qua diện tích S đặt trong từ trường đều là",
+"o": [
+"Φ=B S cos α",
+"Φ=B S sin α",
+"Φ=<span class=\"fr\"><span>B</span><span>S</span></span>",
+"Φ=B S tan α"
+],
+"a": 0,
+"e": "α giữa B và n.",
+"en": [
+"Magnetic flux is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dòng điện cảm ứng xuất hiện trong mạch kín khi",
+"o": [
+"mạch đặt trong từ trường đều, đứng yên",
+"từ thông lớn nhưng không đổi",
+"mạch hở",
+"từ thông qua mạch biến thiên"
+],
+"a": 3,
+"e": "Faraday.",
+"en": [
+"A current is induced when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Định luật Lenz cho biết",
+"o": [
+"độ lớn của suất điện động",
+"điện trở của mạch",
+"cảm ứng từ của nam châm",
+"chiều của dòng điện cảm ứng"
+],
+"a": 3,
+"e": "Chiều.",
+"en": [
+"Lenz’s law gives",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đưa nam châm lại gần vòng dây kín, vòng dây sẽ",
+"o": [
+"hút nam châm",
+"không tương tác",
+"đẩy nam châm",
+"quay tròn mãi"
+],
+"a": 2,
+"e": "Chống lại.",
+"en": [
+"A magnet approaching a loop",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Từ thông qua mạch giảm đều 0,6 Wb trong 0,2 s. Suất điện động bằng",
+"o": [
+"0,12 V",
+"3 V",
+"0,3 V",
+"12 V"
+],
+"a": 1,
+"e": "0,6/0,2.",
+"en": [
+"e.m.f. = ?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "123.4",
+"title": "Máy phát điện xoay chiều",
+"sim": null,
+"phet": [
+[
+"Máy phát điện · Generator",
+"generator",
+"Quay tuabin nhanh hơn, bóng đèn sáng thế nào?"
+],
+[
+"Mạch điện xoay chiều · AC circuit kit",
+"circuit-construction-kit-ac",
+"Mắc nguồn xoay chiều với điện trở, xem đồ thị u, i."
+]
+],
+"en": {
+"title": "AC generators",
+"sum": "A coil rotating uniformly in a uniform field produces a sinusoidal e.m.f. with peak NBSω. r.m.s. values are the peak values divided by √2. A generator has a field magnet and an armature; follow electrical safety rules.",
+"vocab": [
+[
+"dòng điện xoay chiều",
+"alternating current"
+],
+[
+"máy phát điện",
+"generator"
+],
+[
+"phần cảm",
+"field magnet"
+],
+[
+"phần ứng",
+"armature"
+],
+[
+"rôto",
+"rotor"
+],
+[
+"stato",
+"stator"
+],
+[
+"vành khuyên",
+"slip ring"
+],
+[
+"chổi quét",
+"brush"
+],
+[
+"tần số",
+"frequency"
+],
+[
+"chu kì",
+"period"
+],
+[
+"giá trị cực đại",
+"peak value"
+],
+[
+"giá trị hiệu dụng",
+"r.m.s. value"
+],
+[
+"pha ban đầu",
+"initial phase"
+],
+[
+"độ lệch pha",
+"phase difference"
+]
+]
+},
+"goal": "Nguyên tắc tạo dòng xoay chiều; giá trị hiệu dụng; an toàn điện.",
+"html": "<div class=\"prose\">\n<h3>1. Nguyên tắc</h3><p>Khung quay đều trong từ trường đều: <b>e = NBSω·cos(ωt − π/2)</b>.</p>\n<h3>2. Dòng điện xoay chiều</h3><p>i = I₀cos(ωt + φ); <b>I = I₀/√2</b>, U = U₀/√2.</p>\n<h3>3. Máy phát, an toàn</h3><p>Phần cảm, phần ứng; rôto, stato. Không chạm dây hở, ngắt nguồn khi sửa chữa.</p></div>",
+"ex": [
+{
+"q": "Cho i = 4cos(100πt) A. Tìm I₀, I, f và T.",
+"en": [
+"i = 4cos(100πt) A. Find I₀, I, f and T.",
+"",
+""
+],
+"sol": "<p>I<sub>0</sub>=4 A</p><p>I=<span class=\"fr\"><span>4</span><span>√<span class=\"ov\">2</span></span></span>≈2,83 A</p><p>f=<span class=\"fr\"><span>100π</span><span>2π</span></span>=50 Hz; T=0,02 s</p><p><b>Đáp số:</b> I ≈ 2,83 A; f = 50 Hz</p>",
+"hint": "I = I₀/√2; f = ω/2π."
+},
+{
+"q": "Khung 100 vòng, S = 20 cm², quay đều 50 vòng/s trong B = 0,1 T. Tính E₀.",
+"en": [
+"N = 100, A = 20 cm², 50 rev/s, B = 0.1 T. Find E₀.",
+"",
+""
+],
+"sol": "<p>ω=2π×50=100π rad/s</p><p>E<sub>0</sub>=N B S ω=100×0,1×2·10<sup>-3</sup>×100π≈6,28 V</p><p><b>Đáp số:</b> E₀ ≈ 6,28 V</p>",
+"hint": "E₀ = NBSω."
+},
+{
+"q": "Với khung ở ví dụ 2, chọn t = 0 khi pháp tuyến cùng chiều B. Viết Φ(t) và e(t).",
+"en": [
+"With n parallel to B at t = 0, write Φ(t) and e(t).",
+"",
+""
+],
+"sol": "<p>Φ=0,02 cos(100πt) Wb</p><p>e=6,28 cos(100πt−<span class=\"fr\"><span>π</span><span>2</span></span>) V</p><p><b>Đáp số:</b> e = 6,28cos(100πt − π/2) V</p>",
+"hint": "Φ cực đại lúc t = 0."
+},
+{
+"q": "Điện áp mạng 220 V – 50 Hz. Tính giá trị cực đại và số lần dòng điện đổi chiều trong 1 giây.",
+"en": [
+"220 V, 50 Hz mains. Find the peak voltage and reversals per second.",
+"",
+""
+],
+"sol": "<p>U<sub>0</sub>=220×√<span class=\"ov\">2</span>≈311 V</p><p>Mỗi chu kì đổi chiều 2 lần, 50 chu kì mỗi giây.</p><p><b>Đáp số:</b> 311 V; 100 lần</p>",
+"hint": "U₀ = U√2."
+},
+{
+"q": "Điện trở 50 Ω có dòng điện i = 2√(2)·cos(100πt) (A). Tính nhiệt lượng toả ra trong 10 phút.",
+"en": [
+"A 50 Ω resistor carries i = 2√(2)·cos(100πt) (A). Heat in 10 minutes?",
+"",
+""
+],
+"sol": "<p>I=2 A</p><p>Q=R I<sup>2</sup> t=50×4×600=120000 J</p><p><b>Đáp số:</b> 120 kJ</p>",
+"hint": "Q = RI²t."
+},
+{
+"q": "Đoạn mạch có u = 100cos(100πt + π/3) V, i = 2cos(100πt + π/6) A. Tính độ lệch pha của u so với i.",
+"en": [
+"u = 100cos(100πt + π/3), i = 2cos(100πt + π/6). Phase difference?",
+"",
+""
+],
+"sol": "<p>φ=<span class=\"fr\"><span>π</span><span>3</span></span>−<span class=\"fr\"><span>π</span><span>6</span></span>=<span class=\"fr\"><span>π</span><span>6</span></span> rad</p><p><b>Đáp số:</b> u sớm pha π/6 so với i</p>",
+"hint": "Lấy φ_u − φ_i."
+}
+],
+"quiz": [
+{
+"q": "Máy phát điện xoay chiều hoạt động dựa trên",
+"o": [
+"tác dụng nhiệt của dòng điện",
+"hiện tượng quang điện",
+"lực đàn hồi",
+"hiện tượng cảm ứng điện từ"
+],
+"a": 3,
+"e": "Bài 3.",
+"en": [
+"A generator relies on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Suất điện động cực đại của khung N vòng quay đều là",
+"o": [
+"E<sub>0</sub>=N B <span class=\"fr\"><span>S</span><span>ω</span></span>",
+"E<sub>0</sub>=N B S ω",
+"E<sub>0</sub>=B S <span class=\"fr\"><span>ω</span><span>N</span></span>",
+"E<sub>0</sub>=N B S"
+],
+"a": 1,
+"e": "e = −Φ′.",
+"en": [
+"Peak e.m.f.",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Giá trị hiệu dụng của dòng điện xoay chiều là",
+"o": [
+"I=I<sub>0</sub> √<span class=\"ov\">2</span>",
+"I=<span class=\"fr\"><span>I<sub>0</sub></span><span>2</span></span>",
+"I=<span class=\"fr\"><span>I<sub>0</sub></span><span>√<span class=\"ov\">2</span></span></span>",
+"I=2 I<sub>0</sub>"
+],
+"a": 2,
+"e": "Định nghĩa.",
+"en": [
+"r.m.s. current",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dòng điện i = 5cos(120πt) (A) có tần số",
+"o": [
+"120 Hz",
+"60 Hz",
+"50 Hz",
+"100 Hz"
+],
+"a": 1,
+"e": "120π/2π.",
+"en": [
+"Frequency of i = 5cos(120πt)",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Điện áp hiệu dụng 220 V có giá trị cực đại gần",
+"o": [
+"156 V",
+"440 V",
+"311 V",
+"220 V"
+],
+"a": 2,
+"e": "220√2.",
+"en": [
+"Peak of 220 V r.m.s.",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "123.5",
+"title": "Ứng dụng cảm ứng điện từ",
+"sim": null,
+"phet": [
+[
+"Định luật Faraday · Faraday’s Law",
+"faradays-law",
+"Hai cuộn dây: đổi số vòng, so sánh kim vôn kế."
+],
+[
+"Phòng thí nghiệm điện từ Faraday",
+"faradays-electromagnetic-lab",
+"Thử mục Transformer: đổi số vòng hai cuộn."
+]
+],
+"en": {
+"title": "Applications of induction",
+"sum": "Transformers use changing flux in a shared core: U₁/U₂ = N₁/N₂. High transmission voltage reduces line losses. Wireless chargers, guitar pickups, induction cookers and eddy-current brakes all use induction.",
+"vocab": [
+[
+"máy biến áp",
+"transformer"
+],
+[
+"cuộn sơ cấp",
+"primary coil"
+],
+[
+"cuộn thứ cấp",
+"secondary coil"
+],
+[
+"lõi thép",
+"iron core"
+],
+[
+"tăng áp",
+"step-up"
+],
+[
+"hạ áp",
+"step-down"
+],
+[
+"hiệu suất",
+"efficiency"
+],
+[
+"truyền tải điện",
+"power transmission"
+],
+[
+"hao phí",
+"power loss"
+],
+[
+"dòng điện Foucault",
+"eddy current"
+],
+[
+"sạc không dây",
+"wireless charging"
+],
+[
+"bếp từ",
+"induction cooker"
+],
+[
+"phanh điện từ",
+"electromagnetic brake"
+],
+[
+"cuộn cảm ứng",
+"pickup coil"
+]
+]
+},
+"goal": "Máy biến áp; truyền tải điện; sạc không dây, ghi ta điện, dòng Foucault.",
+"html": "<div class=\"prose\">\n<h3>1. Máy biến áp</h3><p><b>U₁/U₂ = N₁/N₂</b>; lí tưởng: U₁I₁ = U₂I₂. Không đổi tần số, không dùng với một chiều.</p>\n<h3>2. Truyền tải</h3><p>Hao phí R·P²/(U²cos²φ): tăng U để giảm.</p>\n<h3>3. Ứng dụng khác</h3><p>Sạc không dây, ghi ta điện; dòng Foucault (bếp từ, phanh từ).</p></div>",
+"ex": [
+{
+"q": "Máy biến áp có N₁ = 1100 vòng, N₂ = 55 vòng, U₁ = 220 V. Tính U₂.",
+"en": [
+"N₁ = 1100, N₂ = 55, U₁ = 220 V. Find U₂.",
+"",
+""
+],
+"sol": "<p>U<sub>2</sub>=U<sub>1</sub> <span class=\"fr\"><span>N<sub>2</sub></span><span>N<sub>1</sub></span></span>=220×<span class=\"fr\"><span>55</span><span>1100</span></span>=11 V</p><p><b>Đáp số:</b> U₂ = 11 V</p>",
+"hint": "Dùng tỉ số số vòng."
+},
+{
+"q": "Máy hạ áp lí tưởng 220 V → 22 V cấp cho tải 44 Ω. Tính dòng điện ở cuộn thứ cấp và sơ cấp.",
+"en": [
+"An ideal 220 V → 22 V transformer feeds 44 Ω. Find both currents.",
+"",
+""
+],
+"sol": "<p>I<sub>2</sub>=<span class=\"fr\"><span>U<sub>2</sub></span><span>R</span></span>=<span class=\"fr\"><span>22</span><span>44</span></span>=0,5 A</p><p>I<sub>1</sub>=I<sub>2</sub> <span class=\"fr\"><span>U<sub>2</sub></span><span>U<sub>1</sub></span></span>=0,05 A</p><p><b>Đáp số:</b> I₂ = 0,5 A; I₁ = 0,05 A</p>",
+"hint": "Tính I₂ trước."
+},
+{
+"q": "Truyền công suất 1 MW ở điện áp 10 kV trên đường dây có R = 5 Ω (cos φ = 1). Tính công suất hao phí.",
+"en": [
+"Send 1 MW at 10 kV over 5 Ω (cos φ = 1). Find the loss.",
+"",
+""
+],
+"sol": "<p>I=<span class=\"fr\"><span>P</span><span>U</span></span>=<span class=\"fr\"><span>10<sup>6</sup></span><span>10<sup>4</sup></span></span>=100 A</p><p>P<sub>hp</sub>=R I<sup>2</sup>=5×10<sup>4</sup>=50 kW</p><p><b>Đáp số:</b> 50 kW</p>",
+"hint": "Tính I = P/U."
+},
+{
+"q": "Ở ví dụ 3, nếu nâng điện áp lên 100 kV thì hao phí còn bao nhiêu?",
+"en": [
+"In example 3 raise U to 100 kV. New loss?",
+"",
+""
+],
+"sol": "<p>I=10 A</p><p>P<sub>hp</sub>=5×10<sup>2</sup>=500 W</p><p><b>Đáp số:</b> 500 W (giảm 100 lần)</p>",
+"hint": "U tăng 10 lần."
+},
+{
+"q": "Cuộn sơ cấp 1000 vòng nối vào ắc quy 12 V, cuộn thứ cấp 100 vòng. Điện áp ra là bao nhiêu khi dòng đã ổn định?",
+"en": [
+"Primary of 1000 turns on a 12 V battery; secondary 100 turns. Steady output?",
+"",
+""
+],
+"sol": "<p>Dòng một chiều không đổi nên từ thông không biến thiên.</p><p><b>Đáp số:</b> 0 V</p>",
+"hint": "Từ thông có đổi không?"
+},
+{
+"q": "Máy biến áp thực có hiệu suất 90 %, U₁ = 220 V, I₁ = 2 A, U₂ = 24 V. Tính I₂.",
+"en": [
+"A 90 % efficient transformer: U₁ = 220 V, I₁ = 2 A, U₂ = 24 V. Find I₂.",
+"",
+""
+],
+"sol": "<p>P<sub>2</sub>=0,9×220×2=396 W</p><p>I<sub>2</sub>=<span class=\"fr\"><span>396</span><span>24</span></span>=16,5 A</p><p><b>Đáp số:</b> I₂ = 16,5 A</p>",
+"hint": "P₂ = H·P₁."
+}
+],
+"quiz": [
+{
+"q": "Máy biến áp hoạt động dựa trên",
+"o": [
+"tác dụng hoá học",
+"cảm ứng điện từ",
+"hiện tượng quang điện",
+"lực Coulomb"
+],
+"a": 1,
+"e": "Faraday.",
+"en": [
+"A transformer relies on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy tăng áp có",
+"o": [
+"N₂ < N₁",
+"N₂ = N₁",
+"N₂ = 0",
+"N₂ > N₁"
+],
+"a": 3,
+"e": "U₂ > U₁.",
+"en": [
+"A step-up transformer has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng điện áp truyền 20 lần thì hao phí",
+"o": [
+"giảm 20 lần",
+"giảm 400 lần",
+"tăng 20 lần",
+"giảm 40 lần"
+],
+"a": 1,
+"e": "20².",
+"en": [
+"U × 20: the loss",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lõi máy biến áp ghép từ nhiều lá thép mỏng cách điện để",
+"o": [
+"tăng khối lượng",
+"tăng điện trở cuộn dây",
+"giảm dòng điện Foucault",
+"dẫn điện từ sơ cấp sang thứ cấp"
+],
+"a": 2,
+"e": "Giảm hao phí.",
+"en": [
+"The core is laminated to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đưa dòng điện một chiều không đổi vào cuộn sơ cấp thì cuộn thứ cấp",
+"o": [
+"có điện áp một chiều",
+"không có điện áp",
+"có điện áp xoay chiều",
+"có điện áp gấp đôi"
+],
+"a": 1,
+"e": "Φ không đổi.",
+"en": [
+"Steady d.c. on the primary",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "123.6",
+"title": "Điện từ trường. Sóng điện từ",
+"sim": null,
+"phet": [
+[
+"Nhập môn sóng · Waves Intro",
+"waves-intro",
+"Đổi tần số, đo bước sóng của sóng ánh sáng."
+],
+[
+"Phòng thí nghiệm điện từ Faraday",
+"faradays-electromagnetic-lab",
+"Cho dòng xoay chiều vào cuộn dây, quan sát từ trường biến thiên."
+]
+],
+"en": {
+"title": "Electromagnetic waves",
+"sum": "A changing magnetic field produces a vortex electric field and a changing electric field produces a magnetic field. Together they propagate as transverse electromagnetic waves travelling at c in vacuum; λ = c/f.",
+"vocab": [
+[
+"điện trường",
+"electric field"
+],
+[
+"điện trường xoáy",
+"induced (vortex) electric field"
+],
+[
+"điện từ trường",
+"electromagnetic field"
+],
+[
+"sóng điện từ",
+"electromagnetic wave"
+],
+[
+"lan truyền",
+"propagate"
+],
+[
+"chân không",
+"vacuum"
+],
+[
+"bước sóng",
+"wavelength"
+],
+[
+"tần số",
+"frequency"
+],
+[
+"tốc độ ánh sáng",
+"speed of light"
+],
+[
+"sóng ngang",
+"transverse wave"
+],
+[
+"cùng pha",
+"in phase"
+],
+[
+"phản xạ",
+"reflection"
+],
+[
+"khúc xạ",
+"refraction"
+],
+[
+"giao thoa",
+"interference"
+]
+]
+},
+"goal": "Liên hệ E và B biến thiên; sóng điện từ; λ = c/f.",
+"html": "<div class=\"prose\">\n<h3>1. Điện từ trường</h3><p>B biến thiên sinh <b>điện trường xoáy</b>; E biến thiên sinh từ trường.</p>\n<h3>2. Sóng điện từ</h3><p>Sóng ngang, E ⊥ B ⊥ phương truyền, cùng pha; truyền cả chân không.</p>\n<h3>3. Công thức</h3><p><b>λ = c/f</b>, c = 3·10⁸ m/s.</p></div>",
+"ex": [
+{
+"q": "Đài FM phát ở tần số 99,9 MHz. Tính bước sóng.",
+"en": [
+"An FM station broadcasts at 99.9 MHz. Find the wavelength.",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>c</span><span>f</span></span>=<span class=\"fr\"><span>3·10<sup>8</sup></span><span>99,9·10<sup>6</sup></span></span>≈3,0 m</p><p><b>Đáp số:</b> Khoảng 3,0 m</p>",
+"hint": "λ = c/f."
+},
+{
+"q": "Ánh sáng vàng có bước sóng 589 nm trong chân không. Tính tần số.",
+"en": [
+"Yellow light has λ = 589 nm. Find f.",
+"",
+""
+],
+"sol": "<p>f=<span class=\"fr\"><span>c</span><span>λ</span></span>=<span class=\"fr\"><span>3·10<sup>8</sup></span><span>589·10<sup>-9</sup></span></span>≈5,09·10<sup>14</sup> Hz</p><p><b>Đáp số:</b> ≈ 5,09·10¹⁴ Hz</p>",
+"hint": "f = c/λ."
+},
+{
+"q": "Tín hiệu từ Trái Đất đến vệ tinh cách 36 000 km mất bao lâu?",
+"en": [
+"How long does a signal take to a satellite 36 000 km away?",
+"",
+""
+],
+"sol": "<p>t=<span class=\"fr\"><span>d</span><span>c</span></span>=<span class=\"fr\"><span>3,6·10<sup>7</sup></span><span>3·10<sup>8</sup></span></span>=0,12 s</p><p><b>Đáp số:</b> 0,12 s</p>",
+"hint": "t = d/c."
+},
+{
+"q": "Radar phát xung và nhận tín hiệu phản xạ sau 2·10⁻⁴ s. Tính khoảng cách đến vật.",
+"en": [
+"A radar echo returns after 2×10⁻⁴ s. How far is the target?",
+"",
+""
+],
+"sol": "<p>d=c <span class=\"fr\"><span>t</span><span>2</span></span>=<span class=\"fr\"><span>3·10<sup>8</sup>×2·10<sup>-4</sup></span><span>2</span></span>=3·10<sup>4</sup> m</p><p><b>Đáp số:</b> 30 km</p>",
+"hint": "Sóng đi rồi về."
+},
+{
+"q": "Tại một điểm trên phương truyền, E đang cực đại và hướng lên, sóng truyền về phía đông. B hướng về đâu?",
+"en": [
+"Wave travels east, E up at its maximum. Which way is B?",
+"",
+""
+],
+"sol": "<p>E, B và phương truyền theo tam diện thuận: B cực đại, hướng về phía nam.</p><p><b>Đáp số:</b> Phía Nam</p>",
+"hint": "Quy tắc tam diện thuận."
+},
+{
+"q": "Sóng điện từ tần số 2,45 GHz trong lò vi sóng có bước sóng bao nhiêu?",
+"en": [
+"Wavelength of 2.45 GHz microwaves?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>3·10<sup>8</sup></span><span>2,45·10<sup>9</sup></span></span>≈0,122 m</p><p><b>Đáp số:</b> ≈ 12,2 cm</p>",
+"hint": "Đổi GHz ra Hz."
+}
+],
+"quiz": [
+{
+"q": "Nơi có từ trường biến thiên theo thời gian sẽ xuất hiện",
+"o": [
+"điện trường tĩnh",
+"điện tích mới",
+"điện trường xoáy",
+"trọng trường"
+],
+"a": 2,
+"e": "Maxwell.",
+"en": [
+"A changing B field produces",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong sóng điện từ, E và B",
+"o": [
+"ngược pha",
+"cùng pha và vuông góc nhau",
+"vuông pha",
+"cùng phương"
+],
+"a": 1,
+"e": "Mô hình.",
+"en": [
+"In an EM wave, E and B",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sóng điện từ là sóng",
+"o": [
+"dọc",
+"dừng",
+"cơ học",
+"ngang"
+],
+"a": 3,
+"e": "E, B ⊥ phương truyền.",
+"en": [
+"EM waves are",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ sóng điện từ trong chân không",
+"o": [
+"340 m/s",
+"3·10⁸ m/s",
+"1500 m/s",
+"3·10⁵ m/s"
+],
+"a": 1,
+"e": "c.",
+"en": [
+"Speed in vacuum",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sóng tần số 1,5 MHz có bước sóng",
+"o": [
+"200 m",
+"2 m",
+"500 m",
+"20 m"
+],
+"a": 0,
+"e": "3·10⁸/1,5·10⁶.",
+"en": [
+"f = 1.5 MHz: λ =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "123.7",
+"title": "Bài tập về từ trường",
+"sim": null,
+"phet": [
+[
+"Định luật Faraday · Faraday’s Law",
+"faradays-law",
+"Dự đoán chiều kim vôn kế trước khi di chuyển nam châm."
+],
+[
+"Máy phát điện · Generator",
+"generator",
+"Đổi số vòng, diện tích, tốc độ quay; so sánh e.m.f."
+]
+],
+"en": {
+"title": "Magnetic field problems",
+"sum": "Review of the chapter: force on a current, flux and induced e.m.f., alternating current, transformers and waves, including a balance experiment to measure flux density.",
+"vocab": [
+[
+"định tính",
+"qualitative"
+],
+[
+"định lượng",
+"quantitative"
+],
+[
+"đồ thị",
+"graph"
+],
+[
+"số liệu",
+"data"
+],
+[
+"lực từ",
+"magnetic force"
+],
+[
+"cảm ứng từ",
+"flux density"
+],
+[
+"từ thông",
+"flux"
+],
+[
+"suất điện động",
+"e.m.f."
+],
+[
+"giá trị hiệu dụng",
+"r.m.s. value"
+],
+[
+"cân điện tử",
+"electronic balance"
+],
+[
+"nam châm vĩnh cửu",
+"permanent magnet"
+],
+[
+"khung dây",
+"loop"
+],
+[
+"trục quay",
+"rotation axis"
+],
+[
+"trung bình",
+"average"
+]
+]
+},
+"goal": "Ôn công thức; bài tập định tính, định lượng, thí nghiệm.",
+"html": "<div class=\"prose\">\n<h3>1. Công thức</h3><p>F = BILsinα; Φ = NBScosα; |e| = N|ΔΦ|/Δt; I = I₀/√2; U₁/U₂ = N₁/N₂.</p>\n<h3>2. Chiều</h3><p>Bàn tay trái (lực), nắm tay phải (đường sức), Lenz (dòng cảm ứng).</p>\n<h3>3. Thí nghiệm</h3><p>Cân điện tử: F = Δm·g, B = F/(IL).</p></div>",
+"ex": [
+{
+"q": "Đưa cực Bắc của nam châm lại gần một vòng dây kín treo nhẹ. Xác định mặt vòng dây đối diện là cực gì và vòng dây chuyển động thế nào.",
+"en": [
+"A north pole approaches a hanging loop. Which pole faces it and how does the loop move?",
+"",
+""
+],
+"sol": "<p>Từ thông tăng nên B cảm ứng ngược chiều B nam châm.</p><p>Mặt đối diện là cực Bắc: vòng dây bị đẩy ra xa.</p><p><b>Đáp số:</b> Cực Bắc; bị đẩy</p>",
+"hint": "Lenz."
+},
+{
+"q": "Dây 10 cm đặt trong B = 5·10⁻² T, dòng 10 A. Tính lực khi dây vuông góc B; với F = 0,043 N thì góc giữa dây và B bằng bao nhiêu?",
+"en": [
+"L = 10 cm, I = 10 A, B = 0.05 T. Find F at 90°, and the angle for F = 0.043 N.",
+"",
+""
+],
+"sol": "<p>F=0,05×10×0,1=0,05 N</p><p>sin α=<span class=\"fr\"><span>0,043</span><span>0,05</span></span>=0,86</p><p>α≈60°</p><p><b>Đáp số:</b> 0,05 N; 60°</p>",
+"hint": "sin α = F/Fmax."
+},
+{
+"q": "Cuộn 200 vòng, S = 50 cm², quay đều 25 vòng/s trong B = 0,2 T. Viết Φ(t) qua một vòng và e(t), chọn t = 0 khi n cùng chiều B.",
+"en": [
+"N = 200, A = 50 cm², 25 rev/s, B = 0.2 T. Write Φ(t) and e(t).",
+"",
+""
+],
+"sol": "<p>ω=50π rad/s</p><p>Φ=10<sup>-3</sup> cos(50πt) Wb</p><p>e=200×10<sup>-3</sup>×50π cos(50πt−<span class=\"fr\"><span>π</span><span>2</span></span>)≈31,4 cos(50πt−<span class=\"fr\"><span>π</span><span>2</span></span>) V</p><p><b>Đáp số:</b> e ≈ 31,4cos(50πt − π/2) V</p>",
+"hint": "ω = 2πn."
+},
+{
+"q": "Từ thông qua một vòng dây biến thiên: tăng đều từ 0 đến 6 mWb trong 0,2 s, giữ nguyên 0,3 s, rồi giảm đều về 0 trong 0,1 s. Tính |e| từng giai đoạn.",
+"en": [
+"Flux rises 0 → 6 mWb in 0.2 s, stays 0.3 s, falls to 0 in 0.1 s. Find |e|.",
+"",
+""
+],
+"sol": "<p>e<sub>1</sub>=<span class=\"fr\"><span>0,006</span><span>0,2</span></span>=0,03 V</p><p>e<sub>2</sub>=0</p><p>e<sub>3</sub>=<span class=\"fr\"><span>0,006</span><span>0,1</span></span>=0,06 V</p><p><b>Đáp số:</b> 0,03 V; 0; 0,06 V</p>",
+"hint": "Độ dốc từng đoạn."
+},
+{
+"q": "Cân điện tử: dây dài 4 cm nằm ngang vuông góc B, khi I = 3 A số chỉ tăng 1,53 g (g = 9,8). Tính B.",
+"en": [
+"A 4 cm wire carries 3 A; the balance reading rises by 1.53 g. Find B.",
+"",
+""
+],
+"sol": "<p>F=Δm g=1,53·10<sup>-3</sup>×9,8≈0,015 N</p><p>B=<span class=\"fr\"><span>F</span><span>I L</span></span>=<span class=\"fr\"><span>0,015</span><span>3×0,04</span></span>≈0,125 T</p><p><b>Đáp số:</b> B ≈ 0,125 T</p>",
+"hint": "F = Δm·g."
+},
+{
+"q": "Máy biến áp lí tưởng N₁ = 880, N₂ = 48, U₁ = 220 V cấp cho đèn 12 V – 24 W. Đèn sáng bình thường không? Tính I₁.",
+"en": [
+"N₁ = 880, N₂ = 48, 220 V feeds a 12 V, 24 W lamp. Normal brightness? Find I₁.",
+"",
+""
+],
+"sol": "<p>U<sub>2</sub>=220×<span class=\"fr\"><span>48</span><span>880</span></span>=12 V</p><p>I<sub>1</sub>=<span class=\"fr\"><span>24</span><span>220</span></span>≈0,109 A</p><p><b>Đáp số:</b> Sáng bình thường; I₁ ≈ 0,11 A</p>",
+"hint": "Tính U₂ trước."
+}
+],
+"quiz": [
+{
+"q": "Khung dây có dòng điện đặt sao cho mặt khung vuông góc đường sức của từ trường đều thì lực từ",
+"o": [
+"không làm khung quay, chỉ có thể làm dãn hoặc nén khung",
+"làm khung quay",
+"làm khung chuyển động tịnh tiến",
+"bằng không trên mỗi cạnh"
+],
+"a": 0,
+"e": "Các lực nằm trong mặt khung.",
+"en": [
+"A loop with its plane ⊥ to B: forces",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vòng dây 40 cm² trong B = 0,1 T, mặt vòng hợp với B góc 30°. Từ thông là",
+"o": [
+"3,5·10⁻⁴ Wb",
+"4·10⁻⁴ Wb",
+"2 Wb",
+"2·10⁻⁴ Wb"
+],
+"a": 3,
+"e": "α = 60°.",
+"en": [
+"Φ = ?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đưa nam châm ra xa vòng dây kín thì vòng dây",
+"o": [
+"đẩy nam châm",
+"đứng yên, không tương tác",
+"hút nam châm",
+"quay ngược"
+],
+"a": 2,
+"e": "Chống lại Φ giảm.",
+"en": [
+"A magnet moving away: the loop",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Số chỉ cân tăng khi bật dòng điện chứng tỏ lực từ lên dây hướng",
+"o": [
+"xuống dưới",
+"lên trên",
+"sang ngang",
+"bằng không"
+],
+"a": 1,
+"e": "Phản lực đè xuống.",
+"en": [
+"Balance reading rises, so the force on the wire is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dây dẫn không chịu lực từ khi",
+"o": [
+"song song với đường sức",
+"vuông góc đường sức",
+"hợp đường sức góc 45°",
+"mang dòng điện lớn"
+],
+"a": 0,
+"e": "sin α = 0.",
+"en": [
+"No force on a wire when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 30,
+"qs": [
+{
+"q": "Từ trường tồn tại ở đâu?",
+"o": [
+"chỉ quanh nam châm",
+"xung quanh nam châm và dòng điện",
+"chỉ trong sắt",
+"quanh mọi vật đứng yên"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Where is there a magnetic field?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hướng của cảm ứng từ tại một điểm là hướng",
+"o": [
+"từ cực Bắc sang cực Nam của kim",
+"của dòng điện",
+"từ cực Nam sang cực Bắc của kim nam châm thử",
+"thẳng đứng"
+],
+"a": 2,
+"e": "Quy ước.",
+"en": [
+"The direction of B is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phát biểu nào SAI về đường sức từ?",
+"o": [
+"các đường sức có thể cắt nhau",
+"đường sức dày ở chỗ từ trường mạnh",
+"qua mỗi điểm vẽ được một đường",
+"đường sức của dòng điện khép kín"
+],
+"a": 0,
+"e": "Không cắt nhau.",
+"en": [
+"Which statement is wrong?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Từ trường đều có các đường sức",
+"o": [
+"đồng quy",
+"song song, cách đều nhau",
+"tròn đồng tâm",
+"cắt nhau vuông góc"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"A uniform field has lines that are",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của cảm ứng từ là",
+"o": [
+"weber (Wb)",
+"henry (H)",
+"vôn (V)",
+"tesla (T)"
+],
+"a": 3,
+"e": "SI.",
+"en": [
+"Unit of B",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phương của lực từ",
+"o": [
+"vuông góc với dây dẫn và B",
+"trùng với B",
+"trùng với dòng điện",
+"bất kì"
+],
+"a": 0,
+"e": "Quy tắc.",
+"en": [
+"Direction of the force",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đổi chiều cả dòng điện và cảm ứng từ thì lực từ",
+"o": [
+"đổi chiều",
+"bằng không",
+"giữ nguyên chiều",
+"tăng gấp đôi"
+],
+"a": 2,
+"e": "Hai lần đổi chiều.",
+"en": [
+"Reversing both I and B",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong quy tắc bàn tay trái, ngón cái chỉ",
+"o": [
+"chiều cảm ứng từ",
+"chiều dòng điện",
+"chiều electron",
+"chiều lực từ"
+],
+"a": 3,
+"e": "Quy tắc.",
+"en": [
+"The thumb shows",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của từ thông là",
+"o": [
+"tesla (T)",
+"henry (H)",
+"vêbe (Wb)",
+"ampe (A)"
+],
+"a": 2,
+"e": "SI.",
+"en": [
+"Unit of flux",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Từ thông qua vòng dây bằng 0 khi",
+"o": [
+"mặt vòng dây vuông góc đường sức",
+"mặt vòng dây song song với đường sức",
+"B rất lớn",
+"vòng dây hình tròn"
+],
+"a": 1,
+"e": "α = 90°.",
+"en": [
+"Flux is zero when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Độ lớn suất điện động cảm ứng tỉ lệ với",
+"o": [
+"độ lớn từ thông",
+"tốc độ biến thiên từ thông",
+"diện tích mạch",
+"điện trở mạch"
+],
+"a": 1,
+"e": "Faraday.",
+"en": [
+"The e.m.f. is proportional to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vòng dây 0,02 m² vuông góc B = 0,5 T. Từ thông bằng",
+"o": [
+"0,01 Wb",
+"0,1 Wb",
+"25 Wb",
+"0,04 Wb"
+],
+"a": 0,
+"e": "Φ = BS.",
+"en": [
+"Φ = ?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vôn kế xoay chiều chỉ giá trị",
+"o": [
+"hiệu dụng",
+"cực đại",
+"tức thời",
+"trung bình bằng 0"
+],
+"a": 0,
+"e": "Quy ước.",
+"en": [
+"An AC voltmeter reads",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phần cảm của máy phát điện có nhiệm vụ",
+"o": [
+"tạo ra suất điện động",
+"đưa điện ra ngoài",
+"quay tuabin",
+"tạo ra từ trường"
+],
+"a": 3,
+"e": "Phân biệt phần ứng.",
+"en": [
+"The field magnet",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vành khuyên và chổi quét dùng để",
+"o": [
+"dẫn điện từ khung dây quay ra mạch ngoài",
+"làm tăng từ trường",
+"đổi điện xoay chiều thành một chiều",
+"làm mát máy"
+],
+"a": 0,
+"e": "Cấu tạo.",
+"en": [
+"Slip rings and brushes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi mặt khung vuông góc với B, suất điện động",
+"o": [
+"cực đại",
+"bằng nửa cực đại",
+"bằng 0",
+"không đổi"
+],
+"a": 2,
+"e": "Φ cực đại.",
+"en": [
+"Plane ⊥ B: e.m.f.",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức máy biến áp lí tưởng",
+"o": [
+"<span class=\"fr\"><span>U<sub>1</sub></span><span>U<sub>2</sub></span></span>=<span class=\"fr\"><span>N<sub>1</sub></span><span>N<sub>2</sub></span></span>",
+"<span class=\"fr\"><span>U<sub>1</sub></span><span>U<sub>2</sub></span></span>=<span class=\"fr\"><span>N<sub>2</sub></span><span>N<sub>1</sub></span></span>",
+"U<sub>1</sub> U<sub>2</sub>=N<sub>1</sub> N<sub>2</sub>",
+"U<sub>1</sub>+U<sub>2</sub>=N<sub>1</sub>+N<sub>2</sub>"
+],
+"a": 0,
+"e": "Mục 1.",
+"en": [
+"Turns ratio",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy biến áp làm thay đổi",
+"o": [
+"tần số dòng điện",
+"công suất (tăng thêm)",
+"điện áp và cường độ dòng điện",
+"điện áp một chiều"
+],
+"a": 2,
+"e": "Không đổi f.",
+"en": [
+"A transformer changes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để giảm hao phí truyền tải, cách hiệu quả nhất là",
+"o": [
+"tăng điện áp truyền",
+"giảm điện áp truyền",
+"tăng chiều dài dây",
+"dùng dây sắt nhỏ"
+],
+"a": 0,
+"e": "P<sub>hp</sub> ∝ 1/U².",
+"en": [
+"To cut line losses",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sạc không dây truyền năng lượng nhờ",
+"o": [
+"tia lửa điện",
+"dòng điện chạy qua không khí",
+"sóng âm",
+"từ thông biến thiên qua cuộn dây"
+],
+"a": 3,
+"e": "Như máy biến áp.",
+"en": [
+"Wireless chargers use",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường sức của điện trường xoáy là",
+"o": [
+"đường thẳng từ điện tích dương",
+"đường thẳng song song",
+"đường đi ra vô cực",
+"đường cong khép kín"
+],
+"a": 3,
+"e": "Khép kín.",
+"en": [
+"Lines of a vortex E field are",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sóng điện từ là",
+"o": [
+"điện từ trường lan truyền trong không gian",
+"dao động của các phân tử",
+"dòng electron bay",
+"sóng âm tần số cao"
+],
+"a": 0,
+"e": "Định nghĩa.",
+"en": [
+"An EM wave is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sóng nào sau đây KHÔNG phải sóng điện từ?",
+"o": [
+"ánh sáng",
+"tia X",
+"sóng siêu âm",
+"sóng Wi-Fi"
+],
+"a": 2,
+"e": "Siêu âm là sóng cơ.",
+"en": [
+"Which is not an EM wave?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức bước sóng trong chân không",
+"o": [
+"λ=<span class=\"fr\"><span>c</span><span>f</span></span>",
+"λ=<span class=\"fr\"><span>f</span><span>c</span></span>",
+"λ=c f",
+"λ=<span class=\"fr\"><span>c</span><span>T</span></span>"
+],
+"a": 0,
+"e": "λ = cT.",
+"en": [
+"Wavelength",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Độ dốc của đồ thị Φ theo t cho biết",
+"o": [
+"cảm ứng từ",
+"suất điện động cảm ứng (trên một vòng)",
+"điện trở",
+"dòng điện cực đại"
+],
+"a": 1,
+"e": "e = −ΔΦ/Δt.",
+"en": [
+"The gradient of Φ–t gives",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cuộn dây quay đều, ω tăng gấp đôi và B giảm một nửa thì E₀",
+"o": [
+"tăng 2 lần",
+"giảm 2 lần",
+"không đổi",
+"tăng 4 lần"
+],
+"a": 2,
+"e": "E₀ = NBSω.",
+"en": [
+"ω doubled, B halved: E₀",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dòng điện i = 2cos(100πt) (A) có giá trị hiệu dụng",
+"o": [
+"1,41 A",
+"2 A",
+"2,83 A",
+"1 A"
+],
+"a": 0,
+"e": "2/√2.",
+"en": [
+"r.m.s. of 2cos(100πt)",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy biến áp có N₁ : N₂ = 5 : 1, U₁ = 220 V thì U₂ bằng",
+"o": [
+"1100 V",
+"220 V",
+"22 V",
+"44 V"
+],
+"a": 3,
+"e": "220/5.",
+"en": [
+"N₁:N₂ = 5:1",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -4583,6 +6938,118 @@ Object.assign(VIDEOS, {
 "t": "Gas law practice problems: Boyle, Charles, Gay-Lussac, combined",
 "en": "Gas law practice problems",
 "n": "Which law fits each problem?",
+"ne": ""
+}
+],
+"123.1": [
+{
+"id": "2XLaGSER2zo",
+"t": "Thầy Vũ Tuấn Anh – Bài 14: Từ trường (KNTT)",
+"en": "Magnetic field (Vietnamese)",
+"n": "Từ trường được phát hiện bằng cách nào?",
+"ne": ""
+},
+{
+"id": "IJgzVaTPEow",
+"t": "Plotting magnetic field lines",
+"en": "Plotting magnetic field lines",
+"n": "How does a plotting compass trace a field line?",
+"ne": ""
+}
+],
+"123.2": [
+{
+"id": "D-kzTbOIPv4",
+"t": "Thầy Vũ Tuấn Anh – Bài 15: Lực từ, cảm ứng từ (KNTT)",
+"en": "Force on a current (Vietnamese)",
+"n": "Quy tắc bàn tay trái đặt tay thế nào?",
+"ne": ""
+},
+{
+"id": "F1PWnu01IQg",
+"t": "Force on a current-carrying wire in a magnetic field",
+"en": "Force on a current-carrying wire",
+"n": "What happens when the current is reversed?",
+"ne": ""
+}
+],
+"123.3": [
+{
+"id": "kw9hX_bu5TY",
+"t": "Thầy Vũ Tuấn Anh – Bài 16: Từ thông, cảm ứng điện từ (KNTT)",
+"en": "Flux and induction (Vietnamese)",
+"n": "Kim điện kế lệch khi nào?",
+"ne": ""
+},
+{
+"id": "M856bqqbZcM",
+"t": "Faraday’s law demo: pipe and magnet",
+"en": "Faraday’s law demo: pipe and magnet",
+"n": "Why does the magnet fall slowly in the pipe?",
+"ne": ""
+}
+],
+"123.4": [
+{
+"id": "daQUVmCvcCQ",
+"t": "Thầy Vũ Tuấn Anh – Bài 17: Máy phát điện xoay chiều (KNTT)",
+"en": "AC generators (Vietnamese)",
+"n": "Vì sao cần vành khuyên và chổi quét?",
+"ne": ""
+},
+{
+"id": "gQyamjPrw-U",
+"t": "AC generator 3D animation",
+"en": "AC generator 3D animation",
+"n": "When is the e.m.f. zero?",
+"ne": ""
+}
+],
+"123.5": [
+{
+"id": "UahwyxBBlo8",
+"t": "Thầy Vũ Tuấn Anh – Bài 18: Ứng dụng cảm ứng điện từ (KNTT)",
+"en": "Applications of induction (Vietnamese)",
+"n": "Vì sao máy biến áp không dùng được với dòng một chiều?",
+"ne": ""
+},
+{
+"id": "QYSz8OWct48",
+"t": "Eddy currents in transformers, with demonstrations",
+"en": "Eddy currents in transformers",
+"n": "How do laminations reduce eddy currents?",
+"ne": ""
+}
+],
+"123.6": [
+{
+"id": "nesUntRwA5Q",
+"t": "Thầy Vũ Tuấn Anh – Bài 19: Điện từ trường, sóng điện từ (KNTT)",
+"en": "EM waves (Vietnamese)",
+"n": "Vì sao sóng điện từ truyền được trong chân không?",
+"ne": ""
+},
+{
+"id": "ZAkRoCMhzeQ",
+"t": "Electromagnetic waves visualised in 3D",
+"en": "EM waves visualised in 3D",
+"n": "How are E and B oriented?",
+"ne": ""
+}
+],
+"123.7": [
+{
+"id": "H_GMkYWu6dc",
+"t": "Bài 20: Bài tập về từ trường (KNTT)",
+"en": "Exercises (Vietnamese)",
+"n": "Góc α trong từ thông là góc nào?",
+"ne": ""
+},
+{
+"id": "LDOa7UdfcMQ",
+"t": "Faraday’s law, magnetic flux and induced emf",
+"en": "Flux and induced e.m.f. problems",
+"n": "How is flux change turned into e.m.f.?",
 "ne": ""
 }
 ]

@@ -9,7 +9,8 @@ const PHIEU = [
   ...[1, 2].map(b => ({ f: `docs/phieu/k10_c6_b${b}.pdf`, grade: 10, ch: 6, les: `106.${b}` })),
   ...[1, 2].map(b => ({ f: `docs/phieu/k10_c7_b${b}.pdf`, grade: 10, ch: 7, les: `107.${b}` })),
   ...[1, 2, 3, 4, 5, 6, 7].map(b => ({ f: `docs/phieu/k12_c1_b${b}.pdf`, grade: 12, ch: 1, les: `121.${b}` })),
-  ...[1, 2, 3, 4, 5, 6].map(b => ({ f: `docs/phieu/k12_c2_b${b}.pdf`, grade: 12, ch: 2, les: `122.${b}` }))
+  ...[1, 2, 3, 4, 5, 6].map(b => ({ f: `docs/phieu/k12_c2_b${b}.pdf`, grade: 12, ch: 2, les: `122.${b}` })),
+  ...[1, 2, 3, 4, 5, 6, 7].map(b => ({ f: `docs/phieu/k12_c3_b${b}.pdf`, grade: 12, ch: 3, les: `123.${b}` }))
 ];
 const PHIEU_ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 const phieuTitle = p => { const l = typeof findLesson === 'function' && findLesson(p.les); return `Chương ${PHIEU_ROMAN[p.ch]} – Bài ${p.les.split('.')[1]}${l ? ': ' + l.title : ''}`; };

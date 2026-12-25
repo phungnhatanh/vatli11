@@ -1,4 +1,4 @@
-/* Game Vật lí 12 – Chương I, II (khóa h11…h26, bài 121.x, 122.x). */
+/* Game Vật lí 12 – Chương I–III (khóa h11…h37, bài 121.x–123.x). */
 (function () {
   const g = 9.8, fm = (x, d = 2) => GK.fmt(x, d);
 
@@ -197,6 +197,80 @@
       { vi: 'Bình 20 L, 100 atm bơm được mấy quả bóng 5 L, 2 atm?', en: 'How many balloons?', t: 'bình còn lại 2 atm', u: ['N', 0, 300, 1, 'quả'], sol: [196], tol: 0 }
     ], draw: potDraw('🛢️', '💨') });
 
-  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26'];
+  /* ===== Chương III – Từ trường (h31…h37, bài 123.1 … 123.7) ===== */
+  const magDraw = icon => (c, lv, v, p) => { const q = p === null ? 0 : p; head(c, lv.t);
+    for (let i = 0; i < 5; i++) { const y = 140 + i * 50; GK.line(c, [[250, y], [710, y]], '#93c5fd', 4); GK.txt(c, '›', 300 + ((q * 340 + i * 60) % 340), y - 2, { a: 'center', s: 34, b: 1, c: '#1d4ed8' }); }
+    GK.rect(c, 395, 190, 170, 120, '#fff', '#334155', 20, 6); GK.txt(c, icon, 480, 275, { a: 'center', s: 70 }); big(c, lv, v, 480, 455); };
+
+  sorter('h31', { lesson: '123.1', icon: '🧲', title: 'Thám tử từ trường', desc: 'Nhận ra tương tác từ và đường sức từ.',
+    en: ['Field detective', 'Spot magnetic interactions and field lines.'],
+    tip: '<p>Cùng cực đẩy, khác cực hút. Hai dòng cùng chiều hút nhau. Đường sức ngoài nam châm đi từ N sang S.</p>',
+    levels: [
+      { vi: 'Cặp này <b>hút</b> hay <b>đẩy</b> nhau?', en: 'Attract or repel?', cats: ['Hút', 'Đẩy'], items: [['Cực N và cực S', 0], ['Cực N và cực N', 1], ['Hai dây song song, dòng cùng chiều', 0], ['Hai dây song song, dòng ngược chiều', 1], ['Cực S và cực S', 1], ['Nam châm và đinh sắt', 0]] },
+      { vi: 'Phát biểu <b>đúng</b> hay <b>sai</b>?', en: 'True or false?', cats: ['Đúng', 'Sai'], items: [['Đường sức từ không cắt nhau', 0], ['Đường sức dày thì từ trường yếu', 1], ['Ngoài nam châm, đường sức đi từ N sang S', 0], ['Từ trường chỉ có quanh nam châm', 1], ['Trong ống dây dài từ trường gần đều', 0], ['Điện tích đứng yên tạo ra từ trường', 1]] },
+      { vi: 'Đường sức có dạng <b>nào</b>?', en: 'Which pattern?', cats: ['Đường tròn', 'Song song cách đều', 'Ra cực N, vào cực S'], items: [['Quanh dây dẫn thẳng dài', 0], ['Trong lòng ống dây dài', 1], ['Ngoài nam châm thẳng', 2], ['Giữa hai cực nam châm chữ U', 1], ['Quanh dòng điện thẳng đứng', 0], ['Bên ngoài ống dây có dòng điện', 2]] }
+    ] });
+
+  calc('h32', { lesson: '123.2', icon: '⚡', title: 'Bệ phóng lực từ', desc: 'Vận dụng F = BILsinα.', en: ['Force launcher', 'Use F = BIL sin α.'], act: '🚀 Phóng / Launch', dur: 1.4,
+    tip: '<p><b>F = BILsinα</b>, α là góc giữa dây dẫn và B.</p>',
+    levels: [
+      { vi: 'B = 0,2 T, I = 5 A, L = 0,4 m, vuông góc. F = ?', en: 'Find F.', t: 'B 0,2 T · I 5 A · L 0,4 m · 90°', u: ['F', 0, 1, .05, 'N'], sol: [.4], tol: .001 },
+      { vi: 'F = 0,06 N, I = 3 A, L = 10 cm, vuông góc. B = ?', en: 'Find B.', t: 'F 0,06 N · I 3 A · L 0,1 m', u: ['B', 0, 1, .05, 'T'], sol: [.2], tol: .001 },
+      { vi: 'B = 0,5 T, I = 4 A, L = 0,3 m, α = 30°. F = ?', en: 'With an angle.', t: 'B 0,5 T · I 4 A · L 0,3 m · 30°', u: ['F', 0, 1, .05, 'N'], sol: [.3], tol: .001 },
+      { vi: 'Thanh 20 g, dài 25 cm, B = 0,4 T. I để lực từ bằng trọng lực?', en: 'Balance the weight.', t: 'm 20 g · L 25 cm · B 0,4 T · g 9,8', u: ['I', 0, 4, .02, 'A'], sol: [1.96], tol: .001 },
+      { vi: 'F = 0,15 N, B = 0,3 T, I = 2 A, L = 0,5 m. α = ?', en: 'Find the angle.', t: 'F 0,15 N · B 0,3 T · I 2 A · L 0,5 m', u: ['α', 0, 90, 5, '°'], sol: [30], tol: 0 }
+    ], draw: magDraw('➰') });
+
+  calc('h33', { lesson: '123.3', icon: '🔄', title: 'Thợ săn từ thông', desc: 'Tính từ thông và suất điện động cảm ứng.', en: ['Flux hunter', 'Flux and induced e.m.f.'], act: '🧲 Thử / Test', dur: 1.4,
+    tip: '<p><b>Φ = BScosα</b>; |e| = N|ΔΦ|/Δt; thanh chuyển động e = Blv.</p>',
+    levels: [
+      { vi: 'S = 200 cm², B = 0,05 T vuông góc mặt khung. Φ = ?', en: 'Find Φ.', t: 'S 200 cm² · B 0,05 T', u: ['Φ', 0, 5, .5, 'mWb'], sol: [1], tol: 0 },
+      { vi: '100 vòng, Φ mỗi vòng đổi 3 mWb trong 0,02 s. |e| = ?', en: 'Find e.', t: 'N 100 · ΔΦ 3 mWb · 0,02 s', u: ['e', 0, 30, 1, 'V'], sol: [15], tol: 0 },
+      { vi: 'Thanh 40 cm chạy 5 m/s vuông góc B = 0,5 T. |e| = ?', en: 'Moving rod.', t: 'l 0,4 m · v 5 m/s · B 0,5 T', u: ['e', 0, 5, .1, 'V'], sol: [1], tol: .001 },
+      { vi: '200 vòng, S = 25 cm², B tăng 0 → 0,4 T trong 0,1 s. |e| = ?', en: 'Rising field.', t: 'N 200 · S 25 cm² · 0,4 T/0,1 s', u: ['e', 0, 10, .5, 'V'], sol: [2], tol: 0 },
+      { vi: '500 vòng, S = 20 cm², |e| = 4 V. B đổi bao nhiêu T/s?', en: 'Rate of change of B.', t: 'N 500 · S 20 cm² · e 4 V', u: ['ΔB/Δt', 0, 10, .5, 'T/s'], sol: [4], tol: 0 }
+    ], draw: magDraw('💡') });
+
+  calc('h34', { lesson: '123.4', icon: '🌀', title: 'Trạm phát điện', desc: 'Máy phát điện và giá trị hiệu dụng.', en: ['Power station', 'Generators and r.m.s. values.'], act: '⚙ Phát điện / Run', dur: 1.6,
+    tip: '<p>E₀ = NBSω; I = I₀/√2; f = số vòng quay mỗi giây (một cặp cực).</p>',
+    levels: [
+      { vi: 'i = 3√2cos(100πt) A. Cường độ hiệu dụng?', en: 'r.m.s. current?', t: 'i = 3√2·cos100πt', u: ['I', 0, 6, .5, 'A'], sol: [3], tol: 0 },
+      { vi: 'N = 50, B = 0,2 T, S = 0,01 m², ω = 100 rad/s. E₀ = ?', en: 'Peak e.m.f.?', t: 'N 50 · B 0,2 · S 0,01 · ω 100', u: ['E₀', 0, 30, 1, 'V'], sol: [10], tol: 0 },
+      { vi: 'Rôto một cặp cực quay 3000 vòng/phút. f = ?', en: 'Frequency?', t: '3000 vòng/phút', u: ['f', 0, 100, 5, 'Hz'], sol: [50], tol: 0 },
+      { vi: 'Mạng điện 220 V hiệu dụng. Điện áp cực đại?', en: 'Peak voltage?', t: 'U = 220 V', u: ['U₀', 0, 450, 1, 'V'], sol: [311], tol: 1 },
+      { vi: 'Dòng hiệu dụng 2 A qua 25 Ω trong 1 phút. Q = ?', en: 'Heat?', t: 'I 2 A · R 25 Ω · 60 s', u: ['Q', 0, 20, .5, 'kJ'], sol: [6], tol: 0 }
+    ], draw: magDraw('⚙️') });
+
+  calc('h35', { lesson: '123.5', icon: '🔌', title: 'Kĩ sư biến áp', desc: 'Máy biến áp và truyền tải điện.', en: ['Transformer engineer', 'Transformers and transmission.'], act: '🔌 Đóng điện / Switch on', dur: 1.4,
+    tip: '<p>U₁/U₂ = N₁/N₂; lí tưởng: U₁I₁ = U₂I₂; hao phí = RP²/U² (cos φ = 1).</p>',
+    levels: [
+      { vi: 'N₁ = 1100, N₂ = 55, U₁ = 220 V. U₂ = ?', en: 'Find U₂.', t: 'N₁ 1100 · N₂ 55 · 220 V', u: ['U₂', 0, 50, 1, 'V'], sol: [11], tol: 0 },
+      { vi: 'Hạ 220 V xuống 6 V, N₁ = 1100. N₂ = ?', en: 'Find N₂.', t: '220 V → 6 V · N₁ 1100', u: ['N₂', 0, 100, 1, 'vòng'], sol: [30], tol: 0 },
+      { vi: 'Lí tưởng 220 V → 11 V, I₂ = 4 A. I₁ = ?', en: 'Find I₁.', t: '220 V → 11 V · I₂ 4 A', u: ['I₁', 0, 2, .05, 'A'], sol: [.2], tol: .001 },
+      { vi: 'Truyền 200 kW ở 20 kV, dây 10 Ω. Hao phí = ?', en: 'Line loss?', t: 'P 200 kW · U 20 kV · R 10 Ω', u: ['P', 0, 10, .5, 'kW'], sol: [1], tol: 0 },
+      { vi: 'Hao phí 40 kW ở 10 kV. Nâng lên 40 kV thì còn?', en: 'Raise the voltage.', t: '10 kV → 40 kV', u: ['P', 0, 20, .5, 'kW'], sol: [2.5], tol: 0 }
+    ], draw: magDraw('🔌') });
+
+  calc('h36', { lesson: '123.6', icon: '📡', title: 'Đài phát sóng', desc: 'Vận dụng λ = c/f.', en: ['Radio station', 'Use λ = c/f.'], act: '📡 Phát / Transmit', dur: 1.4,
+    tip: '<p><b>λ = c/f</b>, c = 3·10⁸ m/s. Radar: d = ct/2.</p>',
+    levels: [
+      { vi: 'Sóng FM 100 MHz có bước sóng bao nhiêu?', en: 'FM wavelength?', t: 'f = 100 MHz', u: ['λ', 0, 10, .5, 'm'], sol: [3], tol: 0 },
+      { vi: 'λ = 0,5 m ứng với tần số nào?', en: 'Frequency?', t: 'λ = 0,5 m', u: ['f', 0, 1000, 10, 'MHz'], sol: [600], tol: 0 },
+      { vi: 'Tín hiệu đến vệ tinh cách 36 000 km mất bao lâu?', en: 'Time?', t: 'd = 36 000 km', u: ['t', 0, 1, .01, 's'], sol: [.12], tol: .001 },
+      { vi: 'Radar nhận sóng phản xạ sau 40 µs. Vật cách bao xa?', en: 'Radar range.', t: 'Δt = 40 µs', u: ['d', 0, 20, .5, 'km'], sol: [6], tol: 0 },
+      { vi: 'Wi-Fi 5 GHz có bước sóng bao nhiêu cm?', en: 'Wi-Fi wavelength?', t: 'f = 5 GHz', u: ['λ', 0, 20, .5, 'cm'], sol: [6], tol: 0 }
+    ], draw: magDraw('📻') });
+
+  calc('h37', { lesson: '123.7', icon: '🧭', title: 'Kĩ sư từ trường', desc: 'Bài toán tổng hợp về từ trường.', en: ['Magnetics engineer', 'Mixed magnetism problems.'], act: '✅ Chạy thử / Run', dur: 1.5,
+    tip: '<p>Đổi đơn vị, xác định đúng góc α rồi mới thay số.</p>',
+    levels: [
+      { vi: 'Dây 10 cm, I = 10 A vuông góc B = 0,05 T. F = ?', en: 'Find F.', t: 'L 0,1 m · I 10 A · B 0,05 T', u: ['F', 0, .2, .005, 'N'], sol: [.05], tol: .0001 },
+      { vi: 'Vòng 40 cm², B = 0,1 T, mặt vòng hợp B góc 30°. Φ = ?', en: 'Mind the angle.', t: 'S 40 cm² · B 0,1 T · 30°', u: ['Φ', 0, 1, .05, 'mWb'], sol: [.2], tol: .001 },
+      { vi: 'Φ tăng 0 → 6 mWb trong 0,1 s (một vòng). |e| = ?', en: 'Gradient.', t: '6 mWb · 0,1 s', u: ['e', 0, 100, 5, 'mV'], sol: [60], tol: 0 },
+      { vi: 'Cân: dây 4 cm, I = 3 A, F = 0,015 N. B = ?', en: 'Balance data.', t: 'L 4 cm · I 3 A · F 0,015 N', u: ['B', 0, .5, .005, 'T'], sol: [.125], tol: .0001 },
+      { vi: 'Máy lí tưởng cấp đèn 24 W từ 220 V. I₁ = ?', en: 'Primary current.', t: 'P 24 W · U₁ 220 V', u: ['I₁', 0, 1, .01, 'A'], sol: [.11], tol: .005 }
+    ], draw: magDraw('🛠️') });
+
+  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37'];
   window.K12_SELFTEST = () => window.K12_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();
