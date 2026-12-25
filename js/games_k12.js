@@ -371,6 +371,46 @@
       { vi: 'Làm độ gợn <b>giảm</b> hay <b>tăng</b>?', en: 'Ripple down or up?', cats: ['Giảm', 'Tăng'], items: [['Thêm tụ lọc song song với tải', 0], ['Dùng tụ có điện dung lớn hơn', 0], ['Tải lấy dòng lớn hơn', 1], ['Đổi từ 1 diode sang cầu 4 diode', 0], ['Tháo tụ lọc', 1]] }
     ] });
 
-  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37', 'h41', 'h42', 'h43', 'h44', 'h45', 'hc11', 'hc12', 'hc13', 'hc14'];
+  /* ===== Chuyên đề II – Vật lí chẩn đoán y học (hc21…hc24, bài 132.1 … 132.4) ===== */
+  calc('hc21', { lesson: '132.1', icon: '☢️', title: 'Phòng phát tia X', desc: 'Cao áp, công suất, sự suy giảm.', en: ['X-ray room', 'Tube voltage, power and attenuation.'], act: '⚡ Phát tia / Expose', dur: 1.4,
+    tip: '<p>Photon lớn nhất bằng eU; P = UI; mỗi bề dày một nửa làm cường độ giảm một nửa.</p>',
+    levels: [
+      { vi: 'Ống tia X đặt ở 80 kV. Năng lượng lớn nhất của photon?', en: 'Maximum photon energy?', t: 'U = 80 kV', u: ['E', 0, 160, 5, 'keV'], sol: [80], tol: 0 },
+      { vi: 'U = 50 kV, I = 30 mA. Công suất điện?', en: 'Electric power.', t: '50 kV · 30 mA', u: ['P', 0, 3000, 100, 'W'], sol: [1500], tol: 0 },
+      { vi: 'Công suất 2000 W, 1% thành tia X. Công suất nhiệt?', en: 'Heating power.', t: '2000 W · 99%', u: ['P', 0, 2000, 20, 'W'], sol: [1980], tol: 0 },
+      { vi: 'I₀ = 40 W/m². Qua 3 bề dày một nửa, còn lại?', en: 'After 3 half-thicknesses.', t: '40 · (1/2)³', u: ['I', 0, 40, 1, 'W/m²'], sol: [5], tol: 0 },
+      { vi: 'Bề dày một nửa 2 mm. Để còn 1/4 cần dày?', en: 'Thickness for 1/4.', t: '1/4 = (1/2)²', u: ['d', 0, 10, .5, 'mm'], sol: [4], tol: .001 }
+    ], draw: waveDraw('☢️') });
+
+  sorter('hc22', { lesson: '132.2', icon: '🩻', title: 'Đọc phim X-quang', desc: 'Sáng – tối, làm ảnh nét, X-quang hay CT.',
+    en: ['Film reader', 'Bright or dark, sharper images, X-ray or CT.'],
+    tip: '<p>Nơi hấp thụ mạnh hiện sáng. Nguồn hẹp, phim sát người thì ảnh nét.</p>',
+    levels: [
+      { vi: 'Trên phim, vùng này <b>sáng</b> hay <b>tối</b>?', en: 'Bright or dark?', cats: ['Sáng', 'Tối'], items: [['Xương đùi', 0], ['Phổi chứa khí', 1], ['Đinh kim loại trong xương', 0], ['Vùng không có vật chắn', 1], ['Dạ dày đã uống bari', 0]] },
+      { vi: 'Ảnh <b>nét hơn</b> hay <b>mờ hơn</b>?', en: 'Sharper or blurrier?', cats: ['Nét hơn', 'Mờ hơn'], items: [['Thu nhỏ vùng phát tia', 0], ['Người bệnh cử động', 1], ['Đặt phim sát người', 0], ['Thêm lưới chống tán xạ', 0], ['Dùng vùng phát tia rộng', 1]] },
+      { vi: 'Đặc điểm của <b>X-quang thường</b> hay <b>CT</b>?', en: 'Plain X-ray or CT?', cats: ['X-quang', 'CT'], items: [['Ống tia quay quanh người', 1], ['Một ảnh bóng phẳng', 0], ['Máy tính dựng lát cắt', 1], ['Liều tia thường nhỏ hơn', 0], ['Dựng được ảnh 3D', 1]] }
+    ] });
+
+  calc('hc23', { lesson: '132.3', icon: '🦇', title: 'Thợ săn tiếng vọng', desc: 'Bước sóng và độ sâu từ thời gian dội.', en: ['Echo hunter', 'Wavelength and depth from echo time.'], act: '📡 Phát xung / Ping', dur: 1.4,
+    tip: '<p>λ = v/f; d = v·Δt/2. Trong mô mềm lấy v = 1500 m/s.</p>',
+    levels: [
+      { vi: 'v = 1500 m/s, f = 1 MHz. Bước sóng?', en: 'Wavelength.', t: '1500 m/s · 1 MHz', u: ['λ', 0, 5, .1, 'mm'], sol: [1.5], tol: .001 },
+      { vi: 'Tiếng vọng về sau 100 μs. Độ sâu?', en: 'Depth.', t: 'Δt = 100 μs', u: ['d', 0, 30, .5, 'cm'], sol: [7.5], tol: .001 },
+      { vi: 'Ranh giới sâu 3 cm. Thời gian dội?', en: 'Echo time.', t: 'd = 3 cm', u: ['Δt', 0, 100, 5, 'μs'], sol: [40], tol: 0 },
+      { vi: 'Hai đỉnh cách nhau 20 μs. Bề dày cơ quan?', en: 'Thickness.', t: 'Δt = 20 μs', u: ['d', 0, 6, .1, 'cm'], sol: [1.5], tol: .001 },
+      { vi: 'Xương: v = 4000 m/s, hai vọng cách 10 μs. Bề dày?', en: 'Bone thickness.', t: '4000 m/s · 10 μs', u: ['d', 0, 6, .1, 'cm'], sol: [2], tol: .001 }
+    ], draw: waveDraw('🦇') });
+
+  calc('hc24', { lesson: '132.4', icon: '🧲', title: 'Chỉnh máy cộng hưởng từ', desc: 'Tần số Larmor và từ trường.', en: ['MRI tuner', 'Larmor frequency and magnetic field.'], act: '🧲 Quét / Scan', dur: 1.4,
+    tip: '<p>Với proton: f ≈ 42,6 MHz cho mỗi tesla.</p>',
+    levels: [
+      { vi: 'B = 1 T. Tần số Larmor?', en: 'Frequency at 1 T.', t: '42,6 MHz/T · 1 T', u: ['f', 0, 150, .2, 'MHz'], sol: [42.6], tol: .001 },
+      { vi: 'B = 3 T. Cần phát sóng tần số?', en: 'Frequency at 3 T.', t: '42,6 MHz/T · 3 T', u: ['f', 0, 150, .2, 'MHz'], sol: [127.8], tol: .001 },
+      { vi: 'f = 63,9 MHz. Từ trường của máy?', en: 'Find B.', t: '63,9 / 42,6', u: ['B', 0, 4, .1, 'T'], sol: [1.5], tol: .001 },
+      { vi: 'B tăng từ 1 T lên 3 T. Tần số tăng mấy lần?', en: 'Frequency ratio.', t: 'f tỉ lệ với B', u: ['k', 0, 9, .5, 'lần'], sol: [3], tol: 0 },
+      { vi: 'B chênh 0,010 T giữa hai đầu. Tần số chênh?', en: 'Gradient difference.', t: '42,6 · 0,010', u: ['Δf', 0, 1000, 2, 'kHz'], sol: [426], tol: 0 }
+    ], draw: waveDraw('🧲') });
+
+  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37', 'h41', 'h42', 'h43', 'h44', 'h45', 'hc11', 'hc12', 'hc13', 'hc14', 'hc21', 'hc22', 'hc23', 'hc24'];
   window.K12_SELFTEST = () => window.K12_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();

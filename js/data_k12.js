@@ -7259,7 +7259,7 @@ CH.push(...[
 ],
 "en": {
 "title": "Radioactivity",
-"sum": "Radioactive decay is spontaneous and random. Alpha particles are helium nuclei, beta particles are electrons or positrons, gamma rays are electromagnetic waves. N = N0 2^(-t/T) and the activity is H = lambda N. Protect yourself with distance, shielding and short exposure time.",
+"sum": "Radioactive decay is spontaneous and random. Alpha particles are helium nuclei, beta particles are electrons or positrons, gamma rays are electromagnetic waves. N = N0·2<sup>−t/T</sup> and the activity is H = lambda N. Protect yourself with distance, shielding and short exposure time.",
 "vocab": [
 [
 "phóng xạ",
@@ -9158,9 +9158,9 @@ CH.push(...[
 "sim": null,
 "phet": [
 [
-"Chất bán dẫn · Semiconductor",
-"semiconductor",
-"Ghép p – n, đổi chiều nguồn và xem hạt tải điện."
+"Mạch ảo như thật · Virtual lab",
+"circuit-construction-kit-ac-virtual-lab",
+"Mắc nguồn xoay chiều, điện trở, tụ; đo điện áp và xem đồ thị."
 ],
 [
 "Lắp mạch · Circuit construction kit",
@@ -9819,6 +9819,1408 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 132,
+"grade": 12,
+"kind": "cd",
+"rn": "II",
+"color": "#0891b2",
+"icon": "🩻",
+"title": "Một số ứng dụng vật lí trong chẩn đoán y học",
+"en": "Physics in medical diagnosis",
+"desc": "Tia X, chụp X-quang và cắt lớp, siêu âm, cộng hưởng từ.",
+"lessons": [
+{
+"id": "132.1",
+"title": "Tia X",
+"sim": null,
+"phet": [
+[
+"Định luật Beer – Lambert · Beer’s law",
+"beers-law-lab",
+"Mô hình ánh sáng qua dung dịch: tăng bề dày, cường độ giảm theo hàm mũ giống tia X."
+],
+[
+"Phân tử và ánh sáng · Molecules and light",
+"molecules-and-light",
+"So sánh tác dụng của các bức xạ điện từ lên phân tử."
+]
+],
+"en": {
+"title": "X-rays",
+"sum": "X-rays are electromagnetic waves produced when fast electrons are stopped in a metal anode. Their intensity falls exponentially in matter.",
+"vocab": [
+[
+"tia X",
+"X-ray"
+],
+[
+"ống tia X",
+"X-ray tube"
+],
+[
+"cathode",
+"cathode"
+],
+[
+"anode",
+"anode"
+],
+[
+"dây nung",
+"filament"
+],
+[
+"cao áp",
+"high voltage"
+],
+[
+"chân không",
+"vacuum"
+],
+[
+"bước sóng",
+"wavelength"
+],
+[
+"đâm xuyên",
+"penetration"
+],
+[
+"cường độ chùm tia",
+"intensity"
+],
+[
+"suy giảm",
+"attenuation"
+],
+[
+"hệ số suy giảm",
+"attenuation coefficient"
+],
+[
+"tấm lọc",
+"filter"
+],
+[
+"ion hoá",
+"ionisation"
+]
+]
+},
+"goal": "Bản chất, tính chất, cách tạo và điều khiển tia X; sự suy giảm cường độ.",
+"html": "<div class=\"prose\"><h3>1. Bản chất</h3><p>Sóng điện từ bước sóng khoảng 10⁻¹¹ đến 10⁻⁸ m.</p><h3>2. Tạo tia X</h3><p>Electron nhanh bị hãm ở anode; photon lớn nhất bằng eU.</p><h3>3. Suy giảm</h3><p>I = I₀·exp(−μd); tấm lọc bỏ tia mềm.</p></div>",
+"ex": [
+{
+"q": "Ống tia X hoạt động ở hiệu điện thế 100 kV. Tính năng lượng lớn nhất của photon tia X theo keV và J.",
+"en": [
+"Tube voltage 100 kV. Maximum photon energy?",
+"",
+""
+],
+"sol": "<p>W = eU = 100 keV.</p><p>W=1,6×10<sup>−19</sup>×10<sup>5</sup>=1,6×10<sup>−14</sup> J</p><p><b>Đáp số:</b> 100 keV = 1,6·10⁻¹⁴ J</p>",
+"hint": "Động năng bằng eU."
+},
+{
+"q": "Với ống ở ví dụ 1, tính bước sóng ngắn nhất. Cho h = 6,63·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+"en": [
+"Find the shortest wavelength.",
+"",
+""
+],
+"sol": "<p>Toàn bộ động năng thành một photon.</p><p>λ=<span class=\"fr\"><span>hc</span><span>W</span></span>=<span class=\"fr\"><span>19,89×10<sup>−26</sup></span><span>1,6×10<sup>−14</sup></span></span>≈1,24×10<sup>−11</sup> m</p><p><b>Đáp số:</b> λ ≈ 1,24·10⁻¹¹ m</p>",
+"hint": "Photon lớn nhất ứng với bước sóng ngắn nhất."
+},
+{
+"q": "Ống ở 100 kV, dòng 20 mA. Tính công suất điện và công suất tia X nếu hiệu suất 1%.",
+"en": [
+"100 kV, 20 mA, 1% efficiency. Find the X-ray power.",
+"",
+""
+],
+"sol": "<p>P=UI=10<sup>5</sup>×0,02=2000 W</p><p>Chỉ 1% của 2000 W thành tia X: 20 W; còn 1980 W thành nhiệt.</p><p><b>Đáp số:</b> 2000 W; 20 W</p>",
+"hint": "Công suất P = UI."
+},
+{
+"q": "Chùm tia X cường độ 20 W/m² đi qua lớp xương dày 4 mm, μ = 600 m⁻¹. Tính cường độ ló ra.",
+"en": [
+"I₀ = 20 W/m², bone 4 mm, μ = 600 m⁻¹. Find I.",
+"",
+""
+],
+"sol": "<p>μd = 600 × 0,004 = 2,4.</p><p>I=20×e<sup>−2,4</sup>≈1,8 W/m²</p><p><b>Đáp số:</b> I ≈ 1,8 W/m²</p>",
+"hint": "Tính μd trước, chú ý đổi mm ra m."
+},
+{
+"q": "Với μ = 600 m⁻¹, bề dày nào làm cường độ giảm còn một nửa?",
+"en": [
+"Find the half-value thickness.",
+"",
+""
+],
+"sol": "<p>Còn một nửa nên μd = ln 2.</p><p>d=<span class=\"fr\"><span>ln2</span><span>μ</span></span>=<span class=\"fr\"><span>0,693</span><span>600</span></span>≈1,16×10<sup>−3</sup> m</p><p><b>Đáp số:</b> d ≈ 1,16 mm</p>",
+"hint": "Đặt I/I₀ = 0,5 rồi lấy logarit."
+}
+],
+"quiz": [
+{
+"q": "Tia X là",
+"o": [
+"sóng điện từ",
+"dòng electron",
+"sóng âm tần số cao",
+"dòng ion dương"
+],
+"a": 0,
+"e": "Bản chất điện từ.",
+"en": [
+"X-rays are",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tia X đi qua điện trường thì",
+"o": [
+"lệch về bản dương",
+"lệch về bản âm",
+"bị dừng lại",
+"không bị lệch"
+],
+"a": 3,
+"e": "Không mang điện.",
+"en": [
+"In an electric field X-rays",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong ống tia X, electron được phát ra từ",
+"o": [
+"anode",
+"vỏ thuỷ tinh",
+"tấm lọc",
+"cathode nung nóng"
+],
+"a": 3,
+"e": "Phát xạ nhiệt.",
+"en": [
+"Electrons come from",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng dòng nung sợi cathode (giữ nguyên U) làm",
+"o": [
+"tăng năng lượng lớn nhất của photon",
+"giảm cường độ chùm tia",
+"đổi tia X thành tia gamma",
+"tăng cường độ chùm tia"
+],
+"a": 3,
+"e": "Nhiều electron hơn.",
+"en": [
+"Raising filament current",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Biểu thức suy giảm của chùm tia đơn năng là",
+"o": [
+"I=I<sub>0</sub> μd",
+"I=I<sub>0</sub>−μd",
+"I=I<sub>0</sub> e<sup>−μd</sup>",
+"I=I<sub>0</sub> e<sup>μd</sup>"
+],
+"a": 2,
+"e": "Giảm theo hàm mũ.",
+"en": [
+"Attenuation law",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 1
+},
+{
+"id": "132.2",
+"title": "Chụp X-quang và chụp cắt lớp",
+"sim": null,
+"phet": [
+[
+"Định luật Beer – Lambert · Beer’s law",
+"beers-law-lab",
+"Đổi “chất” và bề dày để thấy lượng ánh sáng tới cảm biến thay đổi, giống độ tương phản."
+],
+[
+"Quang hình học · Geometric optics basics",
+"geometric-optics-basics",
+"Xem tia sáng đi thẳng và cách tạo ảnh."
+]
+],
+"en": {
+"title": "X-ray imaging and CT scanning",
+"sum": "An X-ray image is a shadow picture. Sharpness, contrast and dose can be controlled, and CT combines many views into images of slices.",
+"vocab": [
+[
+"chụp X-quang",
+"radiography"
+],
+[
+"phim",
+"film"
+],
+[
+"bộ cảm biến số",
+"digital detector"
+],
+[
+"bóng tối",
+"shadow"
+],
+[
+"độ sắc nét",
+"sharpness"
+],
+[
+"độ tương phản",
+"contrast"
+],
+[
+"tia tán xạ",
+"scattered X-rays"
+],
+[
+"lưới chống tán xạ",
+"anti-scatter grid"
+],
+[
+"màn tăng quang",
+"intensifying screen"
+],
+[
+"chất cản quang",
+"contrast medium"
+],
+[
+"liều chiếu",
+"dose"
+],
+[
+"chụp cắt lớp",
+"CT scan"
+],
+[
+"lát cắt",
+"slice"
+],
+[
+"dựng ảnh 3D",
+"3D reconstruction"
+]
+]
+},
+"goal": "Nguyên lí chụp X-quang, chất lượng ảnh và chụp cắt lớp CT.",
+"html": "<div class=\"prose\"><h3>1. X-quang</h3><p>Mô hấp thụ khác nhau tạo ảnh bóng trên phim.</p><h3>2. Chất lượng</h3><p>Nguồn hẹp, lưới chống tán xạ, chất cản quang.</p><h3>3. CT</h3><p>Ống tia quay, máy tính dựng lát cắt và ảnh 3D.</p></div>",
+"ex": [
+{
+"q": "Nguồn coi là điểm, cách phim 100 cm; một chiếc xương cách phim 20 cm. Ảnh trên phim lớn gấp mấy lần xương?",
+"en": [
+"Source 100 cm from film, object 20 cm from film. Magnification?",
+"",
+""
+],
+"sol": "<p>Tam giác đồng dạng: tỉ số bằng khoảng cách tới nguồn.</p><p>k=<span class=\"fr\"><span>D</span><span>D−d</span></span>=<span class=\"fr\"><span>100</span><span>80</span></span>=1,25</p><p><b>Đáp số:</b> 1,25 lần</p>",
+"hint": "Tam giác đồng dạng từ nguồn."
+},
+{
+"q": "Vùng phát tia rộng 2 mm, D = 100 cm, vật cách phim 20 cm. Tính bề rộng vùng nửa tối.",
+"en": [
+"Source width 2 mm, D = 100 cm, object 20 cm from film. Penumbra?",
+"",
+""
+],
+"sol": "<p>Nửa tối tỉ lệ d/(D − d).</p><p>b=2×<span class=\"fr\"><span>20</span><span>80</span></span>=0,5 mm</p><p><b>Đáp số:</b> b = 0,5 mm</p>",
+"hint": "Nửa tối tỉ lệ d/(D − d)."
+},
+{
+"q": "Vẫn nguồn đó nhưng đặt vật cách phim 5 cm. Vùng nửa tối rộng bao nhiêu?",
+"en": [
+"Object now 5 cm from film. Penumbra?",
+"",
+""
+],
+"sol": "<p>d = 5 cm, D − d = 95 cm.</p><p>b=2×<span class=\"fr\"><span>5</span><span>95</span></span>≈0,11 mm</p><p><b>Đáp số:</b> b ≈ 0,11 mm: nét hơn</p>",
+"hint": "Vật gần phim thì nửa tối nhỏ."
+},
+{
+"q": "Tia X đi qua 2 cm mô mềm (μ = 20 m⁻¹). Còn lại bao nhiêu phần trăm cường độ?",
+"en": [
+"2 cm of soft tissue, μ = 20 m⁻¹. Fraction transmitted?",
+"",
+""
+],
+"sol": "<p>μd = 20 × 0,02 = 0,4.</p><p><span class=\"fr\"><span>I</span><span>I₀</span></span>=e<sup>−0,4</sup>≈0,67</p><p><b>Đáp số:</b> ≈ 67%</p>",
+"hint": "Tính μd rồi lấy e mũ âm."
+},
+{
+"q": "Cùng 2 cm nhưng là xương (μ = 60 m⁻¹). Còn lại bao nhiêu? So sánh với ví dụ 4.",
+"en": [
+"Now 2 cm of bone, μ = 60 m⁻¹.",
+"",
+""
+],
+"sol": "<p>μd = 60 × 0,02 = 1,2.</p><p><span class=\"fr\"><span>I</span><span>I₀</span></span>=e<sup>−1,2</sup>≈0,30</p><p><b>Đáp số:</b> ≈ 30%: xương sáng hơn trên phim</p>",
+"hint": "So sánh hai tỉ số."
+}
+],
+"quiz": [
+{
+"q": "Trên phim X-quang, xương hiện màu",
+"o": [
+"trắng (sáng)",
+"đen",
+"đỏ",
+"trong suốt"
+],
+"a": 0,
+"e": "Ít tia tới phim.",
+"en": [
+"On the film bones look",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phổi hiện sẫm trên phim vì",
+"o": [
+"hấp thụ rất mạnh tia X",
+"không cho tia đi qua",
+"chứa khí, hấp thụ ít tia X",
+"phản xạ hết tia X"
+],
+"a": 2,
+"e": "Nhiều tia tới phim.",
+"en": [
+"Lungs look dark because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lưới chống tán xạ có tác dụng",
+"o": [
+"chặn tia đi lệch hướng",
+"tăng công suất ống",
+"làm nguội anode",
+"phóng to ảnh"
+],
+"a": 0,
+"e": "Ảnh đỡ nhoè.",
+"en": [
+"The grid",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Màn tăng quang hoặc cảm biến nhạy giúp",
+"o": [
+"tăng liều chiếu",
+"đổi tia X thành siêu âm",
+"bỏ được nguồn tia",
+"giảm liều chiếu"
+],
+"a": 3,
+"e": "Cần ít tia hơn.",
+"en": [
+"An intensifying screen",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong máy CT đời mới, bộ phận quay là",
+"o": [
+"ống tia X",
+"người bệnh",
+"vòng cảm biến cố định",
+"phòng chụp"
+],
+"a": 0,
+"e": "Cảm biến đứng yên.",
+"en": [
+"In the scanner what rotates is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 2
+},
+{
+"id": "132.3",
+"title": "Siêu âm",
+"sim": null,
+"phet": [
+[
+"Sóng âm · Sound waves",
+"sound-waves",
+"Đổi tần số, quan sát bước sóng và sự phản xạ của sóng âm."
+],
+[
+"Mở đầu về sóng · Waves intro",
+"waves-intro",
+"Xem sóng âm lan truyền; so sánh tần số thấp và cao."
+]
+],
+"en": {
+"title": "Ultrasound",
+"sum": "A piezoelectric transducer sends and receives ultrasound pulses. Echo times give depths, and many lines form a B-scan image.",
+"vocab": [
+[
+"siêu âm",
+"ultrasound"
+],
+[
+"tần số",
+"frequency"
+],
+[
+"đầu dò",
+"transducer"
+],
+[
+"hiệu ứng áp điện",
+"piezoelectric effect"
+],
+[
+"tinh thể thạch anh",
+"quartz crystal"
+],
+[
+"xung",
+"pulse"
+],
+[
+"tiếng vọng",
+"echo"
+],
+[
+"phản xạ",
+"reflection"
+],
+[
+"khúc xạ",
+"refraction"
+],
+[
+"ranh giới",
+"boundary"
+],
+[
+"gel truyền âm",
+"coupling gel"
+],
+[
+"ảnh kiểu A",
+"A-scan"
+],
+[
+"ảnh kiểu B",
+"B-scan"
+],
+[
+"độ phân giải",
+"resolution"
+]
+]
+},
+"goal": "Đầu dò áp điện, phản xạ siêu âm, ảnh kiểu A và B.",
+"html": "<div class=\"prose\"><h3>1. Siêu âm</h3><p>Sóng cơ tần số trên 20 kHz; đầu dò áp điện.</p><h3>2. Phản xạ</h3><p>Tiếng vọng tại ranh giới mô; cần gel.</p><h3>3. Ảnh</h3><p>d = v·Δt/2; A-scan và B-scan.</p></div>",
+"ex": [
+{
+"q": "Đầu dò phát siêu âm 2 MHz. Trong thạch anh v = 5700 m/s. Tính bước sóng trong tinh thể.",
+"en": [
+"2 MHz wave in quartz, v = 5700 m/s. Wavelength?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>v</span><span>f</span></span>=<span class=\"fr\"><span>5700</span><span>2×10<sup>6</sup></span></span>=2,85×10<sup>−3</sup> m</p><p><b>Đáp số:</b> λ = 2,85 mm</p>",
+"hint": "Dùng λ = v/f."
+},
+{
+"q": "Trong mô mềm v = 1500 m/s. Tính bước sóng của siêu âm 3 MHz.",
+"en": [
+"Soft tissue, v = 1500 m/s, f = 3 MHz. Wavelength?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>v</span><span>f</span></span>=<span class=\"fr\"><span>1500</span><span>3×10<sup>6</sup></span></span>=5×10<sup>−4</sup> m</p><p><b>Đáp số:</b> λ = 0,5 mm</p>",
+"hint": "Đổi MHz ra Hz."
+},
+{
+"q": "Tiếng vọng từ mặt sau gan về sau 0,16 ms. Tính độ sâu (v = 1500 m/s).",
+"en": [
+"Echo returns after 0.16 ms, v = 1500 m/s. Depth?",
+"",
+""
+],
+"sol": "<p>Đổi Δt = 1,6·10⁻⁴ s.</p><p>d=<span class=\"fr\"><span>vΔt</span><span>2</span></span>=<span class=\"fr\"><span>1500×1,6×10<sup>−4</sup></span><span>2</span></span>=0,12 m</p><p><b>Đáp số:</b> d = 12 cm</p>",
+"hint": "Nhớ chia 2 vì đi và về."
+},
+{
+"q": "Hai tiếng vọng từ hai mặt của một xương cách nhau 12 μs, v trong xương 4000 m/s. Tính bề dày xương.",
+"en": [
+"Two echoes 12 μs apart, v = 4000 m/s in bone. Thickness?",
+"",
+""
+],
+"sol": "<p>Xung đi qua xương hai lần.</p><p>d=<span class=\"fr\"><span>vΔt</span><span>2</span></span>=<span class=\"fr\"><span>4000×12×10<sup>−6</sup></span><span>2</span></span>=0,024 m</p><p><b>Đáp số:</b> d = 2,4 cm</p>",
+"hint": "Xung đi qua xương hai lần."
+},
+{
+"q": "Đầu dò phát xung rồi chờ tiếng vọng từ độ sâu 15 cm mới phát xung tiếp. Số xung tối đa mỗi giây? (v = 1500 m/s)",
+"en": [
+"Depth 15 cm, v = 1500 m/s. Maximum pulses per second?",
+"",
+""
+],
+"sol": "<p>Thời gian đi và về: Δt = 2×0,15/1500 = 2·10⁻⁴ s.</p><p>n = 1/Δt = 5000 xung mỗi giây.</p><p><b>Đáp số:</b> 5000 xung/s</p>",
+"hint": "Thời gian giữa hai xung ít nhất bằng thời gian đi và về."
+}
+],
+"quiz": [
+{
+"q": "Siêu âm có tần số",
+"o": [
+"nhỏ hơn 16 Hz",
+"từ 16 Hz đến 20 kHz",
+"đúng bằng 50 Hz",
+"lớn hơn 20 kHz"
+],
+"a": 3,
+"e": "Trên ngưỡng nghe.",
+"en": [
+"Ultrasound frequency is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đầu dò hoạt động dựa trên",
+"o": [
+"hiệu ứng quang điện",
+"hiệu ứng áp điện",
+"cảm ứng điện từ",
+"phát xạ nhiệt"
+],
+"a": 1,
+"e": "Thạch anh, gốm áp điện.",
+"en": [
+"A transducer uses",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tiếng vọng xuất hiện tại",
+"o": [
+"giữa một môi trường đồng nhất",
+"chỉ ở bề mặt da",
+"ranh giới giữa hai môi trường",
+"chỉ trong không khí"
+],
+"a": 2,
+"e": "Phản xạ.",
+"en": [
+"Echoes occur at",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng tần số siêu âm thì",
+"o": [
+"đi sâu hơn",
+"bước sóng dài hơn",
+"ảnh chi tiết hơn nhưng đi nông hơn",
+"tốc độ truyền tăng gấp đôi"
+],
+"a": 2,
+"e": "Hấp thụ mạnh.",
+"en": [
+"Higher frequency gives",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong ảnh kiểu B, độ sáng của một điểm cho biết",
+"o": [
+"độ mạnh của tiếng vọng",
+"nhiệt độ mô",
+"tuổi của mô",
+"màu thật của mô"
+],
+"a": 0,
+"e": "Brightness.",
+"en": [
+"Brightness in a B-scan shows",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 3
+},
+{
+"id": "132.4",
+"title": "Cộng hưởng từ",
+"sim": null,
+"phet": [
+[
+"Nam châm và nam châm điện · Magnets and electromagnets",
+"magnets-and-electromagnets",
+"Tạo từ trường bằng cuộn dây, đổi dòng điện để đổi độ mạnh."
+],
+[
+"Phòng thí nghiệm điện từ · Faraday’s lab",
+"faradays-electromagnetic-lab",
+"Xem từ trường biến thiên sinh tín hiệu trong cuộn thu."
+]
+],
+"en": {
+"title": "Magnetic resonance imaging (MRI)",
+"sum": "A strong magnet lines up some hydrogen nuclei. A radio pulse at the Larmor frequency excites them, and the signals they emit while relaxing form the image.",
+"vocab": [
+[
+"cộng hưởng từ",
+"magnetic resonance"
+],
+[
+"proton",
+"proton"
+],
+[
+"hạt nhân hydrogen",
+"hydrogen nucleus"
+],
+[
+"từ trường",
+"magnetic field"
+],
+[
+"nam châm siêu dẫn",
+"superconducting magnet"
+],
+[
+"tiến động",
+"precession"
+],
+[
+"tần số Larmor",
+"Larmor frequency"
+],
+[
+"sóng vô tuyến",
+"radio waves"
+],
+[
+"cộng hưởng",
+"resonance"
+],
+[
+"thời gian hồi phục",
+"relaxation time"
+],
+[
+"từ trường biến thiên (gradient)",
+"gradient field"
+],
+[
+"cuộn dây",
+"coil"
+],
+[
+"mô mềm",
+"soft tissue"
+],
+[
+"máy tạo nhịp tim",
+"pacemaker"
+]
+]
+},
+"goal": "Proton trong từ trường, cộng hưởng, hồi phục và tạo ảnh MRI.",
+"html": "<div class=\"prose\"><h3>1. Proton</h3><p>Hydrogen trong nước, mỡ; từ trường mạnh.</p><h3>2. Cộng hưởng</h3><p>f ≈ 42,6 MHz mỗi tesla; xung vô tuyến.</p><h3>3. Ảnh</h3><p>Thời gian hồi phục và gradient; không ion hoá.</p></div>",
+"ex": [
+{
+"q": "Tính tần số Larmor của proton trong từ trường 1,5 T (hệ số 42,6 MHz/T).",
+"en": [
+"Larmor frequency at 1.5 T?",
+"",
+""
+],
+"sol": "<p>f=42,6×1,5=63,9 MHz</p><p><b>Đáp số:</b> f ≈ 64 MHz</p>",
+"hint": "Nhân hệ số với B."
+},
+{
+"q": "Một máy MRI làm việc ở tần số 128 MHz. Từ trường của máy bằng bao nhiêu?",
+"en": [
+"A scanner works at 128 MHz. Field?",
+"",
+""
+],
+"sol": "<p>B=<span class=\"fr\"><span>f</span><span>42,6</span></span>=<span class=\"fr\"><span>128</span><span>42,6</span></span>≈3,0 T</p><p><b>Đáp số:</b> B ≈ 3 T</p>",
+"hint": "Chia tần số cho hệ số."
+},
+{
+"q": "Tính bước sóng của sóng vô tuyến 64 MHz trong chân không.",
+"en": [
+"Wavelength of a 64 MHz wave?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>c</span><span>f</span></span>=<span class=\"fr\"><span>3×10<sup>8</sup></span><span>64×10<sup>6</sup></span></span>≈4,7 m</p><p><b>Đáp số:</b> λ ≈ 4,7 m</p>",
+"hint": "λ = c/f."
+},
+{
+"q": "Cuộn gradient làm B đổi từ 1,500 T đến 1,510 T dọc đoạn thân dài 50 cm. Tần số Larmor chênh lệch bao nhiêu giữa hai đầu?",
+"en": [
+"B varies from 1.500 T to 1.510 T along 50 cm. Frequency difference?",
+"",
+""
+],
+"sol": "<p>ΔB = 0,010 T.</p><p>Δf=42,6×0,010=0,426 MHz</p><p><b>Đáp số:</b> Δf ≈ 0,43 MHz</p>",
+"hint": "Chỉ cần độ chênh từ trường."
+},
+{
+"q": "Ở ví dụ 4, hai điểm cách nhau 5 cm có tần số chênh bao nhiêu?",
+"en": [
+"Two points 5 cm apart in example 4?",
+"",
+""
+],
+"sol": "<p>B đổi đều: 5 cm ứng với 0,001 T.</p><p>Δf=42,6×0,001≈0,043 MHz</p><p><b>Đáp số:</b> Δf ≈ 43 kHz</p>",
+"hint": "B đổi đều theo khoảng cách."
+}
+],
+"quiz": [
+{
+"q": "MRI chủ yếu khai thác tín hiệu từ hạt nhân",
+"o": [
+"hydrogen",
+"calcium",
+"oxygen",
+"uranium"
+],
+"a": 0,
+"e": "Nước và mỡ.",
+"en": [
+"MRI uses nuclei of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để tạo từ trường mạnh, ổn định người ta dùng",
+"o": [
+"nam châm điện siêu dẫn",
+"nam châm lá cao su",
+"ống tia X",
+"tinh thể áp điện"
+],
+"a": 0,
+"e": "Cuộn siêu dẫn.",
+"en": [
+"The main magnet is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xung dùng để kích thích proton là",
+"o": [
+"tia X",
+"sóng vô tuyến",
+"tia gamma",
+"siêu âm"
+],
+"a": 1,
+"e": "Vùng MHz.",
+"en": [
+"The excitation pulse is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cuộn gradient dùng để",
+"o": [
+"phát tia X",
+"làm mát nam châm",
+"đo huyết áp",
+"xác định vị trí phát tín hiệu"
+],
+"a": 3,
+"e": "Tần số theo vị trí.",
+"en": [
+"Gradient coils",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "So với CT, MRI",
+"o": [
+"dùng liều tia X lớn hơn",
+"không dùng bức xạ ion hoá",
+"chụp nhanh hơn nhiều",
+"không cần máy tính"
+],
+"a": 1,
+"e": "Sóng vô tuyến.",
+"en": [
+"Compared with CT, MRI",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 4
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "So với ánh sáng nhìn thấy, bước sóng tia X",
+"o": [
+"ngắn hơn nhiều",
+"dài hơn nhiều",
+"bằng nhau",
+"không xác định"
+],
+"a": 0,
+"e": "10⁻¹¹ đến 10⁻⁸ m.",
+"en": [
+"Compared with light, the wavelength is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tính chất được dùng nhiều nhất khi chụp ảnh y tế",
+"o": [
+"khúc xạ mạnh",
+"đâm xuyên",
+"tác dụng từ",
+"phản xạ gương"
+],
+"a": 1,
+"e": "Qua mô mềm, bị xương cản.",
+"en": [
+"Most used property in imaging",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phần lớn năng lượng electron đập vào anode biến thành",
+"o": [
+"tia X",
+"nhiệt",
+"ánh sáng",
+"điện năng"
+],
+"a": 1,
+"e": "Khoảng 99%.",
+"en": [
+"Most energy becomes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Muốn tia X đâm xuyên mạnh hơn, người ta",
+"o": [
+"giảm hiệu điện thế",
+"tăng hiệu điện thế giữa anode và cathode",
+"tăng bề dày tấm lọc chì che kín",
+"tắt dây nung"
+],
+"a": 1,
+"e": "eU lớn hơn.",
+"en": [
+"For more penetrating X-rays",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tấm lọc nhôm đặt trước chùm tia để",
+"o": [
+"loại bỏ tia mềm",
+"tăng cường độ",
+"làm nguội anode",
+"tăng tốc electron"
+],
+"a": 0,
+"e": "Giảm liều vô ích.",
+"en": [
+"The aluminium filter",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ảnh X-quang hình thành do các mô",
+"o": [
+"phát ra tia X khác nhau",
+"hấp thụ tia X khác nhau",
+"phản xạ tia X như gương",
+"có màu khác nhau"
+],
+"a": 1,
+"e": "Suy giảm khác nhau.",
+"en": [
+"The image forms because tissues",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để ảnh nét hơn cần",
+"o": [
+"vùng phát tia rộng",
+"đặt phim xa người",
+"vùng phát tia trên anode nhỏ",
+"người bệnh cử động"
+],
+"a": 2,
+"e": "Nửa tối nhỏ.",
+"en": [
+"For a sharper image use",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật liệu làm các lá chắn trong lưới",
+"o": [
+"giấy",
+"chì",
+"thuỷ tinh",
+"nhựa"
+],
+"a": 1,
+"e": "Hấp thụ tia X mạnh.",
+"en": [
+"Grid strips are made of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chụp dạ dày thường cho người bệnh uống",
+"o": [
+"nước muối",
+"dung dịch bari sulfat",
+"sữa",
+"dung dịch đường"
+],
+"a": 1,
+"e": "Chất cản quang.",
+"en": [
+"For the stomach the patient drinks",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "CT khác X-quang thường ở chỗ",
+"o": [
+"không dùng tia X",
+"dùng sóng âm",
+"chỉ chụp một hướng",
+"chụp nhiều hướng và dựng ảnh lát cắt"
+],
+"a": 3,
+"e": "Máy tính dựng ảnh.",
+"en": [
+"CT differs because it",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Siêu âm là",
+"o": [
+"sóng điện từ",
+"sóng cơ",
+"dòng electron",
+"tia phóng xạ"
+],
+"a": 1,
+"e": "Cần môi trường.",
+"en": [
+"Ultrasound is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đặt điện áp xoay chiều tần số cao vào tinh thể áp điện thì nó",
+"o": [
+"phát tia X",
+"phát ánh sáng trắng",
+"dao động và phát siêu âm",
+"nóng chảy"
+],
+"a": 2,
+"e": "Biến dạng tuần hoàn.",
+"en": [
+"With a high-frequency voltage the crystal",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Gel dùng khi siêu âm để",
+"o": [
+"loại lớp không khí giữa đầu dò và da",
+"làm lạnh da",
+"khử trùng",
+"tăng tần số sóng"
+],
+"a": 0,
+"e": "Truyền âm.",
+"en": [
+"The gel is used to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức độ sâu của ranh giới",
+"o": [
+"d = v·Δt",
+"d = 2v·Δt",
+"d = v/Δt",
+"d = v·Δt/2"
+],
+"a": 3,
+"e": "Đi và về.",
+"en": [
+"Depth of a boundary",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ảnh kiểu A cho thấy",
+"o": [
+"ảnh hai chiều màu",
+"phổ màu",
+"đường sức từ",
+"các xung dội theo thời gian"
+],
+"a": 3,
+"e": "Biên độ – thời gian.",
+"en": [
+"An A-scan shows",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Từ trường chính của máy MRI y tế cỡ",
+"o": [
+"1,5 đến 3 mT",
+"50 μT",
+"100 T",
+"1,5 đến 3 T"
+],
+"a": 3,
+"e": "Rất mạnh.",
+"en": [
+"Main field of a scanner",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tần số Larmor",
+"o": [
+"tỉ lệ thuận với B",
+"tỉ lệ nghịch với B",
+"không phụ thuộc B",
+"tỉ lệ với B²"
+],
+"a": 0,
+"e": "f = 42,6 B (MHz).",
+"en": [
+"The Larmor frequency is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cộng hưởng xảy ra khi tần số sóng",
+"o": [
+"bằng 0",
+"bằng 50 Hz",
+"bằng tần số Larmor",
+"rất lớn tuỳ ý"
+],
+"a": 2,
+"e": "Đúng tần số riêng.",
+"en": [
+"Resonance occurs when the frequency",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tín hiệu tạo ảnh được thu khi proton",
+"o": [
+"bị bắn ra khỏi cơ thể",
+"trở về trạng thái ban đầu",
+"phân rã",
+"biến thành electron"
+],
+"a": 1,
+"e": "Hồi phục.",
+"en": [
+"The signal is received when protons",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "MRI có ưu thế rõ nhất khi khảo sát",
+"o": [
+"kiểm tra hành lí",
+"vết nứt mối hàn",
+"não, tuỷ sống, khớp",
+"đo tốc độ xe"
+],
+"a": 2,
+"e": "Mô mềm.",
+"en": [
+"MRI is best for",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -10283,6 +11685,70 @@ Object.assign(VIDEOS, {
 "t": "LearnEngg – Operation of a bridge rectifier (animation)",
 "en": "Bridge rectifier",
 "n": "Why is full-wave better than half-wave?",
+"ne": ""
+}
+],
+"132.1": [
+{
+"id": "RnuGsZ34iDw",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 5: Tia X",
+"en": "X-rays in daily life",
+"n": "Kể hai nơi ngoài bệnh viện có dùng tia X.",
+"ne": ""
+},
+{
+"id": "4k3acNVCh1M",
+"t": "Physeeks – X-ray production (A-level medical physics)",
+"en": "How X-rays are made",
+"n": "What happens to the energy of the electrons?",
+"ne": ""
+}
+],
+"132.2": [
+{
+"id": "nxsc_lm6hvQ",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 6: Chụp X-quang, chụp cắt lớp",
+"en": "Film or computer?",
+"n": "Nêu một ưu điểm của ảnh số so với ảnh phim.",
+"ne": ""
+},
+{
+"id": "QzGmZzUoGrI",
+"t": "PhysicsHigh – Understanding CT scans",
+"en": "How CT works",
+"n": "Why does the X-ray tube rotate?",
+"ne": ""
+}
+],
+"132.3": [
+{
+"id": "jds6U-ba_dA",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 7: Siêu âm",
+"en": "Listening to echoes",
+"n": "Kể một con vật định vị bằng siêu âm.",
+"ne": ""
+},
+{
+"id": "sTcqtljxLOk",
+"t": "Khan Academy Medicine – Ultrasound medical imaging",
+"en": "How ultrasound imaging works",
+"n": "Why is a gel put on the skin?",
+"ne": ""
+}
+],
+"132.4": [
+{
+"id": "259uMZT7g5s",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 8: Chụp cộng hưởng từ",
+"en": "Tiny magnets in the body",
+"n": "Vì sao phải tháo đồng hồ, chìa khoá trước khi vào phòng MRI?",
+"ne": ""
+},
+{
+"id": "nFkBhUYynUw",
+"t": "Science Museum – How does an MRI machine work?",
+"en": "How MRI works",
+"n": "What do the radio waves do to the protons?",
 "ne": ""
 }
 ]
