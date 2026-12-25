@@ -1,4 +1,4 @@
-/* Game Vật lí 10 (khóa k11…k45, bài '101.1' … '104.5'). Mỗi màn có `sol` = đáp án mẫu để tự kiểm tra. */
+/* Game Vật lí 10 (khóa k11…k72, bài '101.1' … '107.2'). Mỗi màn có `sol` = đáp án mẫu để tự kiểm tra. */
 (function () {
   const g = 9.8, fm = (x, d = 2) => GK.fmt(x, d);
 
@@ -521,7 +521,104 @@
       else GK.txt(c, p === 1 ? '❓' : '', 690, 275, { a: 'center', s: 60 });
       head(c, lv.t); big(c, lv, v); } });
 
-  window.K10_GAMES = ['k11', 'k12', 'k13', 'k21', 'k22', 'k23', 'k24', 'k25', 'k26', 'k27', 'k28', 'k29', 'k31', 'k32', 'k33', 'k34', 'k35', 'k36', 'k37', 'k38', 'k39', 'k40', 'k41', 'k42', 'k43', 'k44', 'k45'];
+  calc('k51', { lesson: '105.1', icon: '🧤', title: 'Thủ môn xung lượng', desc: 'Tính động lượng, xung lượng và lực.',
+    en: ['Impulse keeper', 'Momentum, impulse and force.'], act: '⚽ Sút / Kick', dur: 1.2,
+    tip: '<p><b>p = m·v</b>; <b>F·Δt = Δp</b>. Thời gian chạm càng dài, lực càng nhỏ.</p>',
+    levels: [
+      { vi: 'Bóng 0,4 kg bay 20 m/s. Động lượng p = ?', en: '0.4 kg at 20 m/s.', t: 'm = 0,4 kg · v = 20 m/s', u: ['p', 0, 20, 1, 'kg·m/s'], sol: [8], tol: 0 },
+      { vi: 'Lực 100 N đá bóng trong 0,05 s. Xung lượng = ?', en: '100 N for 0.05 s.', t: 'F = 100 N · Δt = 0,05 s', u: ['F·Δt', 0, 20, 1, 'N·s'], sol: [5], tol: 0 },
+      { vi: 'Thủ môn bắt dính bóng có p = 8 kg·m/s trong 0,1 s. Lực F = ?', en: 'Stop p = 8 in 0.1 s.', t: 'p = 8 kg·m/s · Δt = 0,1 s', u: ['F', 0, 200, 5, 'N'], sol: [80], tol: 0 },
+      { vi: 'Bóng 0,2 kg đập tường 10 m/s, bật lại 8 m/s. |Δp| = ?', en: 'Rebound: |Δp|.', t: 'm = 0,2 kg · v: 10 → −8 m/s', u: ['|Δp|', 0, 6, .2, 'kg·m/s'], sol: [3.6], tol: 0 },
+      { vi: 'Người 60 kg dừng từ 15 m/s. Lực lên người chỉ được 3000 N thì Δt = ?', en: 'Find the contact time.', t: 'm = 60 kg · v = 15 m/s · F = 3000 N', u: ['Δt', 0, 1, .05, 's'], sol: [.3], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const q = p === null ? 0 : p, x = 150 + 560 * q;
+      GK.line(c, [[0, 370], [960, 370]], '#475569', 5); GK.txt(c, '🥅', 780, 340, { s: 120 }); GK.txt(c, '🧤', 750, 300, { s: 60 });
+      GK.txt(c, '⚽', Math.min(x, 700), 360 - 120 * Math.sin(Math.PI * q * .8), { s: 52 }); head(c, lv.t); big(c, lv, v); } });
+
+  calc('k52', { lesson: '105.2', icon: '💥', title: 'Phá đề va chạm', desc: 'Bảo toàn động lượng.',
+    en: ['Collision solver', 'Conservation of momentum.'], act: '💥 Va chạm / Collide', dur: 1.6,
+    tip: '<p>Hệ kín: tổng động lượng không đổi. Va chạm mềm: <b>V = m₁v₁/(m₁+m₂)</b> (vật 2 đứng yên).</p>',
+    levels: [
+      { vi: 'Xe 1 kg chạy 3 m/s va mềm vào xe 2 kg đứng yên. V = ?', en: 'Sticking collision.', t: 'm₁ = 1 kg · v₁ = 3 m/s · m₂ = 2 kg', u: ['V', 0, 5, .5, 'm/s'], sol: [1], tol: 0 },
+      { vi: 'Xe 2 kg chạy 6 m/s va mềm vào xe 4 kg đứng yên. V = ?', en: 'Sticking collision.', t: 'm₁ = 2 kg · v₁ = 6 m/s · m₂ = 4 kg', u: ['V', 0, 6, .5, 'm/s'], sol: [2], tol: 0 },
+      { vi: 'Lò xo đẩy hai xe đứng yên; xe 3 kg chạy 2 m/s. Tốc độ xe 2 kg?', en: 'Recoil: the 2 kg cart.', t: 'M = 3 kg · V = 2 m/s · m = 2 kg', u: ['v', 0, 8, .5, 'm/s'], sol: [3], tol: 0 },
+      { vi: 'Súng 5 kg bắn đạn 0,02 kg với 500 m/s. Tốc độ súng giật?', en: 'Rifle recoil speed.', t: 'm = 0,02 kg · v = 500 m/s · M = 5 kg', u: ['V', 0, 10, .5, 'm/s'], sol: [2], tol: 0 },
+      { vi: 'Người 50 kg chạy 4 m/s nhảy lên xe trượt 30 kg đứng yên. V = ?', en: 'Jump onto a sled.', t: '50 kg · 4 m/s · xe 30 kg', u: ['V', 0, 6, .5, 'm/s'], sol: [2.5], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const q = p === null ? 0 : p, a = 150 + 300 * Math.min(1, 2 * q), b = 520, d = q > .5 ? (q - .5) * 260 : 0;
+      GK.line(c, [[0, 350], [960, 350]], '#475569', 5); GK.rect(c, a + d, 270, 130, 70, '#93c5fd', '#1e3a8a', 10); GK.rect(c, b + d * 1.2, 270, 130, 70, '#fdba74', '#9a3412', 10);
+      GK.txt(c, q > .48 && q < .62 ? '💥' : '', 565, 260, { s: 60 }); head(c, lv.t); big(c, lv, v); } });
+
+  calc('k53', { lesson: '105.3', icon: '⏱️', title: 'Phòng thí nghiệm đệm khí', desc: 'Đọc cổng quang, tính động lượng.',
+    en: ['Air track lab', 'Light gates and momentum.'], act: '⏱️ Đo / Measure', dur: 1.6,
+    tip: '<p><b>v = d/t</b>; <b>p = m·v</b>. Nhớ đổi cm ra m.</p>',
+    levels: [
+      { vi: 'Tấm chắn 5 cm che cổng quang 0,1 s. v = ?', en: 'd = 5 cm, t = 0.1 s.', t: 'd = 5 cm · t = 0,100 s', u: ['v', 0, 2, .1, 'm/s'], sol: [.5], tol: 0 },
+      { vi: 'd = 5 cm, t = 0,125 s. v = ?', en: 't = 0.125 s.', t: 'd = 5 cm · t = 0,125 s', u: ['v', 0, 2, .1, 'm/s'], sol: [.4], tol: 0 },
+      { vi: 'Xe 0,3 kg chạy 0,4 m/s. Động lượng p = ?', en: '0.3 kg at 0.4 m/s.', t: 'm = 0,3 kg · v = 0,4 m/s', u: ['p', 0, .5, .01, 'kg·m/s'], sol: [.12], tol: 0 },
+      { vi: 'm₁ = 0,2 kg (0,5 m/s) dính vào m₂ = 0,3 kg đứng yên. V = ?', en: 'Common velocity.', t: '0,2 kg · 0,5 m/s + 0,3 kg', u: ['V', 0, 1, .05, 'm/s'], sol: [.2], tol: 0 },
+      { vi: 'Hai xe dính nhau chạy 0,2 m/s, d = 5 cm. Thời gian che cổng t = ?', en: 'Predict the time.', t: 'V = 0,2 m/s · d = 5 cm', u: ['t', 0, 1, .05, 's'], sol: [.25], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const q = p === null ? 0 : p, x = 90 + 620 * q;
+      GK.rect(c, 60, 300, 840, 30, '#cbd5e1', '#475569', 6); [330, 640].forEach(g => { GK.line(c, [[g - 25, 300], [g - 25, 190], [g + 25, 190], [g + 25, 300]], '#111827', 7); });
+      GK.rect(c, x, 262, 120, 36, '#93c5fd', '#1e3a8a', 6); GK.rect(c, x + 40, 215, 40, 30, '#111827', '#000', 3); GK.line(c, [[x + 60, 245], [x + 60, 262]], '#111827', 4); head(c, lv.t); big(c, lv, v); } });
+
+  calc('k61', { lesson: '106.1', icon: '🎡', title: 'Vòng quay may mắn', desc: 'Góc rađian, tốc độ góc, chu kì.',
+    en: ['Spinning wheel', 'Radians, angular speed, period.'], act: '🎡 Quay / Spin', dur: 1.8,
+    tip: '<p><b>θ = s/r</b>; <b>ω = θ/t</b>; <b>v = ω·r</b>; <b>f = 1/T</b>.</p>',
+    levels: [
+      { vi: 'Cung dài 5 m, bán kính 2 m. Góc θ = ? (rad)', en: 'Arc 5 m, radius 2 m.', t: 's = 5 m · r = 2 m', u: ['θ', 0, 6, .5, 'rad'], sol: [2.5], tol: 0 },
+      { vi: 'ω = 4 rad/s, r = 0,5 m. Tốc độ v = ?', en: 'v = ωr.', t: 'ω = 4 rad/s · r = 0,5 m', u: ['v', 0, 10, .5, 'm/s'], sol: [2], tol: 0 },
+      { vi: 'Quạt quay 300 vòng/phút. Tần số f = ?', en: '300 rev/min.', t: '300 vòng/phút', u: ['f', 0, 20, 1, 'Hz'], sol: [5], tol: 0 },
+      { vi: 'Vật quay 4 vòng mỗi giây. Chu kì T = ?', en: '4 rev/s.', t: 'f = 4 Hz', u: ['T', 0, 1, .05, 's'], sol: [.25], tol: 0 },
+      { vi: 'Kim phút dài 5 cm, kim giờ 4 cm. Đầu kim phút nhanh gấp mấy lần đầu kim giờ?', en: 'Ratio of tip speeds.', t: 'r phút = 5 cm · r giờ = 4 cm', u: ['tỉ số', 0, 30, 1, 'lần'], sol: [15], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const q = p === null ? 0 : p, a = q * Math.PI * 4;
+      for (let i = 0; i < 8; i++) { const t = a + i * Math.PI / 4; GK.line(c, [[480, 260], [480 + 140 * Math.cos(t), 260 + 140 * Math.sin(t)]], '#94a3b8', 4); GK.txt(c, '●', 480 + 140 * Math.cos(t), 270 + 140 * Math.sin(t), { a: 'center', s: 30, c: i % 2 ? '#e11d48' : '#2563eb' }); }
+      GK.txt(c, '▼', 480, 105, { a: 'center', s: 36, c: '#16a34a' }); head(c, lv.t); big(c, lv, v); } });
+
+  calc('k62', { lesson: '106.2', icon: '🏎️', title: 'Tay đua vào cua', desc: 'Lực và gia tốc hướng tâm.',
+    en: ['Cornering racer', 'Centripetal force and acceleration.'], act: '🏎️ Vào cua / Turn', dur: 1.8,
+    tip: '<p><b>a = v²/r = ω²r</b>; <b>F = m·a</b>. Lấy g = 10 m/s².</p>',
+    levels: [
+      { vi: 'v = 6 m/s, r = 3 m. Gia tốc hướng tâm a = ?', en: 'v = 6, r = 3.', t: 'v = 6 m/s · r = 3 m', u: ['a', 0, 30, 1, 'm/s²'], sol: [12], tol: 0 },
+      { vi: 'm = 0,2 kg, ω = 5 rad/s, r = 0,8 m. F = ?', en: 'F = mω²r.', t: 'm = 0,2 kg · ω = 5 rad/s · r = 0,8 m', u: ['F', 0, 20, 1, 'N'], sol: [4], tol: 0 },
+      { vi: 'Xe 1000 kg chạy 20 m/s vào cua r = 100 m. Lực hướng tâm F = ? (kN)', en: '1000 kg, 20 m/s, 100 m.', t: 'm = 1000 kg · v = 20 m/s · r = 100 m', u: ['F', 0, 20, 1, 'kN'], sol: [4], tol: 0 },
+      { vi: 'Xe 1200 kg qua cầu vồng R = 50 m với 10 m/s. Áp lực N = ? (N)', en: 'Hump bridge.', t: 'm = 1200 kg · v = 10 m/s · R = 50 m', u: ['N', 0, 15000, 100, 'N'], sol: [9600], tol: 0 },
+      { vi: 'Đỉnh cầu R = 40 m: tốc độ bằng bao nhiêu thì xe “nhẹ bỗng” (N = 0)?', en: 'Speed for N = 0.', t: 'R = 40 m · g = 10 m/s²', u: ['v', 0, 30, 1, 'm/s'], sol: [20], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const q = p === null ? 0 : p, a = Math.PI * (1 - .85 * q), x = 480 + 280 * Math.cos(a), y = 390 - 240 * Math.sin(a);
+      const pts = []; for (let i = 0; i <= 30; i++) { const t = Math.PI * i / 30; pts.push([480 + 280 * Math.cos(t), 390 - 240 * Math.sin(t)]); }
+      GK.line(c, pts, '#475569', 10); GK.txt(c, '🏎️', x, y - 5, { a: 'center', s: 48 }); GK.txt(c, '✚', 480, 395, { a: 'center', s: 30 }); head(c, lv.t); big(c, lv, v); } });
+
+  calc('k71', { lesson: '107.1', icon: '🌀', title: 'Thợ chỉnh lò xo', desc: 'Định luật Hooke F = kΔl.',
+    en: ['Spring tuner', 'Hooke’s law.'], act: '🌀 Treo / Hang', dur: 1.4,
+    tip: '<p><b>F = k·Δl</b> (Δl đổi ra mét). Lấy g = 10 m/s².</p>',
+    levels: [
+      { vi: 'k = 100 N/m, dãn 4 cm. Lực đàn hồi F = ?', en: '100 N/m, 4 cm.', t: 'k = 100 N/m · Δl = 4 cm', u: ['F', 0, 20, 1, 'N'], sol: [4], tol: 0 },
+      { vi: 'Lực 12 N làm dãn 3 cm. Độ cứng k = ?', en: '12 N, 3 cm.', t: 'F = 12 N · Δl = 3 cm', u: ['k', 0, 800, 20, 'N/m'], sol: [400], tol: 0 },
+      { vi: 'k = 250 N/m treo vật 1 kg. Độ dãn Δl = ? (cm)', en: '1 kg on 250 N/m.', t: 'k = 250 N/m · m = 1 kg', u: ['Δl', 0, 15, 1, 'cm'], sol: [4], tol: 0 },
+      { vi: 'l₀ = 20 cm, k = 125 N/m, kéo 10 N. Chiều dài l = ? (cm)', en: 'Find the length.', t: 'l₀ = 20 cm · k = 125 N/m · F = 10 N', u: ['l', 0, 50, 1, 'cm'], sol: [28], tol: 0 },
+      { vi: 'Treo vật lò xo dài 17 cm, đặt vật lên trên dài 13 cm. l₀ = ?', en: 'Natural length.', t: 'l treo = 17 cm · l nén = 13 cm', u: ['l₀', 0, 30, 1, 'cm'], sol: [15], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const q = p === null ? 0 : p, L = 130 + 110 * q + (p === 1 ? 0 : 0), n = 14, pts = [[480, 60]];
+      for (let i = 0; i < n; i++) pts.push([480 + (i % 2 ? 36 : -36), 60 + L * (i + .5) / n]); pts.push([480, 60 + L]);
+      GK.line(c, [[360, 60], [600, 60]], '#334155', 10); GK.line(c, pts, '#475569', 5); GK.rect(c, 435, 60 + L, 90, 80, '#fdba74', '#9a3412', 8); head(c, lv.t); big(c, lv, v); } });
+
+  calc('k72', { lesson: '107.2', icon: '🤿', title: 'Thợ lặn thám hiểm', desc: 'Áp suất và khối lượng riêng.',
+    en: ['Deep diver', 'Pressure and density.'], act: '🤿 Lặn / Dive', dur: 1.8,
+    tip: '<p><b>p = F/S</b>; <b>Δp = ρ·g·Δh</b>; nước: ρ = 1000 kg/m³, g = 10 m/s².</p>',
+    levels: [
+      { vi: 'Áp lực 600 N lên diện tích 0,03 m². p = ? (kPa)', en: '600 N on 0.03 m².', t: 'F = 600 N · S = 0,03 m²', u: ['p', 0, 50, 1, 'kPa'], sol: [20], tol: 0 },
+      { vi: 'Khối sắt 39 kg, thể tích 0,005 m³. ρ = ?', en: 'Density.', t: 'm = 39 kg · V = 0,005 m³', u: ['ρ', 0, 12000, 100, 'kg/m³'], sol: [7800], tol: 0 },
+      { vi: 'Áp suất do nước ở độ sâu 5 m? (kPa)', en: 'Water pressure at 5 m.', t: 'h = 5 m', u: ['p', 0, 200, 5, 'kPa'], sol: [50], tol: 0 },
+      { vi: 'Áp suất toàn phần ở độ sâu 20 m (pₐ = 100 kPa)?', en: 'Total pressure at 20 m.', t: 'h = 20 m · pₐ = 100 kPa', u: ['p', 0, 500, 10, 'kPa'], sol: [300], tol: 0 },
+      { vi: 'Áp suất nước tăng thêm 150 kPa thì lặn sâu thêm bao nhiêu mét?', en: 'Find Δh.', t: 'Δp = 150 kPa', u: ['Δh', 0, 30, 1, 'm'], sol: [15], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const q = p === null ? 0 : p;
+      GK.rect(c, 250, 90, 460, 310, '#bae6fd', '#0369a1', 6); GK.txt(c, '🤿', 480, 140 + 220 * q, { a: 'center', s: 70 }); GK.txt(c, '🐠', 300, 260, { s: 36 }); GK.txt(c, '🐙', 640, 370, { s: 40 }); head(c, lv.t); big(c, lv, v); } });
+
+  window.K10_GAMES = ['k11', 'k12', 'k13', 'k21', 'k22', 'k23', 'k24', 'k25', 'k26', 'k27', 'k28', 'k29', 'k31', 'k32', 'k33', 'k34', 'k35', 'k36', 'k37', 'k38', 'k39', 'k40', 'k41', 'k42', 'k43', 'k44', 'k45', 'k51', 'k52', 'k53', 'k61', 'k62', 'k71', 'k72'];
   /* Dùng cho kiểm tra tự động: đáp án mẫu của mọi màn phải được chấm đúng */
   window.K10_SELFTEST = () => window.K10_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();

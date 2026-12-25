@@ -8292,6 +8292,2815 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 105,
+"grade": 10,
+"n": 5,
+"color": "#e11d48",
+"icon": "💥",
+"title": "Động lượng",
+"en": "Momentum",
+"desc": "Động lượng, xung lượng của lực, định luật bảo toàn động lượng và thí nghiệm va chạm.",
+"lessons": [
+{
+"id": "105.1",
+"title": "Động lượng",
+"sim": null,
+"phet": [
+[
+"Va chạm · Collision Lab",
+"collision-lab",
+"Đổi khối lượng và vận tốc của hai vật, đọc vectơ động lượng trước và sau va chạm."
+],
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Đẩy thùng nhẹ và thùng nặng cùng một lực trong cùng thời gian: động lượng tăng như nhau không?"
+]
+],
+"en": {
+"title": "Momentum",
+"sum": "Momentum p = mv is a vector with the direction of the velocity, measured in kg·m/s. The impulse F·Δt of a force equals the change in momentum it produces. For a given change in momentum, a longer contact time means a smaller average force.",
+"vocab": [
+[
+"động lượng",
+"momentum"
+],
+[
+"xung lượng của lực",
+"impulse"
+],
+[
+"khối lượng",
+"mass"
+],
+[
+"vận tốc",
+"velocity"
+],
+[
+"đại lượng vectơ",
+"vector quantity"
+],
+[
+"độ biến thiên",
+"change"
+],
+[
+"tương tác",
+"interaction"
+],
+[
+"va chạm",
+"collision"
+],
+[
+"lực trung bình",
+"average force"
+],
+[
+"thời gian va chạm",
+"contact time"
+],
+[
+"túi khí",
+"airbag"
+],
+[
+"dây an toàn",
+"seat belt"
+],
+[
+"chiều dương",
+"positive direction"
+],
+[
+"bật ngược",
+"rebound"
+]
+]
+},
+"goal": "p = mv; xung lượng F.Δt; liên hệ F.Δt = Δp.",
+"html": "<div class=\"prose\">\n<h3>1. Động lượng</h3><p><b>p = mv</b> (vectơ), đơn vị kg·m/s.</p>\n<h3>2. Xung lượng của lực</h3><p><b>F.Δt</b>, đơn vị N·s.</p>\n<h3>3. Liên hệ</h3><p><b>F.Δt = Δp</b>;  F = Δp/Δt.</p>\n<h3>4. Ví dụ</h3><p>Bóng 0,2 kg đập tường 10 m/s, bật lại 8 m/s: |Δp| = 3,6 kg·m/s.</p></div>",
+"ex": [
+{
+"q": "Xe tải 5 tấn và ô tô 1 tấn cùng chạy 36 km/h. Tính động lượng mỗi xe.",
+"en": [
+"A 5 t truck and a 1 t car both move at 36 km/h. Find each momentum.",
+"",
+""
+],
+"sol": "<p>v=<span class=\"fr\"><span>36</span><span>3,6</span></span>=10 m/s</p><p>p<sub>1</sub>=5000×10=50000 kg·m/s</p><p>p<sub>2</sub>=1000×10=10000 kg·m/s</p><p><b>Đáp số:</b> p₁ = 5·10⁴ kg·m/s;  p₂ = 1·10⁴ kg·m/s</p>",
+"hint": "Đổi km/h ra m/s rồi p = mv."
+},
+{
+"q": "Quả bóng 0,2 kg đập vuông góc vào tường với tốc độ 10 m/s và bật ngược ra với tốc độ 8 m/s. Tính độ lớn độ biến thiên động lượng.",
+"en": [
+"A 0.2 kg ball hits a wall at 10 m/s and rebounds at 8 m/s. Find the magnitude of its momentum change.",
+"",
+""
+],
+"sol": "<p>Chọn chiều dương là chiều bóng bay tới:</p><p>Δp=m(−8)−m(10)=0,2×(−18)=−3,6 kg·m/s</p><p><b>Đáp số:</b> |Δp| = 3,6 kg·m/s, hướng ra xa tường</p>",
+"hint": "Chọn chiều dương; bật ngược thì v đổi dấu."
+},
+{
+"q": "Tường tác dụng lên quả bóng ở ví dụ 2 trong 0,05 s. Tính lực trung bình của tường.",
+"en": [
+"The wall in example 2 acts for 0.05 s. Find the average force on the ball.",
+"",
+""
+],
+"sol": "<p>F=<span class=\"fr\"><span>Δp</span><span>Δt</span></span>=<span class=\"fr\"><span>3,6</span><span>0,05</span></span>=72 N</p><p>Lực hướng từ tường ra ngoài.</p><p><b>Đáp số:</b> F = 72 N</p>",
+"hint": "F = Δp/Δt."
+},
+{
+"q": "Quả bóng gôn 46 g đang nằm yên, sau cú đánh bay đi với tốc độ 70 m/s. Thời gian gậy chạm bóng 0,5·10⁻³ s. Tính xung lượng và lực trung bình.",
+"en": [
+"A 46 g golf ball at rest leaves at 70 m/s after 0.5 ms of contact. Find the impulse and average force.",
+"",
+""
+],
+"sol": "<p>F.Δt=m v−0=0,046×70=3,22 N·s</p><p>F=<span class=\"fr\"><span>3,22</span><span>0,5×10<sup>−3</sup></span></span>=6440 N</p><p><b>Đáp số:</b> Xung lượng 3,22 N·s;  F = 6 440 N</p>",
+"hint": "Δp = mv − 0."
+},
+{
+"q": "Một quả bóng tennis 0,060 kg được giao với tốc độ 55 m/s; vợt chạm bóng 4 ms. Ước tính lực trung bình. (Giancoli, Example 7-1)",
+"en": [
+"A 0.060 kg tennis ball is served at 55 m/s; contact lasts 4 ms. Estimate the average force.",
+"",
+""
+],
+"sol": "<p>Δp=0,060×55=3,3 kg·m/s</p><p>F=<span class=\"fr\"><span>3,3</span><span>0,004</span></span>≈825 N</p><p>Lớn hơn trọng lượng của một người 60 kg.</p><p><b>Đáp số:</b> F ≈ 800 N</p>",
+"hint": "p = mv; đổi ms ra s."
+},
+{
+"q": "Người 60 kg ngồi trong ô tô đang chạy 15 m/s thì xe đâm vào vật cản và dừng lại. Tính lực trung bình lên người: a) không có túi khí, dừng sau 0,03 s; b) có túi khí và dây an toàn, dừng sau 0,3 s.",
+"en": [
+"A 60 kg passenger stops from 15 m/s in 0.03 s without an airbag, or in 0.3 s with one. Find the average forces.",
+"",
+""
+],
+"sol": "<p>Δp=60×15=900 kg·m/s</p><p>F<sub>1</sub>=<span class=\"fr\"><span>900</span><span>0,03</span></span>=30000 N</p><p>F<sub>2</sub>=<span class=\"fr\"><span>900</span><span>0,3</span></span>=3000 N</p><p><b>Đáp số:</b> Có túi khí: lực nhỏ đi 10 lần</p>",
+"hint": "Δp như nhau, Δt khác nhau."
+}
+],
+"quiz": [
+{
+"q": "Động lượng của vật được tính bằng",
+"o": [
+"p=m v",
+"p=m <span class=\"fr\"><span>v<sup>2</sup></span><span>2</span></span>",
+"p=m/v",
+"p=m a"
+],
+"a": 0,
+"e": "Mục I.",
+"en": [
+"Momentum is given by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 2 kg chuyển động 3 m/s có động lượng",
+"o": [
+"6 kg·m/s",
+"9 kg·m/s",
+"1,5 kg·m/s",
+"18 kg·m/s"
+],
+"a": 0,
+"e": "2 × 3.",
+"en": [
+"2 kg at 3 m/s has momentum",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực 50 N tác dụng trong 0,2 s gây xung lượng",
+"o": [
+"250 N·s",
+"10 N·s",
+"100 N·s",
+"0,004 N·s"
+],
+"a": 1,
+"e": "50 × 0,2.",
+"en": [
+"50 N for 0.2 s gives an impulse of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bóng khối lượng m bay tốc độ v đập vuông góc vào tường rồi bật ngược với cùng tốc độ. Độ lớn Δp là",
+"o": [
+"0",
+"mv",
+"mv/2",
+"2mv"
+],
+"a": 3,
+"e": "m(v + v).",
+"en": [
+"A ball rebounds at the same speed. |Δp| =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thủ môn co tay lại khi bắt bóng để",
+"o": [
+"tăng động lượng của bóng",
+"giảm độ biến thiên động lượng",
+"tăng thời gian, giảm lực lên tay",
+"tăng xung lượng"
+],
+"a": 2,
+"e": "F = Δp/Δt.",
+"en": [
+"A keeper gives with the ball to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "105.2",
+"title": "Định luật bảo toàn động lượng",
+"sim": null,
+"phet": [
+[
+"Va chạm · Collision Lab",
+"collision-lab",
+"Chỉnh độ đàn hồi từ 100% về 0%: đại lượng nào không đổi, đại lượng nào giảm?"
+],
+[
+"Công viên trượt · Energy Skate Park",
+"energy-skate-park-basics",
+"Quan sát biểu đồ năng lượng: ma sát làm động năng chuyển thành nhiệt năng."
+]
+],
+"en": {
+"title": "Conservation of momentum",
+"sum": "In an isolated system the total momentum is conserved. In an elastic collision kinetic energy is also conserved; in a perfectly inelastic collision the objects stick together and some kinetic energy is lost. Recoil and rocket propulsion follow from the same law.",
+"vocab": [
+[
+"hệ kín / hệ cô lập",
+"isolated system"
+],
+[
+"nội lực",
+"internal force"
+],
+[
+"ngoại lực",
+"external force"
+],
+[
+"bảo toàn",
+"conserved"
+],
+[
+"động lượng toàn phần",
+"total momentum"
+],
+[
+"va chạm đàn hồi",
+"elastic collision"
+],
+[
+"va chạm mềm",
+"perfectly inelastic collision"
+],
+[
+"chuyển động phản lực",
+"recoil / jet propulsion"
+],
+[
+"tên lửa",
+"rocket"
+],
+[
+"súng giật",
+"gun recoil"
+],
+[
+"đệm khí",
+"air track"
+],
+[
+"đạn nổ",
+"explosion"
+],
+[
+"dính vào nhau",
+"stick together"
+],
+[
+"động năng",
+"kinetic energy"
+]
+]
+},
+"goal": "Hệ kín; bảo toàn động lượng; va chạm đàn hồi và va chạm mềm.",
+"html": "<div class=\"prose\">\n<h3>1. Hệ kín</h3><p>Không có ngoại lực hoặc ngoại lực cân bằng.</p>\n<h3>2. Định luật</h3><p><b>m₁v₁ + m₂v₂ = m₁v₁' + m₂v₂'</b> (tổng vectơ).</p>\n<h3>3. Va chạm</h3><p>Đàn hồi: bảo toàn cả động năng. Mềm: hai vật dính nhau, mất một phần động năng.</p>\n<h3>4. Phản lực</h3><p>Súng giật, tên lửa, con mực.</p></div>",
+"ex": [
+{
+"q": "Xe A 1 kg chạy 3 m/s va vào xe B 2 kg đang đứng yên, hai xe dính vào nhau. Tính vận tốc sau va chạm.",
+"en": [
+"Cart A (1 kg, 3 m/s) sticks to cart B (2 kg) at rest. Find their common velocity.",
+"",
+""
+],
+"sol": "<p>m<sub>1</sub> v<sub>1</sub>=(m<sub>1</sub>+m<sub>2</sub>)V</p><p>V=1×<span class=\"fr\"><span>3</span><span>3</span></span>=1 m/s</p><p><b>Đáp số:</b> V = 1 m/s, cùng chiều xe A</p>",
+"hint": "Va chạm mềm: chia cho tổng khối lượng."
+},
+{
+"q": "Với ví dụ 1, tính phần động năng đã chuyển thành dạng năng lượng khác.",
+"en": [
+"In example 1, how much kinetic energy is lost?",
+"",
+""
+],
+"sol": "<p>W<sub>đ</sub>=1×<span class=\"fr\"><span>3<sup>2</sup></span><span>2</span></span>=4,5 J</p><p>W<sub>đ</sub><sup>′</sup>=3×<span class=\"fr\"><span>1<sup>2</sup></span><span>2</span></span>=1,5 J</p><p>ΔW=4,5−1,5=3 J</p><p><b>Đáp số:</b> Mất 3 J (khoảng 67%)</p>",
+"hint": "Tính động năng trước và sau."
+},
+{
+"q": "Hai xe 2 kg và 3 kg đứng yên, giữa có lò xo bị nén. Khi lò xo bung ra, xe 3 kg chạy 2 m/s. Tính vận tốc xe 2 kg.",
+"en": [
+"A compressed spring pushes apart 2 kg and 3 kg carts at rest. The 3 kg cart moves at 2 m/s. Find the other velocity.",
+"",
+""
+],
+"sol": "<p>0=2×v<sub>1</sub><sup>′</sup>+3×2</p><p>v<sub>1</sub><sup>′</sup>=−3 m/s</p><p><b>Đáp số:</b> Xe 2 kg chạy 3 m/s theo chiều ngược lại</p>",
+"hint": "Ban đầu tổng động lượng bằng 0."
+},
+{
+"q": "Khẩu súng trường 5,0 kg bắn viên đạn 0,020 kg với tốc độ 620 m/s. Tính vận tốc giật lùi của súng. (Giancoli, Example 7-5)",
+"en": [
+"A 5.0 kg rifle shoots a 0.020 kg bullet at 620 m/s. Find the recoil velocity.",
+"",
+""
+],
+"sol": "<p>0=m<sub>đ</sub> v<sub>đ</sub>+M V</p><p>V=−<span class=\"fr\"><span>0,020×620</span><span>5,0</span></span>≈−2,5 m/s</p><p><b>Đáp số:</b> V ≈ 2,5 m/s, ngược chiều đạn</p>",
+"hint": "Đổi gam ra kg."
+},
+{
+"q": "Toa xe 10 000 kg chạy 24 m/s va vào toa giống hệt đang đứng yên, hai toa móc vào nhau. Tính tốc độ sau va chạm. (Giancoli, Example 7-3)",
+"en": [
+"A 10 000 kg railroad car at 24 m/s couples with an identical car at rest. Find their speed.",
+"",
+""
+],
+"sol": "<p>V=10000×<span class=\"fr\"><span>24</span><span>20000</span></span>=12 m/s</p><p><b>Đáp số:</b> V = 12 m/s</p>",
+"hint": "Khối lượng sau là tổng hai toa."
+},
+{
+"q": "Quả đạn 2 kg đang bay ngang 100 m/s thì nổ thành hai mảnh 1 kg. Một mảnh tiếp tục bay ngang cùng chiều với 250 m/s. Tính vận tốc mảnh kia.",
+"en": [
+"A 2 kg shell at 100 m/s explodes into two 1 kg pieces; one flies forward at 250 m/s. Find the other velocity.",
+"",
+""
+],
+"sol": "<p>2×100=1×250+1×v<sub>2</sub></p><p>v<sub>2</sub>=−50 m/s</p><p><b>Đáp số:</b> Mảnh kia bay ngược lại với tốc độ 50 m/s</p>",
+"hint": "Lưu ý dấu của vận tốc mảnh thứ hai."
+}
+],
+"quiz": [
+{
+"q": "Hệ kín là hệ",
+"o": [
+"chỉ có một vật",
+"không có ngoại lực hoặc ngoại lực cân bằng",
+"không có nội lực",
+"đứng yên"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"An isolated system",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong một hệ kín, đại lượng luôn bảo toàn là",
+"o": [
+"động lượng toàn phần",
+"động năng",
+"vận tốc của từng vật",
+"động lượng từng vật"
+],
+"a": 0,
+"e": "Định luật.",
+"en": [
+"Which is conserved in an isolated system?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong va chạm đàn hồi",
+"o": [
+"chỉ động lượng bảo toàn",
+"chỉ động năng bảo toàn",
+"không đại lượng nào bảo toàn",
+"động lượng và động năng đều bảo toàn"
+],
+"a": 3,
+"e": "Mục I.",
+"en": [
+"In an elastic collision",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 2 kg chạy 6 m/s va mềm vào vật 4 kg đứng yên. Vận tốc sau va chạm",
+"o": [
+"2 m/s",
+"3 m/s",
+"4 m/s",
+"6 m/s"
+],
+"a": 0,
+"e": "12/6.",
+"en": [
+"Common velocity?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Súng 4 kg bắn đạn 20 g với 600 m/s. Súng giật lùi với tốc độ",
+"o": [
+"12 m/s",
+"1,2 m/s",
+"0,3 m/s",
+"3 m/s"
+],
+"a": 3,
+"e": "0,02×600/4.",
+"en": [
+"Recoil speed?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "105.3",
+"title": "Thực hành: Động lượng trước và sau va chạm",
+"sim": null,
+"phet": [
+[
+"Va chạm · Collision Lab",
+"collision-lab",
+"Làm thí nghiệm ảo: đặt khối lượng, vận tốc, độ đàn hồi rồi kiểm tra tổng động lượng."
+],
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Bật/tắt ma sát để thấy vì sao cần đệm khí."
+]
+],
+"en": {
+"title": "Lab: collisions",
+"sum": "Gliders on a level air track collide. A light gate times an interrupt card of width d, giving v = d/t and p = mv. Within the experimental uncertainty the total momentum is the same before and after, for both sticking and spring collisions.",
+"vocab": [
+[
+"băng đệm khí",
+"air track"
+],
+[
+"bơm nén khí",
+"air blower"
+],
+[
+"xe trượt",
+"glider"
+],
+[
+"cổng quang điện",
+"light gate / photogate"
+],
+[
+"đồng hồ hiện số",
+"digital timer"
+],
+[
+"tấm chắn sáng",
+"interrupt card"
+],
+[
+"cân điện tử",
+"electronic balance"
+],
+[
+"quả nặng",
+"added mass"
+],
+[
+"lò xo",
+"spring"
+],
+[
+"va chạm mềm",
+"inelastic collision"
+],
+[
+"va chạm đàn hồi",
+"elastic collision"
+],
+[
+"bảng số liệu",
+"data table"
+],
+[
+"sai số tỉ đối",
+"relative uncertainty"
+],
+[
+"ma sát",
+"friction"
+]
+]
+},
+"goal": "Đo vận tốc bằng cổng quang; so sánh tổng động lượng trước và sau va chạm.",
+"html": "<div class=\"prose\">\n<h3>1. Dụng cụ</h3><p>Băng đệm khí, hai xe, hai cổng quang điện, đồng hồ hiện số, cân, lò xo.</p>\n<h3>2. Cách đo</h3><p><b>v = d/t</b>; <b>p = mv</b>.</p>\n<h3>3. Hai thí nghiệm</h3><p>Va chạm mềm (hai xe dính nhau) và hai xe bật ra nhờ lò xo.</p>\n<h3>4. Kết luận</h3><p>Tổng động lượng bảo toàn trong phạm vi sai số.</p></div>",
+"ex": [
+{
+"q": "Tấm chắn rộng 5,0 cm che cổng quang trong 0,125 s. Tính tốc độ xe.",
+"en": [
+"A 5.0 cm card blocks a gate for 0.125 s. Find the speed.",
+"",
+""
+],
+"sol": "<p>v=<span class=\"fr\"><span>d</span><span>t</span></span>=<span class=\"fr\"><span>0,050</span><span>0,125</span></span>=0,40 m/s</p><p><b>Đáp số:</b> v = 0,40 m/s</p>",
+"hint": "v = d/t, đổi cm ra m."
+},
+{
+"q": "Xe khối lượng 0,300 kg qua cổng quang với tốc độ 0,40 m/s. Tính động lượng.",
+"en": [
+"Find the momentum of a 0.300 kg glider at 0.40 m/s.",
+"",
+""
+],
+"sol": "<p>p=0,300×0,40=0,12 kg·m/s</p><p><b>Đáp số:</b> p = 0,12 kg·m/s</p>",
+"hint": "p = mv."
+},
+{
+"q": "Va chạm mềm: m₁ = 0,200 kg, m₂ = 0,300 kg đứng yên, d = 5,0 cm, t₁ = 0,100 s. Dự đoán thời gian t′ hai xe dính nhau che cổng 2.",
+"en": [
+"m₁ = 0.200 kg hits m₂ = 0.300 kg at rest and sticks; t₁ = 0.100 s. Predict the time at gate 2.",
+"",
+""
+],
+"sol": "<p>v<sub>1</sub>=<span class=\"fr\"><span>0,05</span><span>0,100</span></span>=0,50 m/s</p><p>V=0,200×<span class=\"fr\"><span>0,50</span><span>0,500</span></span>=0,20 m/s</p><p>t<sup>′</sup>=<span class=\"fr\"><span>0,05</span><span>0,20</span></span>=0,25 s</p><p><b>Đáp số:</b> t′ = 0,25 s</p>",
+"hint": "Tính V rồi t′ = d/V."
+},
+{
+"q": "Thí nghiệm lò xo: m₁ = 0,250 kg, m₂ = 0,500 kg; d = 5,0 cm; t₁ = 0,100 s, t₂ = 0,200 s. Kiểm tra bảo toàn động lượng.",
+"en": [
+"Spring experiment: check conservation of momentum from the times.",
+"",
+""
+],
+"sol": "<p>v<sub>1</sub>=0,50 m/s      v<sub>2</sub>=0,25 m/s</p><p>p<sub>1</sub>=0,250×0,50=0,125      p<sub>2</sub>=0,500×0,25=0,125</p><p>Hai động lượng bằng nhau, ngược chiều: tổng bằng 0.</p><p><b>Đáp số:</b> Định luật được nghiệm đúng</p>",
+"hint": "Tính p từng xe rồi so sánh."
+},
+{
+"q": "Một lần đo được p = 0,150 kg·m/s và p′ = 0,144 kg·m/s. Tính độ sai lệch tỉ đối.",
+"en": [
+"p = 0.150 and p′ = 0.144 kg·m/s. Find the relative difference.",
+"",
+""
+],
+"sol": "<p>δ=<span class=\"fr\"><span>0,150−0,144</span><span>0,150</span></span>×100=4 %</p><p><b>Đáp số:</b> Sai lệch 4%: chấp nhận được</p>",
+"hint": "Chia độ lệch cho p."
+},
+{
+"q": "Vì sao trong thí nghiệm va chạm mềm, động năng sau va chạm chỉ bằng khoảng một nửa khi hai xe có khối lượng bằng nhau?",
+"en": [
+"Why does an inelastic collision of equal masses keep only half the kinetic energy?",
+"",
+""
+],
+"sol": "<p>V=<span class=\"fr\"><span>v</span><span>2</span></span></p><p>W<sub>đ</sub><sup>′</sup>=<span class=\"fr\"><span>2 m V<sup>2</sup></span><span>2</span></span>=m <span class=\"fr\"><span>v<sup>2</sup></span><span>4</span></span>=<span class=\"fr\"><span>W<sub>đ</sub></span><span>2</span></span></p><p>Phần còn lại làm chốt cắm lún vào sáp, sinh nhiệt.</p><p><b>Đáp số:</b> W′ = W/2</p>",
+"hint": "Với hai khối lượng bằng nhau V = v/2."
+}
+],
+"quiz": [
+{
+"q": "Băng đệm khí có tác dụng",
+"o": [
+"tăng khối lượng xe",
+"giảm ma sát",
+"đo thời gian",
+"đẩy xe chạy"
+],
+"a": 1,
+"e": "Đệm không khí.",
+"en": [
+"An air track",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ xe được tính bằng",
+"o": [
+"v=<span class=\"fr\"><span>d</span><span>t</span></span>",
+"v=<span class=\"fr\"><span>t</span><span>d</span></span>",
+"v=d.t",
+"v=m d"
+],
+"a": 0,
+"e": "d: bề rộng tấm chắn.",
+"en": [
+"The speed is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để xác định động lượng của xe cần đo",
+"o": [
+"lực và thời gian",
+"chỉ khối lượng",
+"chỉ vận tốc",
+"khối lượng và vận tốc"
+],
+"a": 3,
+"e": "p = mv.",
+"en": [
+"To find momentum we need",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tấm chắn 5 cm che cổng trong 0,10 s. Tốc độ xe là",
+"o": [
+"0,5 m/s",
+"2 m/s",
+"50 m/s",
+"0,005 m/s"
+],
+"a": 0,
+"e": "0,05/0,1.",
+"en": [
+"d = 5 cm, t = 0.10 s:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trước khi thí nghiệm, băng đệm khí phải",
+"o": [
+"hơi nghiêng",
+"thẳng đứng",
+"nằm ngang",
+"phủ dầu"
+],
+"a": 2,
+"e": "Để trọng lực không làm đổi v.",
+"en": [
+"The track must be",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Đơn vị của động lượng là",
+"o": [
+"N/s",
+"kg·m/s",
+"kg·m/s²",
+"J"
+],
+"a": 1,
+"e": "m × v.",
+"en": [
+"The unit of momentum is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Động lượng là đại lượng",
+"o": [
+"vô hướng, luôn dương",
+"vô hướng, có thể âm",
+"vectơ cùng hướng vận tốc",
+"vectơ cùng hướng lực"
+],
+"a": 2,
+"e": "Mục I.",
+"en": [
+"Momentum is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xung lượng của lực có đơn vị",
+"o": [
+"N/s",
+"N·m",
+"W",
+"N·s"
+],
+"a": 3,
+"e": "F.Δt.",
+"en": [
+"The unit of impulse is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ tăng gấp đôi thì động lượng của vật",
+"o": [
+"giảm một nửa",
+"không đổi",
+"tăng gấp đôi",
+"tăng gấp bốn"
+],
+"a": 2,
+"e": "p tỉ lệ v.",
+"en": [
+"Doubling the speed, momentum",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phát biểu SAI về động lượng",
+"o": [
+"là đại lượng vectơ",
+"chỉ phụ thuộc vận tốc của vật",
+"đơn vị kg·m/s",
+"đặc trưng cho khả năng truyền chuyển động"
+],
+"a": 1,
+"e": "Còn phụ thuộc khối lượng.",
+"en": [
+"Which is FALSE?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 0,5 kg có động lượng 6 kg·m/s. Tốc độ của vật là",
+"o": [
+"3 m/s",
+"6 m/s",
+"0,08 m/s",
+"12 m/s"
+],
+"a": 3,
+"e": "6/0,5.",
+"en": [
+"0.5 kg with p = 6 has speed",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Diện tích dưới đồ thị F–t cho biết",
+"o": [
+"xung lượng của lực",
+"công của lực",
+"công suất",
+"gia tốc"
+],
+"a": 0,
+"e": "F.Δt.",
+"en": [
+"The area under an F–t graph is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Va chạm mềm là va chạm trong đó sau va chạm hai vật",
+"o": [
+"bật ra xa nhau",
+"đứng yên",
+"dính vào nhau, cùng vận tốc",
+"đổi vận tốc cho nhau"
+],
+"a": 2,
+"e": "Mục II.",
+"en": [
+"In a perfectly inelastic collision the objects",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chuyển động nào là chuyển động phản lực?",
+"o": [
+"máy bay trực thăng",
+"con mực phụt nước",
+"ô tô chạy",
+"quả bóng nảy"
+],
+"a": 1,
+"e": "Phụt vật chất ra sau.",
+"en": [
+"Which is jet propulsion?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai xe giống nhau va đàn hồi, một xe đứng yên. Sau va chạm, xe đang chạy",
+"o": [
+"bật ngược lại",
+"chạy tiếp với v/2",
+"đứng lại",
+"không đổi vận tốc"
+],
+"a": 2,
+"e": "Đổi vận tốc cho nhau.",
+"en": [
+"Equal carts, elastic, one at rest. The moving cart",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai vật cùng khối lượng chạy ngược chiều cùng tốc độ. Tổng động lượng của hệ",
+"o": [
+"2mv",
+"0",
+"mv",
+"4mv"
+],
+"a": 1,
+"e": "Hai vectơ ngược nhau.",
+"en": [
+"Total momentum?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phát biểu SAI",
+"o": [
+"va chạm có thể coi là hệ kín",
+"nội lực không làm đổi tổng động lượng",
+"va chạm mềm bảo toàn động năng",
+"tên lửa chuyển động được trong chân không"
+],
+"a": 2,
+"e": "Mất động năng.",
+"en": [
+"Which is FALSE?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai người đứng yên trên băng đẩy nhau. Người khối lượng nhỏ hơn sẽ lùi",
+"o": [
+"chậm hơn",
+"cùng tốc độ",
+"không lùi",
+"nhanh hơn"
+],
+"a": 3,
+"e": "m₁v₁ = m₂v₂.",
+"en": [
+"Two skaters push apart. The lighter one moves",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thuyền đứng yên, người bước về phía bờ thì thuyền",
+"o": [
+"lùi ra xa bờ",
+"tiến vào bờ",
+"đứng yên",
+"chìm xuống"
+],
+"a": 0,
+"e": "Tổng động lượng bằng 0.",
+"en": [
+"As a person steps ashore, the boat",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cổng quang điện nối đồng hồ dùng để đo",
+"o": [
+"khối lượng",
+"lực",
+"thời gian tấm chắn đi qua",
+"gia tốc rơi tự do"
+],
+"a": 2,
+"e": "Chắn tia sáng.",
+"en": [
+"A light gate measures",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dụng cụ đo khối lượng xe là",
+"o": [
+"lực kế",
+"cân điện tử",
+"thước kẹp",
+"đồng hồ bấm giây"
+],
+"a": 1,
+"e": "Cân.",
+"en": [
+"The mass is measured with",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để tạo va chạm mềm giữa hai xe người ta dùng",
+"o": [
+"lò xo",
+"nam châm đẩy",
+"dây cao su",
+"chốt cắm và miếng sáp dính"
+],
+"a": 3,
+"e": "Hai xe dính nhau.",
+"en": [
+"For an inelastic collision use",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong va chạm mềm, sau va chạm cổng quang đo thời gian của",
+"o": [
+"xe 1 riêng",
+"hai xe dính nhau",
+"xe 2 riêng",
+"lò xo"
+],
+"a": 1,
+"e": "Chúng đi cùng nhau.",
+"en": [
+"After an inelastic collision the gate times",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nếu băng nghiêng về phía xe chuyển động tới thì tốc độ đo được sau va chạm",
+"o": [
+"không đổi",
+"bằng 0",
+"lớn hơn thực tế dự đoán",
+"âm"
+],
+"a": 2,
+"e": "Trọng lực làm xe nhanh dần.",
+"en": [
+"If the track slopes down ahead, the later speed is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lặp lại phép đo nhiều lần nhằm",
+"o": [
+"giảm sai số ngẫu nhiên",
+"loại bỏ sai số hệ thống",
+"tăng ma sát",
+"đổi định luật"
+],
+"a": 0,
+"e": "Lấy trung bình.",
+"en": [
+"Repeating measurements",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+},
+{
+"id": 106,
+"grade": 10,
+"n": 6,
+"color": "#0891b2",
+"icon": "🎡",
+"title": "Chuyển động tròn đều",
+"en": "Uniform circular motion",
+"desc": "Tốc độ góc, lực hướng tâm và gia tốc hướng tâm.",
+"lessons": [
+{
+"id": "106.1",
+"title": "Động học của chuyển động tròn đều",
+"sim": null,
+"phet": [
+[
+"Chuyển động quay · Ladybug Revolution",
+"rotation",
+"Đặt bọ ở gần tâm và xa tâm: so sánh ω và v."
+],
+[
+"Hấp dẫn và quỹ đạo · Gravity and Orbits",
+"gravity-and-orbits",
+"Đo thời gian Mặt Trăng quay một vòng: chu kì là bao nhiêu ngày?"
+]
+],
+"en": {
+"title": "Kinematics of uniform circular motion",
+"sum": "Angles are measured in radians, θ = s/r. In uniform circular motion the speed and angular speed ω = θ/t are constant, with v = ωr, T = 2π/ω and f = 1/T. The velocity is tangent to the circle and keeps changing direction.",
+"vocab": [
+[
+"chuyển động tròn đều",
+"uniform circular motion"
+],
+[
+"độ dịch chuyển góc",
+"angular displacement"
+],
+[
+"rađian",
+"radian"
+],
+[
+"cung tròn",
+"arc"
+],
+[
+"bán kính",
+"radius"
+],
+[
+"tốc độ",
+"speed"
+],
+[
+"tốc độ góc",
+"angular speed"
+],
+[
+"chu kì",
+"period"
+],
+[
+"tần số",
+"frequency"
+],
+[
+"héc",
+"hertz (Hz)"
+],
+[
+"tiếp tuyến",
+"tangent"
+],
+[
+"vận tốc tức thời",
+"instantaneous velocity"
+],
+[
+"vòng quay",
+"revolution"
+],
+[
+"quỹ đạo",
+"path / trajectory"
+]
+]
+},
+"goal": "Rađian; tốc độ góc; v = ω.r; chu kì, tần số; hướng của vận tốc.",
+"html": "<div class=\"prose\">\n<h3>1. Rađian</h3><p><b>θ = s/r</b>; 1 vòng = 2π rad.</p>\n<h3>2. Tốc độ góc</h3><p><b>ω = θ/t</b>; <b>v = ω.r</b>.</p>\n<h3>3. Chu kì, tần số</h3><p>T = 2π/ω = 1/f.</p>\n<h3>4. Vận tốc</h3><p>Tiếp tuyến với quỹ đạo, độ lớn không đổi, hướng luôn đổi.</p></div>",
+"ex": [
+{
+"q": "Vật đi trên đường tròn bán kính 2 m, độ dịch chuyển góc 1 rad. Tính quãng đường; đổi 60° ra rađian.",
+"en": [
+"Radius 2 m, angle 1 rad. Find the distance; convert 60° to radians.",
+"",
+""
+],
+"sol": "<p>s=r θ=2×1=2 m</p><p>60°=<span class=\"fr\"><span>π</span><span>3</span></span>≈1,05 rad</p><p><b>Đáp số:</b> s = 2 m;  60° = π/3 rad</p>",
+"hint": "s = rθ."
+},
+{
+"q": "Tính tốc độ góc của kim giờ và kim phút đồng hồ.",
+"en": [
+"Find the angular speeds of the hour and minute hands.",
+"",
+""
+],
+"sol": "<p>ω<sub>h</sub>=<span class=\"fr\"><span>2π</span><span>12×3600</span></span>≈1,45·10<sup>−4</sup> rad/s</p><p>ω<sub>m</sub>=<span class=\"fr\"><span>2π</span><span>3600</span></span>≈1,75·10<sup>−3</sup> rad/s</p><p><b>Đáp số:</b> ω_m = 12 ω_h</p>",
+"hint": "ω = 2π/T với T tính bằng giây."
+},
+{
+"q": "Rôto ở nhà máy thủy điện quay 125 vòng mỗi phút. Tính tốc độ góc theo rad/s và chu kì quay.",
+"en": [
+"A rotor turns at 125 rev/min. Find ω and the period.",
+"",
+""
+],
+"sol": "<p>f=<span class=\"fr\"><span>125</span><span>60</span></span>≈2,08 Hz</p><p>ω=2π f≈13,1 rad/s</p><p>T=<span class=\"fr\"><span>1</span><span>f</span></span>=0,48 s</p><p><b>Đáp số:</b> ω ≈ 13,1 rad/s;  T = 0,48 s</p>",
+"hint": "Đổi vòng/phút ra Hz."
+},
+{
+"q": "Kim phút dài 5 cm, kim giờ dài 4 cm. Tính tỉ số tốc độ của đầu kim phút và đầu kim giờ.",
+"en": [
+"Minute hand 5 cm, hour hand 4 cm. Find the ratio of their tip speeds.",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>v<sub>m</sub></span><span>v<sub>h</sub></span></span>=<span class=\"fr\"><span>ω<sub>m</sub> r<sub>m</sub></span><span>ω<sub>h</sub> r<sub>h</sub></span></span></p><p><span class=\"fr\"><span>v<sub>m</sub></span><span>v<sub>h</sub></span></span>=12×<span class=\"fr\"><span>5</span><span>4</span></span>=15</p><p><b>Đáp số:</b> Đầu kim phút nhanh gấp 15 lần</p>",
+"hint": "v = ωr, lập tỉ số."
+},
+{
+"q": "Một điểm trên xích đạo quay cùng Trái Đất, bán kính 6400 km, chu kì 24 giờ. Tính tốc độ góc và tốc độ.",
+"en": [
+"A point on the equator: R = 6400 km, T = 24 h. Find ω and v.",
+"",
+""
+],
+"sol": "<p>ω=<span class=\"fr\"><span>2π</span><span>86400</span></span>≈7,27·10<sup>−5</sup> rad/s</p><p>v=ω R=7,27·10<sup>−5</sup>×6,4·10<sup>6</sup>≈465 m/s</p><p><b>Đáp số:</b> v ≈ 465 m/s</p>",
+"hint": "T = 86 400 s."
+},
+{
+"q": "Bánh xe đạp đường kính 0,65 m lăn không trượt, xe chạy 18 km/h. Tính tốc độ góc của bánh xe và số vòng quay trong 1 phút.",
+"en": [
+"A 0.65 m wheel on a bike moving at 18 km/h. Find ω and revolutions per minute.",
+"",
+""
+],
+"sol": "<p>v=5 m/s;  r=0,325 m</p><p>ω=<span class=\"fr\"><span>v</span><span>r</span></span>≈15,4 rad/s</p><p>n=ω×<span class=\"fr\"><span>60</span><span>2π</span></span>≈147 vòng/phút</p><p><b>Đáp số:</b> ω ≈ 15,4 rad/s;  ≈ 147 vòng/phút</p>",
+"hint": "ω = v/r."
+}
+],
+"quiz": [
+{
+"q": "Chuyển động tròn đều có",
+"o": [
+"vận tốc không đổi",
+"tốc độ không đổi",
+"gia tốc bằng 0",
+"hướng vận tốc không đổi"
+],
+"a": 1,
+"e": "Hướng đổi.",
+"en": [
+"In uniform circular motion",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức ĐÚNG",
+"o": [
+"v=<span class=\"fr\"><span>ω</span><span>r</span></span>",
+"ω=v r",
+"v=<span class=\"fr\"><span>r</span><span>ω</span></span>",
+"v=ω r"
+],
+"a": 3,
+"e": "Mục 2.",
+"en": [
+"The correct formula is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vectơ vận tốc trong chuyển động tròn đều",
+"o": [
+"hướng vào tâm",
+"tiếp tuyến với quỹ đạo",
+"hướng ra xa tâm",
+"không đổi"
+],
+"a": 1,
+"e": "Mục 3.",
+"en": [
+"The velocity vector is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đĩa quay đều, điểm A cách tâm r, B cách tâm 2r. Khi đó",
+"o": [
+"ω_B = 2ω_A",
+"v<sub>B</sub> = 2v_A",
+"v<sub>A</sub> = v<sub>B</sub>",
+"T<sub>B</sub> = 2T_A"
+],
+"a": 1,
+"e": "Cùng ω.",
+"en": [
+"A at r, B at 2r on a disc:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "r = 0,5 m, ω = 4 rad/s. Tốc độ là",
+"o": [
+"8 m/s",
+"4,5 m/s",
+"2 m/s",
+"0,125 m/s"
+],
+"a": 2,
+"e": "ωr.",
+"en": [
+"r = 0.5 m, ω = 4 rad/s:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "106.2",
+"title": "Lực hướng tâm và gia tốc hướng tâm",
+"sim": null,
+"phet": [
+[
+"Hấp dẫn và quỹ đạo · Gravity and Orbits",
+"gravity-and-orbits",
+"Tắt lực hấp dẫn khi Trái Đất đang quay: nó đi theo đường nào?"
+],
+[
+"Chuyển động quay · Ladybug Revolution",
+"rotation",
+"Quan sát vectơ vận tốc và gia tốc của con bọ."
+]
+],
+"en": {
+"title": "Centripetal force and acceleration",
+"sum": "In uniform circular motion the net force points toward the centre: the centripetal force F = mv²/r = mω²r, giving an acceleration v²/r = ω²r. It is supplied by a real force such as tension, gravity, friction or the normal force.",
+"vocab": [
+[
+"lực hướng tâm",
+"centripetal force"
+],
+[
+"gia tốc hướng tâm",
+"centripetal acceleration"
+],
+[
+"lực căng dây",
+"tension"
+],
+[
+"lực hấp dẫn",
+"gravitational force"
+],
+[
+"lực ma sát nghỉ",
+"static friction"
+],
+[
+"phản lực",
+"normal force"
+],
+[
+"mặt đường nghiêng",
+"banked road"
+],
+[
+"cầu vồng lên",
+"arched (hump) bridge"
+],
+[
+"con lắc hình nón",
+"conical pendulum"
+],
+[
+"bàn quay",
+"turntable"
+],
+[
+"chuyển động li tâm",
+"flying off / “centrifugal” motion"
+],
+[
+"vệ tinh",
+"satellite"
+],
+[
+"khúc cua",
+"curve / bend"
+],
+[
+"hợp lực",
+"net force"
+]
+]
+},
+"goal": "Lực hướng tâm; a = v²/r = ω²r; F = mv²/r; cầu vồng, đường cua.",
+"html": "<div class=\"prose\">\n<h3>1. Lực hướng tâm</h3><p>Hợp lực hướng vào tâm quỹ đạo.</p>\n<h3>2. Công thức</h3><p><b>a = v²/r = ω²r</b>; <b>F = mv²/r</b>.</p>\n<h3>3. Vận dụng</h3><p>Cầu vồng lên: N = m(g − v²/R). Đường cua: nghiêng mặt đường, giảm tốc độ.</p></div>",
+"ex": [
+{
+"q": "Vệ tinh quay tròn đều quanh Trái Đất, bán kính quỹ đạo 7000 km, tốc độ 7,57 km/s. Tính gia tốc hướng tâm.",
+"en": [
+"A satellite: r = 7000 km, v = 7.57 km/s. Find the centripetal acceleration.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>v<sup>2</sup></span><span>r</span></span>,  với v = 7 570 m/s, r = 7·10⁶ m</p><p>a≈8,19 m/s²</p><p><b>Đáp số:</b> a ≈ 8,19 m/s²</p>",
+"hint": "Đổi km ra m."
+},
+{
+"q": "Mặt Trăng quay quanh Trái Đất, bán kính 3,84·10⁸ m, chu kì 27,2 ngày. Tính gia tốc hướng tâm.",
+"en": [
+"The Moon: r = 3.84·10⁸ m, T = 27.2 days. Find a.",
+"",
+""
+],
+"sol": "<p>ω=<span class=\"fr\"><span>2π</span><span>27,2×86400</span></span>≈2,67·10<sup>−6</sup> rad/s</p><p>a=ω<sup>2</sup> r≈2,74·10<sup>−3</sup> m/s²</p><p><b>Đáp số:</b> a ≈ 2,74·10⁻³ m/s²</p>",
+"hint": "Tính ω từ chu kì."
+},
+{
+"q": "Quả bóng 0,150 kg buộc ở đầu dây, quay đều trên đường tròn bán kính 0,600 m, 2,00 vòng mỗi giây. Tính lực căng dây (bỏ qua trọng lực). (Giancoli, Example 5-3)",
+"en": [
+"A 0.150 kg ball circles at 0.600 m radius, 2.00 rev/s. Find the tension.",
+"",
+""
+],
+"sol": "<p>v=2πr f≈7,54 m/s</p><p>F=m <span class=\"fr\"><span>v<sup>2</sup></span><span>r</span></span>≈14 N</p><p><b>Đáp số:</b> F ≈ 14 N</p>",
+"hint": "Tính v = 2πrf rồi F."
+},
+{
+"q": "Ô tô 1200 kg qua đỉnh cầu vồng bán kính 50 m với tốc độ 36 km/h. Tính áp lực của xe lên cầu (g = 10 m/s²).",
+"en": [
+"A 1200 kg car crosses a hump of radius 50 m at 36 km/h. Find the force on the bridge.",
+"",
+""
+],
+"sol": "<p>v=10 m/s;  P−N=m <span class=\"fr\"><span>v<sup>2</sup></span><span>R</span></span></p><p>N=1200×(10−<span class=\"fr\"><span>100</span><span>50</span></span>)=9600 N</p><p><b>Đáp số:</b> Áp lực 9 600 N, nhỏ hơn trọng lượng 12 000 N</p>",
+"hint": "Ở đỉnh cầu: P − N = mv²/R."
+},
+{
+"q": "Con lắc hình nón dây dài 0,75 m, dây lệch 60° so với phương thẳng đứng. Tính tần số quay (g = 9,8 m/s²).",
+"en": [
+"Conical pendulum: l = 0.75 m, 60° to the vertical. Find the frequency.",
+"",
+""
+],
+"sol": "<p>tan α=ω<sup>2</sup> <span class=\"fr\"><span>l sin α</span><span>g</span></span>  ⇒  ω<sup>2</sup>=<span class=\"fr\"><span>g</span><span>l cos α</span></span></p><p>ω=√<span class=\"ov\"><span class=\"fr\"><span>9,8</span><span>0,75×0,5</span></span></span>≈5,11 rad/s</p><p>f=<span class=\"fr\"><span>ω</span><span>2π</span></span>≈0,81 Hz</p><p><b>Đáp số:</b> f ≈ 0,81 Hz</p>",
+"hint": "ω² = g/(l cos α)."
+},
+{
+"q": "Vật đặt cách trục bàn quay 0,2 m, lực ma sát nghỉ cực đại bằng 0,5 lần trọng lượng vật (g = 10 m/s²). Tính tốc độ góc lớn nhất để vật không trượt.",
+"en": [
+"An object 0.2 m from the axis; maximum static friction is 0.5 of its weight. Find the maximum ω.",
+"",
+""
+],
+"sol": "<p>m ω<sup>2</sup> r≤0,5 m g</p><p>ω<sub>max</sub><sup>2</sup>=<span class=\"fr\"><span>0,5 g</span><span>r</span></span>=25</p><p>ω<sub>max</sub>=5 rad/s</p><p><b>Đáp số:</b> ω max = 5 rad/s</p>",
+"hint": "Cho lực hướng tâm bằng ma sát cực đại."
+}
+],
+"quiz": [
+{
+"q": "Lực hướng tâm",
+"o": [
+"là một loại lực mới",
+"là hợp lực hướng vào tâm quỹ đạo",
+"hướng ra xa tâm",
+"cùng hướng vận tốc"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"The centripetal force",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vectơ gia tốc hướng tâm",
+"o": [
+"theo tiếp tuyến",
+"ra xa tâm",
+"vào tâm quỹ đạo",
+"cùng chiều vận tốc"
+],
+"a": 2,
+"e": "Mục 2.",
+"en": [
+"The centripetal acceleration points",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ô tô vào cua trên đường ngang, lực hướng tâm là",
+"o": [
+"trọng lực",
+"ma sát nghỉ",
+"phản lực",
+"lực cản không khí"
+],
+"a": 1,
+"e": "Giữa lốp và đường.",
+"en": [
+"On a flat curve the centripetal force is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ tăng gấp đôi, bán kính không đổi thì lực hướng tâm",
+"o": [
+"tăng gấp đôi",
+"không đổi",
+"giảm một nửa",
+"tăng gấp bốn"
+],
+"a": 3,
+"e": "F ~ v².",
+"en": [
+"Double the speed:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cầu thường làm vồng lên để",
+"o": [
+"tăng ma sát",
+"giảm áp lực của xe lên cầu",
+"tăng áp lực lên cầu",
+"xe chạy nhanh hơn"
+],
+"a": 1,
+"e": "N < P.",
+"en": [
+"Bridges are arched so that",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Đơn vị của tốc độ góc là",
+"o": [
+"rad/s",
+"m/s",
+"Hz/s",
+"rad"
+],
+"a": 0,
+"e": "θ/t.",
+"en": [
+"The unit of angular speed is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một vòng tròn ứng với góc",
+"o": [
+"π rad",
+"π/2 rad",
+"2π rad",
+"360 rad"
+],
+"a": 2,
+"e": "360°.",
+"en": [
+"One revolution equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Góc 90° bằng",
+"o": [
+"π/2 rad",
+"π rad",
+"π/4 rad",
+"2π rad"
+],
+"a": 0,
+"e": "180° = π.",
+"en": [
+"90° equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật quay hết một vòng trong 0,5 s. Tần số là",
+"o": [
+"0,5 Hz",
+"1 Hz",
+"2 Hz",
+"4 Hz"
+],
+"a": 2,
+"e": "1/T.",
+"en": [
+"T = 0.5 s, f =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chu kì quay của kim giây là",
+"o": [
+"1 s",
+"3600 s",
+"12 h",
+"60 s"
+],
+"a": 3,
+"e": "Một vòng.",
+"en": [
+"The period of the second hand is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cung dài 3 m trên đường tròn bán kính 1,5 m ứng với góc",
+"o": [
+"0,5 rad",
+"4,5 rad",
+"1,5 rad",
+"2 rad"
+],
+"a": 3,
+"e": "s/r.",
+"en": [
+"Arc 3 m, radius 1.5 m:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Liên hệ giữa T và ω",
+"o": [
+"T=<span class=\"fr\"><span>2π</span><span>ω</span></span>",
+"T=<span class=\"fr\"><span>ω</span><span>2π</span></span>",
+"T=2πω",
+"T=<span class=\"fr\"><span>1</span><span>ω</span></span>"
+],
+"a": 0,
+"e": "Mục 2.",
+"en": [
+"T and ω are related by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Gia tốc hướng tâm có biểu thức",
+"o": [
+"a=<span class=\"fr\"><span>v<sup>2</sup></span><span>r</span></span>",
+"a=<span class=\"fr\"><span>v</span><span>r<sup>2</sup></span></span>",
+"a=v r",
+"a=v<sup>2</sup> r"
+],
+"a": 0,
+"e": "Mục 2.",
+"en": [
+"Centripetal acceleration is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực hướng tâm giữ Trái Đất quay quanh Mặt Trời là",
+"o": [
+"lực ma sát",
+"lực đàn hồi",
+"lực đẩy Archimedes",
+"lực hấp dẫn"
+],
+"a": 3,
+"e": "Hấp dẫn.",
+"en": [
+"What keeps the Earth in orbit?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "v = 4 m/s, r = 2 m. Gia tốc hướng tâm là",
+"o": [
+"8 m/s²",
+"2 m/s²",
+"32 m/s²",
+"4 m/s²"
+],
+"a": 0,
+"e": "16/2.",
+"en": [
+"v = 4, r = 2:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 0,5 kg, ω = 4 rad/s, r = 1 m. Lực hướng tâm",
+"o": [
+"2 N",
+"4 N",
+"8 N",
+"16 N"
+],
+"a": 2,
+"e": "0,5×16×1.",
+"en": [
+"Force?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Buông dây khi vật đang quay, vật bay",
+"o": [
+"ra xa theo phương bán kính",
+"vào tâm",
+"theo phương tiếp tuyến",
+"tiếp tục quay"
+],
+"a": 2,
+"e": "Quán tính.",
+"en": [
+"When released, the ball flies",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cùng ω, vật xa tâm gấp 3 lần có gia tốc hướng tâm",
+"o": [
+"nhỏ hơn 3 lần",
+"bằng nhau",
+"lớn hơn 9 lần",
+"lớn hơn 3 lần"
+],
+"a": 3,
+"e": "a = ω²r.",
+"en": [
+"Same ω, 3 times the radius:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mặt đường ở khúc cua làm nghiêng",
+"o": [
+"về phía tâm",
+"ra ngoài tâm",
+"dọc theo đường",
+"để thoát nước thôi"
+],
+"a": 0,
+"e": "Phản lực góp lực hướng tâm.",
+"en": [
+"A banked curve tilts",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+},
+{
+"id": 107,
+"grade": 10,
+"n": 7,
+"color": "#a16207",
+"icon": "🌊",
+"title": "Biến dạng của vật rắn. Áp suất chất lỏng",
+"en": "Deformation and pressure",
+"desc": "Định luật Hooke, khối lượng riêng và áp suất chất lỏng.",
+"lessons": [
+{
+"id": "107.1",
+"title": "Biến dạng của vật rắn",
+"sim": null,
+"phet": [
+[
+"Định luật Hooke · Hooke’s Law",
+"hookes-law",
+"Đổi độ cứng k, đọc F và độ dãn; vẽ đồ thị F – Δl."
+],
+[
+"Khối lượng và lò xo · Masses and Springs",
+"masses-and-springs",
+"Treo các quả cân để tìm khối lượng quả cân bí ẩn."
+]
+],
+"en": {
+"title": "Deformation of solids",
+"sum": "Solids deform under forces, in tension or compression. An elastic deformation disappears when the force is removed; beyond the elastic limit it does not. Hooke’s law: within the elastic limit the elastic force is F = kΔl, where k is the spring constant in N/m.",
+"vocab": [
+[
+"biến dạng",
+"deformation"
+],
+[
+"biến dạng đàn hồi",
+"elastic deformation"
+],
+[
+"biến dạng kéo",
+"tensile (stretching) deformation"
+],
+[
+"biến dạng nén",
+"compression"
+],
+[
+"giới hạn đàn hồi",
+"elastic limit"
+],
+[
+"lò xo",
+"spring"
+],
+[
+"lực đàn hồi",
+"elastic (restoring) force"
+],
+[
+"độ biến dạng",
+"extension"
+],
+[
+"độ dãn",
+"elongation"
+],
+[
+"độ nén",
+"compression amount"
+],
+[
+"độ cứng",
+"spring constant / stiffness"
+],
+[
+"chiều dài tự nhiên",
+"natural length"
+],
+[
+"định luật Hooke",
+"Hooke’s law"
+],
+[
+"giảm xóc",
+"shock absorber"
+]
+]
+},
+"goal": "Biến dạng kéo, nén; biến dạng đàn hồi; định luật Hooke F = kΔl.",
+"html": "<div class=\"prose\">\n<h3>1. Biến dạng</h3><p>Kéo, nén; đàn hồi hay không đàn hồi.</p>\n<h3>2. Định luật Hooke</h3><p><b>F = k.Δl</b> (trong giới hạn đàn hồi).</p>\n<h3>3. Đồ thị</h3><p>Đường thẳng qua gốc, độ dốc là k.</p></div>",
+"ex": [
+{
+"q": "Lò xo độ cứng 100 N/m treo thẳng đứng, gắn vật 0,5 kg. Tính độ dãn (g = 10 m/s²).",
+"en": [
+"A 0.5 kg mass hangs on a 100 N/m spring. Find the extension.",
+"",
+""
+],
+"sol": "<p>k Δl=m g</p><p>Δl=<span class=\"fr\"><span>5</span><span>100</span></span>=0,05 m</p><p><b>Đáp số:</b> Δl = 5 cm</p>",
+"hint": "Lực đàn hồi cân bằng trọng lực."
+},
+{
+"q": "Theo đồ thị, tính độ cứng của lò xo.",
+"en": [
+"Use the graph to find the spring constant.",
+"",
+""
+],
+"sol": "<p>Tại Δl = 4 cm, F = 4 N:</p><p>k=<span class=\"fr\"><span>F</span><span>Δl</span></span>=<span class=\"fr\"><span>4</span><span>0,04</span></span>=100 N/m</p><p><b>Đáp số:</b> k = 100 N/m</p>",
+"hint": "k = F/Δl, đổi cm ra m."
+},
+{
+"q": "Lò xo gắn vật 200 g. Treo vật ở đầu dưới, lò xo dài 17 cm; đặt vật lên đầu trên lò xo thẳng đứng, lò xo dài 13 cm. Tính chiều dài tự nhiên và độ cứng (g = 10 m/s²).",
+"en": [
+"A 200 g mass: hanging, the spring is 17 cm long; resting on top, 13 cm. Find l₀ and k.",
+"",
+""
+],
+"sol": "<p>k(17−l<sub>0</sub>)=k(l<sub>0</sub>−13)  ⇒  l<sub>0</sub>=15 cm</p><p>k=m <span class=\"fr\"><span>g</span><span>Δl</span></span>=<span class=\"fr\"><span>2</span><span>0,02</span></span>=100 N/m</p><p><b>Đáp số:</b> l₀ = 15 cm;  k = 100 N/m</p>",
+"hint": "Độ dãn và độ nén bằng nhau vì cùng một vật."
+},
+{
+"q": "Lò xo chịu lực 5 N thì dài 24 cm, chịu lực 10 N thì dài 28 cm (đều là lực kéo). Tính k và chiều dài tự nhiên.",
+"en": [
+"A spring is 24 cm long under 5 N and 28 cm under 10 N. Find k and l₀.",
+"",
+""
+],
+"sol": "<p>k=<span class=\"fr\"><span>10−5</span><span>0,28−0,24</span></span>=125 N/m</p><p>Δl<sub>1</sub>=<span class=\"fr\"><span>5</span><span>125</span></span>=0,04 m</p><p>l<sub>0</sub>=24−4=20 cm</p><p><b>Đáp số:</b> k = 125 N/m;  l₀ = 20 cm</p>",
+"hint": "Lấy hiệu hai lần đo."
+},
+{
+"q": "Ô tô 1200 kg đè đều lên 4 lò xo giảm xóc giống nhau làm mỗi lò xo nén 5 cm. Tính độ cứng mỗi lò xo, lấy g = 10 m/s².",
+"en": [
+"A 1200 kg car compresses four equal springs by 5 cm. Find k of each.",
+"",
+""
+],
+"sol": "<p>F=1200×<span class=\"fr\"><span>10</span><span>4</span></span>=3000 N</p><p>k=<span class=\"fr\"><span>3000</span><span>0,05</span></span>=60000 N/m</p><p><b>Đáp số:</b> k = 6·10⁴ N/m</p>",
+"hint": "Chia trọng lượng cho 4."
+},
+{
+"q": "Trên đồ thị ba lò xo A, B, C: a) lò xo nào cứng nhất, mềm nhất? b) lò xo nào không tuân theo định luật Hooke khi độ dãn lớn?",
+"en": [
+"Springs A, B, C: which is stiffest, which softest, and which leaves Hooke’s law?",
+"",
+""
+],
+"sol": "<p>Cùng độ dãn, lực lớn hơn thì độ cứng lớn hơn.</p><p>C dốc nhất, A thoải nhất.</p><p>Đồ thị A bị cong: đã vượt giới hạn đàn hồi.</p><p><b>Đáp số:</b> Cứng nhất C; mềm nhất A; A không tuân theo</p>",
+"hint": "Đường càng dốc càng cứng."
+}
+],
+"quiz": [
+{
+"q": "Biến dạng đàn hồi là biến dạng mà khi thôi tác dụng lực, vật",
+"o": [
+"giữ nguyên hình dạng mới",
+"lấy lại hình dạng ban đầu",
+"bị gãy",
+"tiếp tục dãn"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Elastic deformation means the object",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cột nhà chịu biến dạng",
+"o": [
+"kéo",
+"xoắn",
+"uốn là chính",
+"nén"
+],
+"a": 3,
+"e": "Chịu tải từ trên.",
+"en": [
+"A building column undergoes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một lò xo có độ cứng 200 N/m bị dãn 3 cm. Lực đàn hồi là",
+"o": [
+"6 N",
+"600 N",
+"0,6 N",
+"60 N"
+],
+"a": 0,
+"e": "200×0,03.",
+"en": [
+"k = 200 N/m, 3 cm:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực 10 N làm lò xo dãn 2 cm. Độ cứng là",
+"o": [
+"5 N/m",
+"20 N/m",
+"500 N/m",
+"0,2 N/m"
+],
+"a": 2,
+"e": "10/0,02.",
+"en": [
+"10 N stretches 2 cm:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Kéo lò xo quá giới hạn đàn hồi thì",
+"o": [
+"vẫn tuân theo Hooke",
+"độ cứng bằng 0 ngay",
+"trở về chiều dài cũ",
+"không trở về chiều dài cũ"
+],
+"a": 3,
+"e": "Biến dạng dẻo.",
+"en": [
+"Beyond the elastic limit",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "107.2",
+"title": "Khối lượng riêng. Áp suất chất lỏng",
+"sim": null,
+"phet": [
+[
+"Khối lượng riêng · Density",
+"density",
+"Đo khối lượng và thể tích để nhận ra vật liệu bí ẩn."
+],
+[
+"Áp suất dưới nước · Under Pressure",
+"under-pressure",
+"Đo áp suất ở các độ sâu, đổi chất lỏng và hình dạng bể."
+]
+],
+"en": {
+"title": "Density and liquid pressure",
+"sum": "Density is ρ = m/V. Pressure is the normal force per unit area, p = F/S, in pascals. In a liquid at rest the pressure grows with depth, p = pa + ρgh, acts in all directions, and the difference between two levels is Δp = ρgΔh.",
+"vocab": [
+[
+"khối lượng riêng",
+"density"
+],
+[
+"thể tích",
+"volume"
+],
+[
+"áp lực",
+"normal (pressing) force"
+],
+[
+"áp suất",
+"pressure"
+],
+[
+"paxcan",
+"pascal (Pa)"
+],
+[
+"diện tích bị ép",
+"contact area"
+],
+[
+"chất lỏng",
+"liquid"
+],
+[
+"chất lưu",
+"fluid"
+],
+[
+"độ sâu",
+"depth"
+],
+[
+"mặt thoáng",
+"free surface"
+],
+[
+"áp suất khí quyển",
+"atmospheric pressure"
+],
+[
+"hợp kim",
+"alloy"
+],
+[
+"lực đẩy Archimedes",
+"buoyant force"
+],
+[
+"thợ lặn",
+"diver"
+]
+]
+},
+"goal": "ρ = m/V; p = F/S; p = pₐ + ρgh; Δp = ρgΔh.",
+"html": "<div class=\"prose\">\n<h3>1. Khối lượng riêng</h3><p><b>ρ = m/V</b> (kg/m³).</p>\n<h3>2. Áp suất</h3><p><b>p = F/S</b>, đơn vị Pa.</p>\n<h3>3. Chất lỏng</h3><p><b>p = pₐ + ρgh</b>; Δp = ρgΔh.</p></div>",
+"ex": [
+{
+"q": "Người nặng 50 kg đứng trên mặt đất, diện tích mỗi bàn chân 0,015 m². Tính áp suất khi đứng hai chân và một chân (g = 10 m/s²).",
+"en": [
+"A 50 kg person, each foot 0.015 m². Find the pressure on two feet and on one foot.",
+"",
+""
+],
+"sol": "<p>p<sub>2</sub>=<span class=\"fr\"><span>500</span><span>0,030</span></span>≈1,67·10<sup>4</sup> Pa</p><p>p<sub>1</sub>=<span class=\"fr\"><span>500</span><span>0,015</span></span>≈3,33·10<sup>4</sup> Pa</p><p><b>Đáp số:</b> Đứng một chân áp suất gấp đôi</p>",
+"hint": "p = F/S, F là trọng lượng."
+},
+{
+"q": "Tính độ chênh lệch áp suất của nước giữa hai điểm thuộc hai mặt phẳng ngang cách nhau 20 cm, lấy g = 10 m/s².",
+"en": [
+"Find the pressure difference between two levels 20 cm apart in water.",
+"",
+""
+],
+"sol": "<p>Δp=ρ g Δh=1000×10×0,2=2000 Pa</p><p><b>Đáp số:</b> Δp = 2 000 Pa</p>",
+"hint": "Đổi 20 cm ra m."
+},
+{
+"q": "Thợ lặn ở độ sâu 10 m trong nước biển coi như có ρ = 1000 kg/m³, áp suất khí quyển 10⁵ Pa. Tính áp suất tác dụng lên người (g = 10 m/s²).",
+"en": [
+"A diver 10 m deep, ρ = 1000 kg/m³, pa = 10⁵ Pa. Find the total pressure.",
+"",
+""
+],
+"sol": "<p>p=10<sup>5</sup>+1000×10×10=2·10<sup>5</sup> Pa</p><p><b>Đáp số:</b> p = 2·10⁵ Pa, gấp đôi trên mặt nước</p>",
+"hint": "Cộng áp suất khí quyển."
+},
+{
+"q": "Khối lập phương cạnh 0,30 m chìm 2/3 trong nước. Tính áp suất và áp lực của nước lên mặt dưới (g = 10 m/s²).",
+"en": [
+"A cube of side 0.30 m floats with 2/3 submerged. Find the pressure and force on its bottom face.",
+"",
+""
+],
+"sol": "<p>h=<span class=\"fr\"><span>2×0,30</span><span>3</span></span>=0,20 m</p><p>p=ρ g h=2000 Pa</p><p>F=p S=2000×0,09=180 N</p><p><b>Đáp số:</b> p = 2 000 Pa;  F = 180 N, hướng lên</p>",
+"hint": "Độ sâu mặt dưới bằng 2/3 cạnh."
+},
+{
+"q": "Mặt thoáng bể nước cao hơn vòi trong nhà 30 m. Tính độ chênh lệch áp suất (g = 9,8 m/s²). (Giancoli, Example 10-3)",
+"en": [
+"A tank surface is 30 m above a tap. Find the pressure difference.",
+"",
+""
+],
+"sol": "<p>Δp=1000×9,8×30≈2,9·10<sup>5</sup> Pa</p><p><b>Đáp số:</b> Δp ≈ 2,9·10⁵ Pa</p>",
+"hint": "Δp = ρgΔh."
+},
+{
+"q": "Hợp kim đồng – bạc có khối lượng riêng 10,3 g/cm³. Tính khối lượng bạc và đồng trong 100 g hợp kim. Cho ρ đồng 8,9 g/cm³, ρ bạc 10,4 g/cm³ (coi thể tích không đổi khi pha).",
+"en": [
+"A Cu–Ag alloy has density 10.3 g/cm³. Find the masses of silver and copper in 100 g.",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>m<sub>Ag</sub></span><span>10,4</span></span>+<span class=\"fr\"><span>100−m<sub>Ag</sub></span><span>8,9</span></span>=<span class=\"fr\"><span>100</span><span>10,3</span></span></p><p>m<sub>Ag</sub>≈94,2 g</p><p>m<sub>Cu</sub>≈5,8 g</p><p><b>Đáp số:</b> Bạc ≈ 94,2 g;  đồng ≈ 5,8 g</p>",
+"hint": "Thể tích hợp kim bằng tổng thể tích hai kim loại."
+}
+],
+"quiz": [
+{
+"q": "Khối lượng riêng được tính bằng",
+"o": [
+"ρ=m V",
+"ρ=m/V",
+"ρ=<span class=\"fr\"><span>V</span><span>m</span></span>",
+"ρ=<span class=\"fr\"><span>F</span><span>S</span></span>"
+],
+"a": 1,
+"e": "Mục 1.",
+"en": [
+"Density is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Muốn tăng áp suất thì",
+"o": [
+"giảm áp lực",
+"tăng diện tích bị ép",
+"giảm cả hai như nhau",
+"giảm diện tích bị ép"
+],
+"a": 3,
+"e": "p = F/S.",
+"en": [
+"To increase pressure",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực 200 N ép vuông góc lên diện tích 0,01 m². Áp suất là",
+"o": [
+"2·10⁴ Pa",
+"2 Pa",
+"2·10³ Pa",
+"200 Pa"
+],
+"a": 0,
+"e": "200/0,01.",
+"en": [
+"200 N on 0.01 m²:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ba bình hình dạng khác nhau chứa nước cao bằng nhau. Áp suất đáy",
+"o": [
+"lớn nhất ở bình to",
+"bằng nhau",
+"lớn nhất ở bình hẹp",
+"tỉ lệ với lượng nước"
+],
+"a": 1,
+"e": "Chỉ phụ thuộc h.",
+"en": [
+"Different shapes, same water height:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xích xe tăng bản rộng để",
+"o": [
+"tăng áp suất",
+"tăng áp lực",
+"giảm áp suất lên đất",
+"giảm trọng lượng"
+],
+"a": 2,
+"e": "S lớn.",
+"en": [
+"Tank tracks are wide to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Định luật Hooke viết là",
+"o": [
+"F=k Δl",
+"F=<span class=\"fr\"><span>k</span><span>Δl</span></span>",
+"F=<span class=\"fr\"><span>Δl</span><span>k</span></span>",
+"F=k Δl<sup>2</sup>"
+],
+"a": 0,
+"e": "Mục 2.",
+"en": [
+"Hooke’s law is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của độ cứng là",
+"o": [
+"N",
+"N·m",
+"N/m",
+"m/N"
+],
+"a": 2,
+"e": "F/Δl.",
+"en": [
+"The unit of k is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dây cáp cần cẩu đang nâng hàng chịu biến dạng",
+"o": [
+"nén",
+"kéo",
+"không biến dạng",
+"xoắn"
+],
+"a": 1,
+"e": "Bị kéo.",
+"en": [
+"A crane cable undergoes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Độ cứng của lò xo KHÔNG phụ thuộc",
+"o": [
+"vật liệu",
+"kích thước",
+"hình dạng",
+"lực tác dụng (trong giới hạn đàn hồi)"
+],
+"a": 3,
+"e": "Đặc trưng của lò xo.",
+"en": [
+"k does NOT depend on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lò xo l₀ = 20 cm bị nén còn 18 cm, k = 100 N/m. Lực đàn hồi",
+"o": [
+"18 N",
+"2 N",
+"20 N",
+"200 N"
+],
+"a": 1,
+"e": "100×0,02.",
+"en": [
+"l₀ = 20 cm compressed to 18 cm:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong đồ thị F – Δl (đoạn thẳng), hệ số góc cho biết",
+"o": [
+"chiều dài tự nhiên",
+"công của lực",
+"độ cứng",
+"khối lượng"
+],
+"a": 2,
+"e": "k = F/Δl.",
+"en": [
+"The slope of F–Δl is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Treo vật nặng gấp đôi (trong giới hạn đàn hồi) thì độ dãn",
+"o": [
+"gấp đôi",
+"không đổi",
+"gấp bốn",
+"một nửa"
+],
+"a": 0,
+"e": "Tỉ lệ thuận.",
+"en": [
+"Twice the load gives",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của áp suất là",
+"o": [
+"Pa",
+"N",
+"kg/m³",
+"N·m"
+],
+"a": 0,
+"e": "N/m².",
+"en": [
+"The unit of pressure is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 g/cm³ bằng",
+"o": [
+"10 kg/m³",
+"100 kg/m³",
+"1000 kg/m³",
+"1 kg/m³"
+],
+"a": 2,
+"e": "Đổi đơn vị.",
+"en": [
+"1 g/cm³ equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Áp suất do cột chất lỏng tại độ sâu h là",
+"o": [
+"p=ρ <span class=\"fr\"><span>g</span><span>h</span></span>",
+"p=ρ g h",
+"p=m g h",
+"p=ρ V"
+],
+"a": 1,
+"e": "Mục 3.",
+"en": [
+"The liquid pressure at depth h is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 2,7 kg có thể tích 1 dm³. Khối lượng riêng là",
+"o": [
+"2,7 kg/m³",
+"270 kg/m³",
+"2700 kg/m³",
+"27 000 kg/m³"
+],
+"a": 2,
+"e": "2,7/0,001.",
+"en": [
+"2.7 kg, 1 dm³:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở cùng độ sâu, áp suất lớn nhất trong",
+"o": [
+"xăng",
+"nước",
+"dầu ăn",
+"thủy ngân"
+],
+"a": 3,
+"e": "ρ lớn nhất.",
+"en": [
+"At the same depth the largest pressure is in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Áp suất nước (không kể khí quyển) ở độ sâu 5 m (g = 10) là",
+"o": [
+"500 Pa",
+"5000 Pa",
+"5·10⁵ Pa",
+"5·10⁴ Pa"
+],
+"a": 3,
+"e": "1000×10×5.",
+"en": [
+"Water pressure at 5 m:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Áp suất chất lỏng tác dụng",
+"o": [
+"theo mọi phương",
+"chỉ hướng xuống",
+"chỉ lên đáy bình",
+"chỉ theo phương ngang"
+],
+"a": 0,
+"e": "Thí nghiệm bình có lỗ.",
+"en": [
+"Liquid pressure acts",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -8706,6 +11515,118 @@ Object.assign(VIDEOS, {
 "t": "Ace Physics – Energy: Sankey Diagrams",
 "en": "Sankey diagrams (English)",
 "n": "Vẽ sơ đồ Sankey cho một đèn LED có hiệu suất 80%.",
+"ne": ""
+}
+],
+"105.1": [
+{
+"id": "QELakSDyuZM",
+"t": "Thầy Nguyễn Chí Sơn – Bài 28: Động lượng (KNTT)",
+"en": "Momentum (Grade 10)",
+"n": "Động lượng khác động năng ở điểm nào?",
+"ne": ""
+},
+{
+"id": "jRliH0jVilM",
+"t": "Physics Demos – Collisions Demo: Two Carts",
+"en": "Collision demos (English)",
+"n": "Khi xe nặng va vào xe nhẹ, xe nào đổi vận tốc nhiều hơn?",
+"ne": ""
+}
+],
+"105.2": [
+{
+"id": "9uZ7KWdyACo",
+"t": "Thầy Nguyễn Chí Sơn – Bài 29: Định luật bảo toàn động lượng (KNTT)",
+"en": "Conservation of momentum (Grade 10)",
+"n": "Vì sao va chạm có thể coi là hệ kín?",
+"ne": ""
+},
+{
+"id": "jRliH0jVilM",
+"t": "Physics Demos – Collisions Demo: Two Carts",
+"en": "Collision demos (English)",
+"n": "Quan sát va chạm đàn hồi và va chạm mềm của hai xe.",
+"ne": ""
+}
+],
+"105.3": [
+{
+"id": "jQwTY-WSAeA",
+"t": "VietJack – Bài 30: Thực hành xác định động lượng (KNTT)",
+"en": "Collision experiment (Grade 10)",
+"n": "Vì sao phải đặt băng đệm khí thật nằm ngang?",
+"ne": ""
+},
+{
+"id": "jRliH0jVilM",
+"t": "Physics Demos – Collisions Demo: Two Carts",
+"en": "Collision demos (English)",
+"n": "Quan sát hai xe va chạm trong phòng thí nghiệm.",
+"ne": ""
+}
+],
+"106.1": [
+{
+"id": "cdi5BrjmK-8",
+"t": "Thầy Nguyễn Chí Sơn – Bài 31: Động học chuyển động tròn đều (KNTT)",
+"en": "Circular motion (Grade 10)",
+"n": "Vì sao tốc độ không đổi mà vẫn nói vận tốc thay đổi?",
+"ne": ""
+},
+{
+"id": "jtg8q5rrZoU",
+"t": "Flipping Physics – Centripetal Force Introduction and Demonstration",
+"en": "Circular motion demo (English)",
+"n": "Khi thả dây, vật bay theo hướng nào?",
+"ne": ""
+}
+],
+"106.2": [
+{
+"id": "szVeoT4xHqU",
+"t": "Thầy Nguyễn Chí Sơn – Bài 32: Lực hướng tâm và gia tốc hướng tâm (KNTT)",
+"en": "Centripetal force (Grade 10)",
+"n": "Lực nào là lực hướng tâm trong từng ví dụ?",
+"ne": ""
+},
+{
+"id": "jtg8q5rrZoU",
+"t": "Flipping Physics – Centripetal Force Introduction and Demonstration",
+"en": "Centripetal force demo (English)",
+"n": "Buông dây thì vật bay theo hướng nào?",
+"ne": ""
+}
+],
+"107.1": [
+{
+"id": "0Pnez1pVb90",
+"t": "Thầy Nguyễn Chí Sơn – Bài 33: Biến dạng của vật rắn (KNTT)",
+"en": "Deformation of solids (Grade 10)",
+"n": "Độ cứng của lò xo phụ thuộc những yếu tố nào?",
+"ne": ""
+},
+{
+"id": "SHoBB2RHZsI",
+"t": "Physics Demos – Hooke’s Law Demo: Assorted Springs",
+"en": "Hooke’s law demo (English)",
+"n": "Lò xo cứng và lò xo mềm dãn khác nhau thế nào khi treo cùng một quả nặng?",
+"ne": ""
+}
+],
+"107.2": [
+{
+"id": "OvOwq4vcIzk",
+"t": "Thầy Nguyễn Chí Sơn – Bài 34: Khối lượng riêng. Áp suất chất lỏng (KNTT)",
+"en": "Density and liquid pressure (Grade 10)",
+"n": "Áp suất chất lỏng phụ thuộc những đại lượng nào?",
+"ne": ""
+},
+{
+"id": "pCcr9fax8O4",
+"t": "WSU Physics Videos – Pressure in Liquids",
+"en": "Pressure in liquids (English)",
+"n": "Quan sát tia nước ở các độ sâu khác nhau.",
 "ne": ""
 }
 ]
