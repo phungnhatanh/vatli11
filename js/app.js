@@ -15,7 +15,7 @@ const chProg = c => { const n = c.lessons.filter(l => Store.d.done[l.id]).length
 const bi = () => document.body.classList.contains('bi');
 const cname = c => c.kind === 'cd' ? 'Chuyên đề ' + c.rn : 'Chương ' + (c.n || c.id);
 const lno = l => l.ch.kind === 'cd' ? l.no : l.ch.n ? l.ch.n + '.' + l.id.split('.')[1] : l.id;
-/* Khối lớp đang xem (10 hoặc 11); chương không ghi grade là khối 11 */
+/* Khối lớp đang xem (10, 11 hoặc 12); chương không ghi grade là khối 11 */
 const gradeOf = c => c.grade || 11;
 const curGrade = () => Store.d.grade || 11;
 const setGrade = g => { if (Store.d.grade !== g) { Store.d.grade = g; Store.save(); } };
@@ -227,8 +227,8 @@ function pageHome() {
   <section class="hero"><div class="orb">⚛</div>
     <h1>Học Vật lí với thầy Phùng Nhật Anh</h1>
     ${en('Learn Physics with Mr. Phung Nhat Anh')}
-    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí ${G} (chương trình GDPT 2018), kèm 3 chuyên đề học tập.</p>
-    <a class="btn white" href="#/ch/${chs[0].id}">Bắt đầu học →</a>${curGrade() === 10 ? '' : ' <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>'}
+    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí ${G} (chương trình GDPT 2018)${chs.some(c => c.kind === 'cd') ? ', kèm 3 chuyên đề học tập' : ''}.</p>
+    <a class="btn white" href="#/ch/${chs[0].id}">Bắt đầu học →</a>${curGrade() !== 11 ? '' : ' <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>'}
   </section>
   ${gradeTabs(G)}
   <div class="grid g2" style="margin-top:20px">
@@ -239,19 +239,19 @@ function pageHome() {
   <div class="sec-title"><h2>📚 Các chương học</h2></div>
   <div class="grid g3">${chs.filter(c => c.kind !== 'cd').map(chCard).join('')}
 </div>
-  <div class="sec-title"><h2>🧩 Chuyên đề học tập</h2></div>
-  <div class="grid g3">${chs.filter(c => c.kind === 'cd').map(chCard).join('')}</div>
+  ${chs.some(c => c.kind === 'cd') ? `<div class="sec-title"><h2>🧩 Chuyên đề học tập</h2></div>
+  <div class="grid g3">${chs.filter(c => c.kind === 'cd').map(chCard).join('')}</div>` : ''}
   ${G === 11 ? `<div class="sec-title"><h2>📝 Ôn tập & đề kiểm tra</h2></div>
   <div class="grid g3"><a class="card lab-card" href="#/exams"><span class="ic">📝</span><b>Đề ôn tập cuối học kì I</b><span style="color:var(--mute);font-size:14px">${EXAMS.length} đề làm trực tuyến, có tính giờ, chấm tự động và lời giải chi tiết.</span></a><a class="card lab-card" href="#/exams"><span class="ic">📥</span><b>Tài liệu tải về</b><span style="color:var(--mute);font-size:14px">Đề bản in (PDF), 8 đề kiểm tra thường xuyên kèm hướng dẫn tự sửa bài.</span></a><a class="card lab-card" href="#/exams"><span class="ic">⭐</span><b>Bài tóm tắt bằng AI tiêu biểu</b><span style="color:var(--mute);font-size:14px">8 bài tóm tắt điểm cao của học sinh để tham khảo cách học.</span></a></div>
   <div class="sec-title"><h2>🌏 Đánh giá theo hướng PISA</h2></div>
   <div class="grid g3"><a class="card lab-card" href="#/pisa"><span class="ic">🌏</span><b>${PISA.length} bài kiểm tra PISA</b><span style="color:var(--mute);font-size:14px">Mỗi bài học một tình huống thực tế, 4 câu hỏi, thang điểm 10, có rubric tự đánh giá.</span></a><a class="card lab-card" href="#/pisacd"><span class="ic">📘</span><b>Chuyên đề cho giáo viên</b><span style="color:var(--mute);font-size:14px">Nguyên tắc, kỹ thuật và ví dụ vận dụng PISA trong đánh giá Vật lí 11 (có bản PDF).</span></a></div>
 ` : ''}
   <div class="sec-title"><h2>🎮 Vui mà học</h2></div>
-  <div class="grid g3">${Object.entries(GAMES).filter(([k, g]) => !g.lesson && G === 11).map(([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}</a>`).join('')}<a class="card lab-card" href="#/games"><span class="ic">🧩</span><b>${Object.values(GAMES).filter(g => g.lesson && (g.lesson.startsWith('10') ? 10 : 11) === G).length} game mô phỏng theo bài</b><span style="color:var(--mute);font-size:14px">Mỗi bài một game giải đố vật lí nhiều màn: ${G === 10 ? 'an toàn thí nghiệm, đồ thị, rơi tự do, ném…' : 'con lắc, sóng, điện tích, mạch điện…'} Thu thập sao!</span></a></div>`);
+  <div class="grid g3">${Object.entries(GAMES).filter(([k, g]) => !g.lesson && G === 11).map(([k, g]) => `<a class="card lab-card" href="#/games/${k}"><span class="ic">${g.icon}</span><b>${g.title}</b><span style="color:var(--mute);font-size:14px">${g.desc}</span>${gameEn(k)}</a>`).join('')}<a class="card lab-card" href="#/games"><span class="ic">🧩</span><b>${Object.values(GAMES).filter(g => g.lesson && gradeOf(CH.find(c => String(c.id) === g.lesson.split('.')[0]) || {}) === G).length} game mô phỏng theo bài</b><span style="color:var(--mute);font-size:14px">Mỗi bài một game giải đố vật lí nhiều màn: ${G === 12 ? 'chuyển thể, nội năng, thang nhiệt độ, nhiệt dung riêng…' : G === 10 ? 'an toàn thí nghiệm, đồ thị, rơi tự do, ném…' : 'con lắc, sóng, điện tích, mạch điện…'} Thu thập sao!</span></a></div>`);
   const pb = $('#pfbtn'); if (pb) pb.onclick = () => profForm(pageHome);
   wireGrade(pageHome);
 }
-const gradeTabs = G => `<div class="grade-tabs">${[10, 11].map(g => `<button class="btn ${g === G ? '' : 'ghost'}" data-grade="${g}">Khối ${g}</button>`).join('')}</div>`;
+const gradeTabs = G => `<div class="grade-tabs">${[10, 11, 12].map(g => `<button class="btn ${g === G ? '' : 'ghost'}" data-grade="${g}">Khối ${g}</button>`).join('')}</div>`;
 function wireGrade(redo) { $$('[data-grade]', app).forEach(b => b.onclick = () => { setGrade(+b.dataset.grade); redo(); }); }
 
 /* ---------- Trang chương ---------- */
