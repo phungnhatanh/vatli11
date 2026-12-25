@@ -6605,6 +6605,1693 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 104,
+"grade": 10,
+"n": 4,
+"color": "#7c3aed",
+"icon": "🔋",
+"title": "Năng lượng, công, công suất",
+"en": "Energy, work and power",
+"desc": "Công cơ học, công suất, động năng, thế năng, bảo toàn cơ năng và hiệu suất.",
+"lessons": [
+{
+"id": "104.1",
+"title": "Năng lượng. Công cơ học",
+"sim": null,
+"phet": [
+[
+"Các dạng năng lượng · Energy Forms and Changes",
+"energy-forms-and-changes",
+"Nối nguồn năng lượng với thiết bị, theo dõi các “hạt” năng lượng chuyển dạng."
+],
+[
+"Công viên trượt ván · Energy Skate Park: Basics",
+"energy-skate-park-basics",
+"Bật biểu đồ tròn, quan sát năng lượng đổi dạng khi trượt."
+]
+],
+"en": {
+"title": "Energy and mechanical work",
+"sum": "Energy exists in many forms; it can be transferred or converted but never created or destroyed. A force does work W = Fs cos θ when its point of application moves: positive if θ < 90°, zero at 90°, negative if θ > 90°. The unit is the joule, 1 J = 1 N·m.",
+"vocab": [
+[
+"năng lượng",
+"energy"
+],
+[
+"công cơ học",
+"mechanical work"
+],
+[
+"joule (jun)",
+"joule (J)"
+],
+[
+"sự truyền năng lượng",
+"energy transfer"
+],
+[
+"sự chuyển hóa năng lượng",
+"energy conversion"
+],
+[
+"bảo toàn năng lượng",
+"conservation of energy"
+],
+[
+"công phát động",
+"positive work"
+],
+[
+"công cản",
+"negative work"
+],
+[
+"độ dịch chuyển",
+"displacement"
+],
+[
+"thành phần lực",
+"force component"
+],
+[
+"nhiệt năng",
+"thermal energy"
+],
+[
+"hóa năng",
+"chemical energy"
+],
+[
+"điện năng",
+"electrical energy"
+],
+[
+"cơ năng",
+"mechanical energy"
+]
+]
+},
+"goal": "Sự truyền, chuyển hóa năng lượng; công A = F.s.cos α.",
+"html": "<div class=\"prose\">\n<h3>1. Năng lượng</h3><p>Truyền và chuyển hóa; luôn được bảo toàn.</p>\n<h3>2. Công cơ học</h3><p><b>A = F.s.cos α</b> (J).</p>\n<h3>3. Dấu của công</h3><p>α &lt; 90°: phát động; α = 90°: A = 0; α &gt; 90°: công cản.</p>\n<h3>4. Ví dụ</h3><p>Kéo thùng 150 N, góc 30°, đi 29 m: A ≈ 3767 J.</p></div>",
+"ex": [
+{
+"q": "Một ô tô khối lượng 1,5 tấn được nâng lên độ cao 160 cm trong trạm sửa chữa. Tính công tối thiểu để nâng xe (g = 10 m/s²).",
+"en": [
+"A 1.5-tonne car is raised 160 cm. Find the minimum work (g = 10 m/s²).",
+"",
+""
+],
+"sol": "<p>Lực nâng tối thiểu bằng trọng lượng xe:</p><p>F=P=1500×10=15000 N</p><p>A=F h=15000×1,6=24000 J</p><p><b>Đáp số:</b> A = 24 kJ</p>",
+"hint": "Lực nâng tối thiểu bằng trọng lượng."
+},
+{
+"q": "Một học sinh khối lượng 50 kg đi lên cầu thang gồm 20 bậc, mỗi bậc cao 15 cm, rộng 20 cm. Tính công tối thiểu học sinh thực hiện (g = 10 m/s²).",
+"en": [
+"A 50 kg student climbs 20 steps, each 15 cm high. Find the minimum work.",
+"",
+""
+],
+"sol": "<p>Chỉ cần tính độ cao đi lên; chiều rộng bậc không dùng đến.</p><p>h=20×0,15=3 m</p><p>A=m g h=50×10×3=1500 J</p><p><b>Đáp số:</b> A = 1500 J</p>",
+"hint": "Chỉ tính độ cao."
+},
+{
+"q": "Người kéo thùng hàng 80 kg trượt 29 m trên sàn ngang bằng dây hợp với phương ngang 30°, lực kéo 150 N. Tính công của lực kéo.",
+"en": [
+"A crate is pulled 29 m by a 150 N rope at 30°. Find the work done by the rope.",
+"",
+""
+],
+"sol": "<p>A=F s cos α</p><p>A=150×29×cos 30°≈3767 J</p><p>Khối lượng 80 kg không cần dùng khi tính công của lực kéo.</p><p><b>Đáp số:</b> A ≈ 3767 J</p>",
+"hint": "Nhân thêm cos α."
+},
+{
+"q": "Thùng 50 kg được kéo 40 m trên sàn ngang bằng lực 100 N hợp với phương ngang 37°, lực ma sát 50 N (lấy cos 37° = 0,8). Tính công của lực kéo, lực ma sát, trọng lực và công tổng cộng.",
+"en": [
+"50 kg crate, 100 N at 37°, friction 50 N, 40 m. Find each work and the net work.",
+"",
+""
+],
+"sol": "<p>A<sub>k</sub>=100×40×0,8=3200 J</p><p>A<sub>ms</sub>=50×40×cos 180°=−2000 J</p><p>Trọng lực và phản lực vuông góc chuyển động: công bằng 0.</p><p>A=3200−2000=1200 J</p><p><b>Đáp số:</b> 3200 J;  −2000 J;  0;  công tổng 1200 J</p>",
+"hint": "Ma sát ngược chiều: cos 180°."
+},
+{
+"q": "Đẩy ô tô chết máy bằng lực ngang 300 N đi được 5,0 m. Tính công của lực đẩy. Phần năng lượng đó đi đâu?",
+"en": [
+"A car is pushed with 300 N for 5.0 m. Find the work done. Where does the energy go?",
+"",
+""
+],
+"sol": "<p>A=F s=300×5=1500 J</p><p>1500 J được truyền sang ô tô: thành động năng và nhiệt năng do ma sát, lực cản.</p><p><b>Đáp số:</b> A = 1500 J</p>",
+"hint": "Lực cùng hướng chuyển động."
+},
+{
+"q": "Một người xách bao gạo 20 kg từ sàn lên cao 1,5 m, rồi giữ nguyên độ cao đó đi ngang 4 m với tốc độ không đổi. Tính công của lực tay trong mỗi giai đoạn (g = 10 m/s²).",
+"en": [
+"A 20 kg sack is lifted 1.5 m, then carried 4 m horizontally at constant speed. Find the work of the hand in each stage.",
+"",
+""
+],
+"sol": "<p>Giai đoạn 1: lực tay 200 N, cùng hướng chuyển động.</p><p>A<sub>1</sub>=200×1,5=300 J</p><p>Giai đoạn 2: lực tay thẳng đứng, chuyển động ngang: α = 90°.</p><p>A<sub>2</sub>=0 J</p><p><b>Đáp số:</b> A₁ = 300 J;  A₂ = 0</p>",
+"hint": "Xét góc giữa lực tay và chuyển động."
+}
+],
+"quiz": [
+{
+"q": "Đơn vị của công trong hệ SI là",
+"o": [
+"oát (W)",
+"jun (J)",
+"niutơn (N)",
+"kilôgam (kg)"
+],
+"a": 1,
+"e": "1 J = 1 N.m.",
+"en": [
+"The SI unit of work is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực KHÔNG sinh công khi lực",
+"o": [
+"cùng hướng chuyển động",
+"ngược hướng chuyển động",
+"vuông góc với hướng chuyển động",
+"hợp góc 45° với hướng chuyển động"
+],
+"a": 2,
+"e": "cos 90° = 0.",
+"en": [
+"A force does no work when it is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực 20 N hợp góc 60° với độ dịch chuyển 5 m thực hiện công",
+"o": [
+"50 J",
+"100 J",
+"87 J",
+"25 J"
+],
+"a": 0,
+"e": "20 × 5 × 0,5.",
+"en": [
+"20 N at 60° over 5 m does",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nâng đều vật 10 kg lên cao 2 m (g = 10). Công tối thiểu là",
+"o": [
+"20 J",
+"50 J",
+"200 J",
+"100 J"
+],
+"a": 2,
+"e": "mgh.",
+"en": [
+"Lift 10 kg by 2 m:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật trượt xuống mặt phẳng nghiêng. Lực sinh công âm là",
+"o": [
+"lực ma sát",
+"trọng lực",
+"phản lực pháp tuyến",
+"không lực nào"
+],
+"a": 0,
+"e": "Ngược chiều chuyển động.",
+"en": [
+"A block slides down; negative work is done by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "104.2",
+"title": "Công suất",
+"sim": null,
+"phet": [
+[
+"Các dạng năng lượng · Energy Forms and Changes",
+"energy-forms-and-changes",
+"Đạp xe làm sáng bóng đèn: đạp nhanh hay chậm thì công suất đèn lớn hơn?"
+],
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Đẩy thùng với lực không đổi, quan sát tốc độ tăng: công suất P = Fv thay đổi thế nào?"
+]
+],
+"en": {
+"title": "Power",
+"sum": "Power is the rate of doing work, P = W/t, measured in watts (1 W = 1 J/s). When the force is along the motion, P = Fv, so at a given engine power a lower speed provides a larger force. The kilowatt-hour is a unit of energy equal to 3.6 MJ.",
+"vocab": [
+[
+"công suất",
+"power"
+],
+[
+"oát",
+"watt (W)"
+],
+[
+"công suất trung bình",
+"average power"
+],
+[
+"công suất tức thời",
+"instantaneous power"
+],
+[
+"tốc độ sinh công",
+"rate of doing work"
+],
+[
+"kilôoát giờ",
+"kilowatt-hour"
+],
+[
+"mã lực",
+"horsepower"
+],
+[
+"động cơ",
+"engine / motor"
+],
+[
+"hộp số",
+"gearbox"
+],
+[
+"líp nhiều tầng",
+"cassette sprocket"
+],
+[
+"lực kéo",
+"driving force"
+],
+[
+"lực cản",
+"resistive force"
+],
+[
+"thang máy",
+"lift / elevator"
+],
+[
+"leo dốc",
+"climb a hill"
+]
+]
+},
+"goal": "P = A/t = F.v; các đơn vị W, kW, kWh.",
+"html": "<div class=\"prose\">\n<h3>1. Định nghĩa</h3><p><b>P = A/t</b>, đơn vị oát (W).</p>\n<h3>2. Liên hệ</h3><p><b>P = F.v</b></p>\n<h3>3. Đơn vị công</h3><p>1 kWh = 3,6.10<sup>6</sup> J.</p>\n<h3>4. Ví dụ</h3><p>Kéo gàu 15 kg lên 8 m trong 10 s: P = 120 W.</p></div>",
+"ex": [
+{
+"q": "Công nhân 1 kéo 20 kg gạch lên cao 10 m trong 10 s; công nhân 2 kéo 21 kg lên 11 m trong 20 s. Tính công suất mỗi người (g = 10 m/s²).",
+"en": [
+"Worker 1 lifts 20 kg by 10 m in 10 s; worker 2 lifts 21 kg by 11 m in 20 s. Find each power.",
+"",
+""
+],
+"sol": "<p>P<sub>1</sub>=20×10×<span class=\"fr\"><span>10</span><span>10</span></span>=200 W</p><p>P<sub>2</sub>=21×10×<span class=\"fr\"><span>11</span><span>20</span></span>=115,5 W</p><p><b>Đáp số:</b> P₁ = 200 W;  P₂ = 115,5 W</p>",
+"hint": "Tính công nâng rồi chia thời gian."
+},
+{
+"q": "Kéo đều gàu nước 15 kg từ giếng sâu 8 m trong 10 s, lấy g = 10 m/s². Tính công suất của người kéo.",
+"en": [
+"A 15 kg bucket is raised 8 m in 10 s at constant speed. Find the power.",
+"",
+""
+],
+"sol": "<p>v=<span class=\"fr\"><span>8</span><span>10</span></span>=0,8 m/s</p><p>Kéo đều nên lực kéo bằng trọng lượng:</p><p>F=15×10=150 N</p><p>P=F v=150×0,8=120 W</p><p><b>Đáp số:</b> P = 120 W</p>",
+"hint": "Kéo đều: F = mg."
+},
+{
+"q": "Thang máy có tổng trọng lượng 20 000 N đi lên đều 18 m trong 10 s. Tính công suất có ích của động cơ.",
+"en": [
+"A loaded lift of weight 20 000 N rises 18 m in 10 s. Find the useful power.",
+"",
+""
+],
+"sol": "<p>A=20000×18=360000 J</p><p>P=<span class=\"fr\"><span>A</span><span>t</span></span>=<span class=\"fr\"><span>360000</span><span>10</span></span>=36000 W</p><p><b>Đáp số:</b> P = 36 kW</p>",
+"hint": "A = P.h, rồi chia t."
+},
+{
+"q": "Ô tô 1 tấn chạy đều 54 km/h trên đường ngang, công suất 5 kW. a) Tính lực cản. b) Xe lên dốc nghiêng 2,3° vẫn với tốc độ đó, lực cản không đổi. Tính công suất (g = 10 m/s²).",
+"en": [
+"A 1 t car: 5 kW at 54 km/h on a level road. Find the power at the same speed up a 2.3° slope.",
+"",
+""
+],
+"sol": "<p>v=15 m/s;    F<sub>c</sub>=<span class=\"fr\"><span>5000</span><span>15</span></span>≈333 N</p><p>F=F<sub>c</sub>+m g sin 2,3°≈333+401=734 N</p><p>P=F v≈734×15≈11000 W</p><p><b>Đáp số:</b> F<sub>c</sub> ≈ 333 N;  P ≈ 11 kW</p>",
+"hint": "Đổi km/h ra m/s; lên dốc thêm mg sin α."
+},
+{
+"q": "Một người 60 kg chạy lên cầu thang cao 4,5 m trong 4,0 s. Tính công suất trung bình (g = 9,8 m/s²). (Giancoli, Example 6-13)",
+"en": [
+"A 60 kg jogger runs up stairs 4.5 m high in 4.0 s. Find the average power.",
+"",
+""
+],
+"sol": "<p>A=m g h=60×9,8×4,5=2646 J</p><p>P=<span class=\"fr\"><span>A</span><span>t</span></span>=<span class=\"fr\"><span>2646</span><span>4</span></span>≈660 W</p><p>Gần bằng 0,9 mã lực; người không duy trì được lâu.</p><p><b>Đáp số:</b> P ≈ 660 W</p>",
+"hint": "A = mgh."
+},
+{
+"q": "Tim người có công suất khoảng 3 W. a) Tính công tim thực hiện trong 70 năm. b) Xe tải công suất 3×10⁵ W cần bao lâu để thực hiện công đó? (1 năm = 365 ngày)",
+"en": [
+"A 3 W heart works for 70 years. How long would a 3×10⁵ W truck take to do the same work?",
+"",
+""
+],
+"sol": "<p>A=3×70×365×86400≈6,6×10<sup>9</sup> J</p><p>t=<span class=\"fr\"><span>A</span><span>P</span></span>≈22000 s</p><p>Chỉ khoảng 6,1 giờ.</p><p><b>Đáp số:</b> A ≈ 6,6×10⁹ J;  t ≈ 6,1 giờ</p>",
+"hint": "A = P.t; đổi năm ra giây."
+}
+],
+"quiz": [
+{
+"q": "Công suất đặc trưng cho",
+"o": [
+"khả năng tác dụng lực",
+"tốc độ sinh công",
+"khối lượng của vật",
+"quãng đường đi được"
+],
+"a": 1,
+"e": "Mục I.",
+"en": [
+"Power describes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức ĐÚNG là",
+"o": [
+"P=A t",
+"P=<span class=\"fr\"><span>t</span><span>A</span></span>",
+"P=<span class=\"fr\"><span>F</span><span>v</span></span>",
+"P=F v"
+],
+"a": 3,
+"e": "Mục II.",
+"en": [
+"The correct formula is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy thực hiện công 600 J trong 1 phút. Công suất là",
+"o": [
+"600 W",
+"10 W",
+"36 000 W",
+"100 W"
+],
+"a": 1,
+"e": "600/60.",
+"en": [
+"600 J in one minute:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ô tô chạy đều 20 m/s, lực kéo 2000 N. Công suất động cơ là",
+"o": [
+"100 W",
+"4 kW",
+"40 kW",
+"400 kW"
+],
+"a": 2,
+"e": "Fv.",
+"en": [
+"2000 N at 20 m/s:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xe máy lên dốc cao nên đi số thấp để",
+"o": [
+"tăng tốc độ",
+"giảm công của trọng lực",
+"giảm khối lượng",
+"tăng lực kéo"
+],
+"a": 3,
+"e": "P = Fv.",
+"en": [
+"A low gear uphill",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "104.3",
+"title": "Động năng, thế năng",
+"sim": null,
+"phet": [
+[
+"Công viên trượt ván · Energy Skate Park: Basics",
+"energy-skate-park-basics",
+"Đổi khối lượng người trượt, quan sát cột động năng và thế năng."
+],
+[
+"Công viên trượt ván (nâng cao) · Energy Skate Park",
+"energy-skate-park",
+"Di chuyển mốc thế năng (reference height): thế năng đổi ra sao?"
+]
+],
+"en": {
+"title": "Kinetic and potential energy",
+"sum": "A moving object has kinetic energy KE = ½mv², and the net work done on it equals the change in its kinetic energy. An object raised above a reference level has gravitational potential energy PE = mgh; the change in PE depends only on the change in height. Deformed elastic objects store elastic potential energy.",
+"vocab": [
+[
+"động năng",
+"kinetic energy"
+],
+[
+"thế năng",
+"potential energy"
+],
+[
+"thế năng trọng trường",
+"gravitational potential energy"
+],
+[
+"thế năng đàn hồi",
+"elastic potential energy"
+],
+[
+"mốc thế năng",
+"reference level"
+],
+[
+"định lí động năng",
+"work–energy principle"
+],
+[
+"độ cao",
+"height"
+],
+[
+"búa máy",
+"pile driver"
+],
+[
+"đóng cọc",
+"drive a pile"
+],
+[
+"cần cẩu",
+"crane"
+],
+[
+"cung tên",
+"bow and arrow"
+],
+[
+"tốc độ",
+"speed"
+],
+[
+"trọng trường",
+"gravitational field"
+],
+[
+"dự trữ năng lượng",
+"store energy"
+]
+]
+},
+"goal": "W_đ = mv²/2, W_t = mgh; định lí động năng; mốc thế năng.",
+"html": "<div class=\"prose\">\n<h3>1. Động năng</h3><p><b>W<sub>đ</sub> = mv²/2</b>; A = ΔW<sub>đ</sub>.</p>\n<h3>2. Thế năng</h3><p><b>W<sub>t</sub> = mgh</b>, phụ thuộc mốc.</p>\n<h3>3. Công của trọng lực</h3><p>A<sub>P</sub> = W<sub>t1</sub> − W<sub>t2</sub>.</p>\n<h3>4. Ví dụ</h3><p>Búa 500 kg cao 10 m: W<sub>t</sub> = 49 kJ.</p></div>",
+"ex": [
+{
+"q": "Tính động năng của: a) quả bóng tennis 60 g bay với tốc độ 196 km/h; b) mũi tên 48 g bay với tốc độ 10 m/s.",
+"en": [
+"Find the KE of a 60 g tennis ball at 196 km/h and a 48 g arrow at 10 m/s.",
+"",
+""
+],
+"sol": "<p>v=<span class=\"fr\"><span>196</span><span>3,6</span></span>≈54,4 m/s</p><p>W<sub>đ</sub>=0,060×<span class=\"fr\"><span>(54,4)<sup>2</sup></span><span>2</span></span>≈89 J</p><p>W<sub>đ</sub>=0,048×<span class=\"fr\"><span>10<sup>2</sup></span><span>2</span></span>=2,4 J</p><p><b>Đáp số:</b> a) ≈ 89 J;  b) 2,4 J</p>",
+"hint": "Đổi km/h ra m/s."
+},
+{
+"q": "Cần một công bằng bao nhiêu để tăng tốc ô tô 1000 kg từ 20 m/s lên 30 m/s? (Giancoli, Example 6-4)",
+"en": [
+"How much net work speeds a 1000 kg car from 20 m/s to 30 m/s?",
+"",
+""
+],
+"sol": "<p>A=1000×<span class=\"fr\"><span>30<sup>2</sup></span><span>2</span></span>−1000×<span class=\"fr\"><span>20<sup>2</sup></span><span>2</span></span></p><p>A=450000−200000=250000 J</p><p><b>Đáp số:</b> A = 2,5×10⁵ J</p>",
+"hint": "Lấy hiệu hai động năng."
+},
+{
+"q": "Vật 10 kg trượt trên mặt ngang với tốc độ 5 km/h thì chịu ma sát và dừng lại sau 1 m. Tính hệ số ma sát trượt (g = 9,8 m/s²).",
+"en": [
+"A 10 kg object at 5 km/h stops in 1 m. Find the coefficient of friction.",
+"",
+""
+],
+"sol": "<p>v=<span class=\"fr\"><span>5</span><span>3,6</span></span>≈1,39 m/s</p><p>Định lí động năng: công của ma sát bằng độ biến thiên động năng.</p><p>−μ m g s=0−m <span class=\"fr\"><span>v<sup>2</sup></span><span>2</span></span></p><p>μ=<span class=\"fr\"><span>v<sup>2</sup></span><span>2 g s</span></span>≈<span class=\"fr\"><span>1,93</span><span>19,6</span></span>≈0,098</p><p><b>Đáp số:</b> μ ≈ 0,098</p>",
+"hint": "Công của ma sát bằng độ biến thiên động năng."
+},
+{
+"q": "Đầu búa máy 500 kg được nâng lên độ cao 10 m so với đầu cọc. Tính thế năng của búa (mốc ở đầu cọc, g = 9,8 m/s²).",
+"en": [
+"A 500 kg hammer is raised 10 m above the pile. Find its potential energy.",
+"",
+""
+],
+"sol": "<p>W<sub>t</sub>=m g h=500×9,8×10=49000 J</p><p>Khi rơi, năng lượng này dùng để đóng cọc.</p><p><b>Đáp số:</b> W<sub>t</sub> = 49 kJ</p>",
+"hint": "W_t = mgh."
+},
+{
+"q": "Cần cẩu nâng thùng hàng 500 kg từ mặt đất lên độ cao 40 m (cáp treo dài 50 m, thùng được đưa ngang 30 m). Tính công tối thiểu (g = 9,8 m/s²).",
+"en": [
+"A crane lifts 500 kg to a height of 40 m while moving it 30 m sideways. Find the minimum work.",
+"",
+""
+],
+"sol": "<p>Chỉ độ cao làm thế năng thay đổi.</p><p>A=m g h=500×9,8×40=196000 J</p><p><b>Đáp số:</b> A = 196 kJ</p>",
+"hint": "Chỉ độ cao mới quan trọng."
+},
+{
+"q": "Quyển sách 1 kg đặt trên giá cách sàn 2,0 m; mặt bàn cách sàn 0,8 m (g = 10 m/s²). Tính thế năng của sách khi chọn mốc: a) ở sàn; b) ở mặt bàn.",
+"en": [
+"A 1 kg book is on a shelf 2.0 m above the floor; the table top is 0.8 m high. Find the PE for each reference.",
+"",
+""
+],
+"sol": "<p>W<sub>t</sub>=1×10×2,0=20 J</p><p>W<sub>t</sub>=1×10×(2,0−0,8)=12 J</p><p><b>Đáp số:</b> a) 20 J;  b) 12 J</p>",
+"hint": "Tính h từ mốc đã chọn."
+}
+],
+"quiz": [
+{
+"q": "Tốc độ của vật tăng gấp đôi (khối lượng không đổi) thì động năng",
+"o": [
+"tăng gấp 4",
+"tăng gấp 2",
+"không đổi",
+"giảm một nửa"
+],
+"a": 0,
+"e": "Tỉ lệ v².",
+"en": [
+"Double the speed: KE",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 2 kg chuyển động với tốc độ 3 m/s có động năng",
+"o": [
+"6 J",
+"9 J",
+"18 J",
+"3 J"
+],
+"a": 1,
+"e": "2 × 9 / 2.",
+"en": [
+"2 kg at 3 m/s:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 5 kg ở độ cao 4 m so với mốc (g = 10) có thế năng",
+"o": [
+"20 J",
+"50 J",
+"200 J",
+"80 J"
+],
+"a": 2,
+"e": "mgh.",
+"en": [
+"5 kg at 4 m:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ô tô 1000 kg chạy 72 km/h có động năng",
+"o": [
+"72 kJ",
+"200 kJ",
+"400 kJ",
+"2592 kJ"
+],
+"a": 1,
+"e": "v = 20 m/s.",
+"en": [
+"1000 kg at 72 km/h:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 0,5 kg có động năng 4 J thì tốc độ là",
+"o": [
+"8 m/s",
+"2 m/s",
+"16 m/s",
+"4 m/s"
+],
+"a": 3,
+"e": "v² = 16.",
+"en": [
+"0.5 kg with 4 J moves at",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "104.4",
+"title": "Cơ năng và bảo toàn cơ năng",
+"sim": null,
+"phet": [
+[
+"Công viên trượt ván · Energy Skate Park: Basics",
+"energy-skate-park-basics",
+"Chạy không ma sát rồi bật ma sát, so sánh cột “Total”."
+],
+[
+"Con lắc đơn · Pendulum Lab",
+"pendulum-lab",
+"Bật biểu đồ năng lượng, đổi góc lệch ban đầu."
+]
+],
+"en": {
+"title": "Conservation of mechanical energy",
+"sum": "Mechanical energy is the sum of kinetic and potential energy. As an object moves, one changes into the other. If only gravity does work, the total stays constant: ½mv₁² + mgh₁ = ½mv₂² + mgh₂. With friction or air resistance, mechanical energy decreases and becomes thermal energy.",
+"vocab": [
+[
+"cơ năng",
+"mechanical energy"
+],
+[
+"bảo toàn cơ năng",
+"conservation of mechanical energy"
+],
+[
+"chuyển hóa",
+"transformation"
+],
+[
+"con lắc đơn",
+"simple pendulum"
+],
+[
+"vị trí cân bằng",
+"equilibrium position"
+],
+[
+"rơi tự do",
+"free fall"
+],
+[
+"tàu lượn",
+"roller coaster"
+],
+[
+"máng trượt",
+"track / half-pipe"
+],
+[
+"lực cản không khí",
+"air resistance"
+],
+[
+"ma sát",
+"friction"
+],
+[
+"lực thế",
+"conservative force"
+],
+[
+"độ cao cực đại",
+"maximum height"
+],
+[
+"nhảy sào",
+"pole vault"
+],
+[
+"thác nước",
+"waterfall"
+]
+]
+},
+"goal": "W = W_đ + W_t; bảo toàn khi chỉ có trọng lực sinh công.",
+"html": "<div class=\"prose\">\n<h3>1. Cơ năng</h3><p><b>W = mv²/2 + mgh</b>.</p>\n<h3>2. Bảo toàn</h3><p>Chỉ có trọng lực sinh công: W = hằng số.</p>\n<h3>3. Có ma sát</h3><p>Cơ năng giảm, thành nhiệt.</p>\n<h3>4. Ví dụ</h3><p>Con lắc 0,6 m, 30°: v<sub>max</sub> ≈ 1,26 m/s.</p></div>",
+"ex": [
+{
+"q": "Một vật rơi tự do từ độ cao 10 m (g = 9,8 m/s²). Ở độ cao nào động năng bằng thế năng? Tốc độ khi đó bằng bao nhiêu?",
+"en": [
+"An object falls from 10 m. At what height is KE = PE, and how fast is it then?",
+"",
+""
+],
+"sol": "<p>Mốc ở mặt đất: cơ năng W = mgH.</p><p>W<sub>đ</sub>=W<sub>t</sub> → 2 m g h=m g H → h=<span class=\"fr\"><span>H</span><span>2</span></span>=5 m</p><p>v=√<span class=\"ov\">2×9,8×5</span>≈9,9 m/s</p><p><b>Đáp số:</b> h = 5 m;  v ≈ 9,9 m/s</p>",
+"hint": "Viết cơ năng ở đỉnh và tại độ cao h."
+},
+{
+"q": "Vật 0,5 kg thả rơi từ độ cao 0,8 m (g = 9,8 m/s², mốc ở đất). Tính thế năng và động năng khi vật ở độ cao 0,6 m.",
+"en": [
+"A 0.5 kg object is dropped from 0.8 m. Find PE and KE at 0.6 m.",
+"",
+""
+],
+"sol": "<p>W=0,5×9,8×0,8=3,92 J</p><p>W<sub>t</sub>=0,5×9,8×0,6=2,94 J</p><p>W<sub>đ</sub>=3,92−2,94=0,98 J</p><p><b>Đáp số:</b> W<sub>t</sub> = 2,94 J;  W<sub>đ</sub> = 0,98 J</p>",
+"hint": "Cơ năng bằng thế năng lúc thả."
+},
+{
+"q": "Con lắc đơn dài 0,6 m. Truyền cho vật ở vị trí cân bằng tốc độ v₀ thì dây lệch được góc lớn nhất 30°. Tính v₀ (g = 9,8 m/s²).",
+"en": [
+"A 0.6 m pendulum swings up to 30°. Find the speed at the lowest point.",
+"",
+""
+],
+"sol": "<p>h=l (1−cos 30°)≈0,080 m</p><p>m <span class=\"fr\"><span>v<sub>0</sub><sup>2</sup></span><span>2</span></span>=m g h</p><p>v<sub>0</sub>=√<span class=\"ov\">2×9,8×0,080</span>≈1,26 m/s</p><p><b>Đáp số:</b> v₀ ≈ 1,26 m/s</p>",
+"hint": "h = l(1 − cos α)."
+},
+{
+"q": "Tàu lượn xuất phát không tốc độ đầu từ đỉnh cao 40 m, bỏ qua ma sát (g = 9,8 m/s²). a) Tính tốc độ ở chân dốc. b) Ở độ cao nào tốc độ bằng một nửa giá trị đó? (Giancoli, Example 6-8)",
+"en": [
+"A coaster starts at rest 40 m high. Find the speed at the bottom and the height where it is half that.",
+"",
+""
+],
+"sol": "<p>v=√<span class=\"ov\">2×9,8×40</span>=28 m/s</p><p>Khi v = 14 m/s:</p><p>h=40−<span class=\"fr\"><span>14<sup>2</sup></span><span>2×9,8</span></span>=30 m</p><p><b>Đáp số:</b> a) 28 m/s;  b) 30 m</p>",
+"hint": "Giản ước m ở hai vế."
+},
+{
+"q": "Ném một vật thẳng đứng lên cao từ mặt đất với tốc độ 10 m/s (g = 10 m/s², bỏ qua cản). Tính độ cao cực đại và độ cao mà động năng bằng thế năng.",
+"en": [
+"A ball is thrown up at 10 m/s. Find the maximum height and where KE = PE.",
+"",
+""
+],
+"sol": "<p>h<sub>max</sub>=<span class=\"fr\"><span>v<sup>2</sup></span><span>2 g</span></span>=<span class=\"fr\"><span>100</span><span>20</span></span>=5 m</p><p>h=<span class=\"fr\"><span>h<sub>max</sub></span><span>2</span></span>=2,5 m</p><p><b>Đáp số:</b> h<sub>max</sub> = 5 m;  W<sub>đ</sub> = W<sub>t</sub> ở 2,5 m</p>",
+"hint": "Độ cao cực đại khi v = 0."
+},
+{
+"q": "Con lắc trong phần khởi động dài 1 m, thả nhẹ ở góc 60° (g = 10 m/s²). Tính tốc độ khi qua vị trí thấp nhất và góc lớn nhất ở phía bên kia.",
+"en": [
+"A 1 m pendulum is released from 60°. Find the maximum speed and the angle reached on the other side.",
+"",
+""
+],
+"sol": "<p>h=1×(1−cos 60°)=0,5 m</p><p>v=√<span class=\"ov\">2×10×0,5</span>≈3,16 m/s</p><p>Bỏ qua cản, vật lên lại đúng độ cao cũ: góc 60°.</p><p><b>Đáp số:</b> v ≈ 3,2 m/s;  góc 60°</p>",
+"hint": "Tính h từ góc lệch."
+}
+],
+"quiz": [
+{
+"q": "Cơ năng được bảo toàn khi vật",
+"o": [
+"chỉ chịu trọng lực",
+"chịu lực ma sát",
+"chịu lực cản không khí",
+"được động cơ kéo"
+],
+"a": 0,
+"e": "Điều kiện.",
+"en": [
+"Mechanical energy is conserved when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Con lắc đơn (bỏ qua cản) qua vị trí thấp nhất thì",
+"o": [
+"thế năng lớn nhất",
+"động năng bằng 0",
+"cơ năng bằng 0",
+"động năng lớn nhất"
+],
+"a": 3,
+"e": "Mốc ở đó.",
+"en": [
+"At the lowest point of a pendulum",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật rơi tự do từ 20 m (g = 10). Tốc độ khi chạm đất là",
+"o": [
+"10 m/s",
+"14 m/s",
+"20 m/s",
+"400 m/s"
+],
+"a": 2,
+"e": "√400.",
+"en": [
+"Falling 20 m, landing speed:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Rơi từ độ cao H, động năng bằng thế năng ở độ cao",
+"o": [
+"H/4",
+"H/3",
+"2H/3",
+"H/2"
+],
+"a": 3,
+"e": "h = H/2.",
+"en": [
+"Falling from H, KE = PE at",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 1 kg, cơ năng 50 J, ở độ cao 3 m (g = 10). Động năng là",
+"o": [
+"20 J",
+"30 J",
+"50 J",
+"80 J"
+],
+"a": 0,
+"e": "50 − 30.",
+"en": [
+"1 kg, total 50 J, at 3 m:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "104.5",
+"title": "Hiệu suất",
+"sim": null,
+"phet": [
+[
+"Các dạng năng lượng · Energy Forms and Changes",
+"energy-forms-and-changes",
+"So sánh đèn dây tóc và đèn tiết kiệm điện khi cùng một nguồn."
+],
+[
+"Công viên trượt ván · Energy Skate Park",
+"energy-skate-park",
+"Bật ma sát: bao nhiêu phần cơ năng thành nhiệt?"
+]
+],
+"en": {
+"title": "Efficiency",
+"sum": "In every energy conversion some energy is wasted, usually as heat. Efficiency is the useful output divided by the total input, H = W_useful/W_total × 100% = P_useful/P_total × 100%, and is always below 100% for real devices. For a heat engine H = A/Q.",
+"vocab": [
+[
+"hiệu suất",
+"efficiency"
+],
+[
+"năng lượng có ích",
+"useful energy"
+],
+[
+"năng lượng hao phí",
+"wasted energy"
+],
+[
+"năng lượng toàn phần",
+"total input energy"
+],
+[
+"công có ích",
+"useful work"
+],
+[
+"công suất có ích",
+"useful power output"
+],
+[
+"động cơ nhiệt",
+"heat engine"
+],
+[
+"động cơ điện",
+"electric motor"
+],
+[
+"nhiên liệu",
+"fuel"
+],
+[
+"nhiệt tỏa ra",
+"heat released"
+],
+[
+"sơ đồ Sankey",
+"Sankey diagram"
+],
+[
+"pin mặt trời",
+"solar cell"
+],
+[
+"tiết kiệm năng lượng",
+"energy saving"
+],
+[
+"khí thải",
+"exhaust gas"
+]
+]
+},
+"goal": "Năng lượng có ích, hao phí; H = W_ci/W_tp.",
+"html": "<div class=\"prose\">\n<h3>1. Có ích – hao phí</h3><p>Hao phí thường là nhiệt.</p>\n<h3>2. Hiệu suất</h3><p><b>H = W<sub>ci</sub>/W<sub>tp</sub>.100%</b></p>\n<h3>3. Động cơ nhiệt</h3><p>H = A/Q.100%.</p>\n<h3>4. Ví dụ</h3><p>Cầu trượt: H ≈ 20%.</p></div>",
+"ex": [
+{
+"q": "Em bé 20 kg chơi cầu trượt từ trạng thái nghỉ, cầu trượt dài 4 m, nghiêng 40°. Đến chân cầu trượt tốc độ là 3,2 m/s; lấy g = 10 m/s². Tính công của lực ma sát và hiệu suất biến thế năng thành động năng.",
+"en": [
+"A 20 kg child slides 4 m down a 40° slide, reaching 3.2 m/s. Find the friction work and the efficiency.",
+"",
+""
+],
+"sol": "<p>h=4 sin 40°≈2,57 m;    W<sub>tp</sub>=m g h≈514 J</p><p>W<sub>ci</sub>=20×<span class=\"fr\"><span>(3,2)<sup>2</sup></span><span>2</span></span>≈102 J</p><p>A<sub>ms</sub>=W<sub>ci</sub>−W<sub>tp</sub>≈−412 J</p><p>H≈<span class=\"fr\"><span>102</span><span>514</span></span> ×100%≈20%</p><p><b>Đáp số:</b> A<sub>ms</sub> ≈ −412 J;  H ≈ 20%</p>",
+"hint": "Toàn phần là thế năng, có ích là động năng."
+},
+{
+"q": "Ô tô chạy 54 km/h có 60 lít xăng, công suất động cơ 45 kW, hiệu suất 25%. Xe đi được bao xa? (xăng: 46×10⁶ J/kg, 700 kg/m³)",
+"en": [
+"A car at 54 km/h has 60 L of petrol, 45 kW output, 25% efficiency. How far can it go?",
+"",
+""
+],
+"sol": "<p>m=700×0,060=42 kg;    Q=42×46×10<sup>6</sup>≈1,93×10<sup>9</sup> J</p><p>A=0,25 Q≈4,83×10<sup>8</sup> J</p><p>t=<span class=\"fr\"><span>A</span><span>P</span></span>≈10730 s;    s=15×10730≈161000 m</p><p><b>Đáp số:</b> s ≈ 161 km</p>",
+"hint": "Tính Q = m.q trước."
+},
+{
+"q": "Động cơ điện nâng vật 100 kg lên cao 10 m và tiêu thụ 12 kJ điện năng (g = 10 m/s²). Tính hiệu suất.",
+"en": [
+"A motor lifts 100 kg by 10 m using 12 kJ. Find its efficiency.",
+"",
+""
+],
+"sol": "<p>W<sub>ci</sub>=100×10×10=10000 J</p><p>H=<span class=\"fr\"><span>10000</span><span>12000</span></span> ×100%≈83,3%</p><p><b>Đáp số:</b> H ≈ 83,3%</p>",
+"hint": "Có ích là mgh."
+},
+{
+"q": "Dùng hệ ròng rọc nâng vật 250 kg lên 10 m phải kéo dây đi 20 m với lực 1500 N (g = 10 m/s²). Tính hiệu suất.",
+"en": [
+"A pulley system lifts 250 kg by 10 m: pull 1500 N over 20 m. Find the efficiency.",
+"",
+""
+],
+"sol": "<p>A<sub>ci</sub>=250×10×10=25000 J</p><p>A<sub>tp</sub>=1500×20=30000 J</p><p>H=<span class=\"fr\"><span>25000</span><span>30000</span></span> ×100%≈83,3%</p><p><b>Đáp số:</b> H ≈ 83,3%</p>",
+"hint": "Công toàn phần là F nhân quãng đường kéo dây."
+},
+{
+"q": "Đèn LED công suất 10 W có hiệu suất phát sáng 80%. Trong 1 giờ, bao nhiêu jun điện năng thành ánh sáng, bao nhiêu thành nhiệt?",
+"en": [
+"A 10 W LED is 80% efficient. In one hour, how much energy becomes light and heat?",
+"",
+""
+],
+"sol": "<p>W<sub>tp</sub>=10×3600=36000 J</p><p>W<sub>ci</sub>=0,8×36000=28800 J</p><p>W<sub>hp</sub>=36000−28800=7200 J</p><p><b>Đáp số:</b> Ánh sáng 28,8 kJ;  nhiệt 7,2 kJ</p>",
+"hint": "W = P.t."
+},
+{
+"q": "Nước trong hồ cao 20 m so với cửa xả chảy ra với tốc độ 16 m/s (g = 9,8 m/s²). Bao nhiêu phần trăm thế năng chuyển thành động năng? (Cambridge, Worked example 5)",
+"en": [
+"Water 20 m above the outlet leaves at 16 m/s. What fraction of PE becomes KE?",
+"",
+""
+],
+"sol": "<p>Xét 1 kg nước:</p><p>W<sub>t</sub>=9,8×20=196 J;    W<sub>đ</sub>=<span class=\"fr\"><span>16<sup>2</sup></span><span>2</span></span>=128 J</p><p>H=<span class=\"fr\"><span>128</span><span>196</span></span> ×100%≈65%</p><p><b>Đáp số:</b> H ≈ 65% (hao phí ≈ 35%)</p>",
+"hint": "Xét 1 kg nước."
+}
+],
+"quiz": [
+{
+"q": "Hiệu suất là tỉ số giữa",
+"o": [
+"năng lượng hao phí và có ích",
+"năng lượng có ích và toàn phần",
+"năng lượng toàn phần và có ích",
+"công và thời gian"
+],
+"a": 1,
+"e": "Mục II.",
+"en": [
+"Efficiency is the ratio of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy nhận 500 J, sinh công có ích 400 J. Hiệu suất là",
+"o": [
+"125%",
+"80%",
+"20%",
+"90%"
+],
+"a": 1,
+"e": "400/500.",
+"en": [
+"500 J in, 400 J useful:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Động cơ 2 kW có hiệu suất 85%. Công suất có ích là",
+"o": [
+"1,7 kW",
+"2,35 kW",
+"0,3 kW",
+"85 kW"
+],
+"a": 0,
+"e": "0,85 × 2.",
+"en": [
+"2 kW motor, 85%:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy có hiệu suất 60% cần công có ích 300 J. Năng lượng toàn phần là",
+"o": [
+"180 J",
+"360 J",
+"240 J",
+"500 J"
+],
+"a": 3,
+"e": "300/0,6.",
+"en": [
+"H = 60%, useful 300 J, input:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phần năng lượng hao phí ở một máy có H = 75% nhận 800 J là",
+"o": [
+"600 J",
+"75 J",
+"800 J",
+"200 J"
+],
+"a": 3,
+"e": "25% của 800.",
+"en": [
+"H = 75%, 800 J in, wasted:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Công thức tính công của lực không đổi là",
+"o": [
+"A=F s cos α",
+"A=<span class=\"fr\"><span>F</span><span>s</span></span>",
+"A=F s sin α",
+"A=m v"
+],
+"a": 0,
+"e": "Mục II.",
+"en": [
+"Work of a constant force is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công cản ứng với góc α",
+"o": [
+"α = 0°",
+"0° < α < 90°",
+"α = 90°",
+"90° < α ≤ 180°"
+],
+"a": 3,
+"e": "cos α < 0.",
+"en": [
+"Negative work means the angle is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trường hợp nào KHÔNG có công cơ học?",
+"o": [
+"Kéo vali trên sàn",
+"Đứng yên xách túi nặng",
+"Quả táo rơi",
+"Cần cẩu nâng thùng hàng"
+],
+"a": 1,
+"e": "Không dịch chuyển.",
+"en": [
+"Which involves no mechanical work?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đèn pin sáng là quá trình chuyển hóa",
+"o": [
+"quang năng → hóa năng",
+"điện năng → hóa năng",
+"nhiệt năng → điện năng",
+"hóa năng → điện năng → quang năng, nhiệt năng"
+],
+"a": 3,
+"e": "Mục I.",
+"en": [
+"A torch converts",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của công suất là",
+"o": [
+"jun",
+"niutơn",
+"oát",
+"kilôoát giờ"
+],
+"a": 2,
+"e": "W = J/s.",
+"en": [
+"The unit of power is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Kilôoát giờ (kWh) là đơn vị của",
+"o": [
+"công (năng lượng)",
+"công suất",
+"lực",
+"thời gian"
+],
+"a": 0,
+"e": "3,6×10⁶ J.",
+"en": [
+"The kWh is a unit of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nâng đều vật 50 kg lên 2 m trong 5 s (g = 10). Công suất là",
+"o": [
+"200 W",
+"1000 W",
+"20 W",
+"500 W"
+],
+"a": 0,
+"e": "1000/5.",
+"en": [
+"50 kg raised 2 m in 5 s:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 kWh bằng",
+"o": [
+"1000 J",
+"3,6×10⁶ J",
+"3600 J",
+"10⁶ J"
+],
+"a": 1,
+"e": "1000 × 3600.",
+"en": [
+"1 kWh equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức động năng là",
+"o": [
+"W<sub>đ</sub>=m v",
+"W<sub>đ</sub>=m g h",
+"W<sub>đ</sub>=m <span class=\"fr\"><span>v<sup>2</sup></span><span>2</span></span>",
+"W<sub>đ</sub>=m v<sup>2</sup>"
+],
+"a": 2,
+"e": "Mục I.",
+"en": [
+"Kinetic energy is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của động năng và thế năng là",
+"o": [
+"W",
+"J",
+"N",
+"kg.m/s"
+],
+"a": 1,
+"e": "Jun.",
+"en": [
+"The unit of energy is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thế năng trọng trường phụ thuộc vào",
+"o": [
+"tốc độ vật",
+"gia tốc vật",
+"thời gian chuyển động",
+"độ cao so với mốc"
+],
+"a": 3,
+"e": "W<sub>t</sub> = mgh.",
+"en": [
+"Gravitational PE depends on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật nằm dưới mốc thế năng thì thế năng của nó",
+"o": [
+"âm",
+"dương",
+"bằng 0",
+"không xác định"
+],
+"a": 0,
+"e": "h < 0.",
+"en": [
+"Below the reference level PE is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cơ năng của vật bằng",
+"o": [
+"động năng trừ thế năng",
+"tổng động năng và thế năng",
+"tích động năng và thế năng",
+"tổng công và công suất"
+],
+"a": 1,
+"e": "Mục I.",
+"en": [
+"Mechanical energy is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật rơi tự do, trong khi rơi",
+"o": [
+"W<sub>t</sub> tăng, W<sub>đ</sub> giảm",
+"cả hai cùng tăng",
+"W<sub>t</sub> giảm, W<sub>đ</sub> tăng, cơ năng không đổi",
+"cơ năng tăng"
+],
+"a": 2,
+"e": "Chuyển hóa.",
+"en": [
+"In free fall",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ném vật thẳng lên với tốc độ 20 m/s (g = 10). Độ cao cực đại là",
+"o": [
+"10 m",
+"20 m",
+"40 m",
+"2 m"
+],
+"a": 1,
+"e": "v²/2g.",
+"en": [
+"Thrown up at 20 m/s: max height",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực căng dây của con lắc đơn không làm thay đổi cơ năng vì",
+"o": [
+"vuông góc với quỹ đạo",
+"bằng trọng lực",
+"bằng 0",
+"cùng hướng chuyển động"
+],
+"a": 0,
+"e": "Không sinh công.",
+"en": [
+"Tension does not change the energy because it is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Với máy thực, hiệu suất luôn",
+"o": [
+"nhỏ hơn 100%",
+"bằng 100%",
+"lớn hơn 100%",
+"bằng 0"
+],
+"a": 0,
+"e": "Luôn có hao phí.",
+"en": [
+"A real machine has an efficiency",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Với đèn điện, năng lượng hao phí chủ yếu là",
+"o": [
+"ánh sáng",
+"hóa năng",
+"nhiệt năng",
+"thế năng"
+],
+"a": 2,
+"e": "Tỏa nhiệt.",
+"en": [
+"The wasted energy of a lamp is mainly",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công thức hiệu suất động cơ nhiệt là",
+"o": [
+"H=<span class=\"fr\"><span>Q</span><span>A</span></span>",
+"H=A×Q",
+"H=Q−A",
+"H=<span class=\"fr\"><span>A</span><span>Q</span></span>"
+],
+"a": 3,
+"e": "A: công; Q: nhiệt.",
+"en": [
+"A heat engine has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thiết bị có hiệu suất THẤP nhất trong các thiết bị sau là",
+"o": [
+"động cơ điện",
+"đèn LED",
+"đèn dây tóc",
+"máy phát điện"
+],
+"a": 2,
+"e": "Khoảng 7%.",
+"en": [
+"The least efficient is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -6939,6 +8626,86 @@ Object.assign(VIDEOS, {
 "t": "Thí nghiệm kiểm tra quy tắc tổng hợp hai lực đồng quy",
 "en": "Concurrent forces experiment",
 "n": "So sánh cách làm trong video với bộ dụng cụ của trường.",
+"ne": ""
+}
+],
+"104.1": [
+{
+"id": "a8TwGW4vEII",
+"t": "Tuyensinh247 – Năng lượng. Công cơ học (KNTT)",
+"en": "Energy and mechanical work",
+"n": "Khi nào lực không sinh công? Lấy một ví dụ của em.",
+"ne": ""
+},
+{
+"id": "NC8ItrcR2Ak",
+"t": "Ace Physics – Energy: Sankey Diagrams",
+"en": "Energy transfers (English)",
+"n": "Ghi lại hai từ tiếng Anh chỉ dạng năng lượng.",
+"ne": ""
+}
+],
+"104.2": [
+{
+"id": "yYY59zAjkdI",
+"t": "Thầy Nguyễn Chí Sơn – Bài 24: Công suất (KNTT)",
+"en": "Power (Grade 10)",
+"n": "Vì sao cùng một công mà công suất có thể khác nhau?",
+"ne": ""
+},
+{
+"id": "NC8ItrcR2Ak",
+"t": "Ace Physics – Energy: Sankey Diagrams",
+"en": "Energy transfers (English)",
+"n": "Năng lượng vào và năng lượng ra được biểu diễn thế nào?",
+"ne": ""
+}
+],
+"104.3": [
+{
+"id": "3-BhOYk5qW0",
+"t": "Thầy Nguyễn Chí Sơn – Bài 25: Động năng, thế năng (KNTT)",
+"en": "Kinetic and potential energy",
+"n": "Động năng phụ thuộc đại lượng nào mạnh hơn: m hay v?",
+"ne": ""
+},
+{
+"id": "NC8ItrcR2Ak",
+"t": "Ace Physics – Energy: Sankey Diagrams",
+"en": "Energy transfers (English)",
+"n": "Năng lượng dự trữ (energy store) được gọi là gì?",
+"ne": ""
+}
+],
+"104.4": [
+{
+"id": "BiQIkJoc6p8",
+"t": "Thầy Nguyễn Chí Sơn – Bài 26: Cơ năng, bảo toàn cơ năng (KNTT)",
+"en": "Conservation of mechanical energy",
+"n": "Điều kiện nào để cơ năng được bảo toàn?",
+"ne": ""
+},
+{
+"id": "sWxCpAet_JI",
+"t": "Conservation of Energy – demonstration (con lắc trước mặt)",
+"en": "Pendulum demonstration",
+"n": "Vì sao quả nặng quay lại không chạm vào mặt người làm thí nghiệm?",
+"ne": ""
+}
+],
+"104.5": [
+{
+"id": "aJYcLUaRiyI",
+"t": "Thầy Nguyễn Chí Sơn – Bài 27: Hiệu suất (KNTT)",
+"en": "Efficiency (Grade 10)",
+"n": "Vì sao hiệu suất không bao giờ đạt 100%?",
+"ne": ""
+},
+{
+"id": "NC8ItrcR2Ak",
+"t": "Ace Physics – Energy: Sankey Diagrams",
+"en": "Sankey diagrams (English)",
+"n": "Vẽ sơ đồ Sankey cho một đèn LED có hiệu suất 80%.",
 "ne": ""
 }
 ]
