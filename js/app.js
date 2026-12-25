@@ -228,7 +228,7 @@ function pageHome() {
     <h1>Học Vật lí với thầy Phùng Nhật Anh</h1>
     ${en('Learn Physics with Mr. Phung Nhat Anh')}
     <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí ${G} (chương trình GDPT 2018)${G === 11 ? ', kèm 3 chuyên đề học tập' : ''}.</p>
-    <a class="btn white" href="#/ch/${chs[0].id}">Bắt đầu học →</a> <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>
+    <a class="btn white" href="#/ch/${chs[0].id}">Bắt đầu học →</a>${curGrade() === 10 ? '' : ' <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>'}
   </section>
   ${gradeTabs(G)}
   <div class="grid g2" style="margin-top:20px">
