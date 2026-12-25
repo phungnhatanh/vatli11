@@ -1,4 +1,4 @@
-/* Game Vật lí 12 – Chương I (khóa h11…h17, bài 121.1 … 121.7). */
+/* Game Vật lí 12 – Chương I, II (khóa h11…h26, bài 121.x, 122.x). */
 (function () {
   const g = 9.8, fm = (x, d = 2) => GK.fmt(x, d);
 
@@ -137,6 +137,66 @@
       { vi: 'Đun 72 L nước 25→100 °C bằng ấm H = 90%. Tốn bao nhiêu kWh?', en: 'Electric energy.', t: '72 L · 75 °C · H = 90%', u: ['A', 0, 20, .5, 'kWh'], sol: [7], tol: 0 }
     ], draw: potDraw('⚙️', '♨️') });
 
-  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17'];
+  /* ===== Chương II – Khí lí tưởng (h21…h26, bài 122.1 … 122.6) ===== */
+  sorter('h21', { lesson: '122.1', icon: '💨', title: 'Thám tử chất khí', desc: 'Nhận ra đặc điểm của phân tử khí và khí lí tưởng.',
+    en: ['Gas detective', 'Spot the features of gas molecules.'],
+    tip: '<p>Phân tử khí rất nhỏ, ở xa nhau, chuyển động hỗn loạn không ngừng; va vào thành bình gây áp suất.</p>',
+    levels: [
+      { vi: 'Phát biểu này <b>đúng</b> hay <b>sai</b>?', en: 'True or false?', cats: ['Đúng', 'Sai'], items: [['Phân tử khí chuyển động không ngừng', 0], ['Phân tử khí đứng yên khi bình đứng yên', 1], ['Khí chiếm toàn bộ thể tích bình', 0], ['Khí chỉ gây áp suất lên đáy bình', 1], ['Nhiệt độ cao thì phân tử chạy nhanh hơn', 0], ['Lực liên kết ở thể khí mạnh hơn thể rắn', 1]] },
+      { vi: 'Đặc điểm này của <b>khí lí tưởng</b> hay <b>không</b>?', en: 'Ideal gas or not?', cats: ['Khí lí tưởng', 'Không phải'], items: [['Phân tử là chất điểm', 0], ['Va chạm hoàn toàn đàn hồi', 0], ['Phân tử hút nhau mạnh khi ở xa', 1], ['Chỉ tương tác khi va chạm', 0], ['Có thể hoá lỏng khi làm lạnh', 1], ['Thể tích phân tử đáng kể', 1]] },
+      { vi: 'Hiện tượng này do <b>chuyển động</b> phân tử hay <b>khoảng cách</b> lớn?', en: 'Motion or spacing?', cats: ['Chuyển động', 'Khoảng cách lớn'], items: [['Mùi nước hoa lan khắp phòng', 0], ['Khí rất dễ nén', 1], ['Hạt khói chuyển động Brown', 0], ['Khối lượng riêng khí rất nhỏ', 1], ['Hai khí tự trộn vào nhau', 0], ['Bơm thêm được nhiều khí vào lốp', 1]] }
+    ] });
+
+  calc('h22', { lesson: '122.2', icon: '🗜️', title: 'Nén khí Boyle', desc: 'Vận dụng p₁V₁ = p₂V₂.', en: ['Boyle compressor', 'Use p₁V₁ = p₂V₂.'], act: '🗜 Nén / Compress', dur: 1.4,
+    tip: '<p>Đẳng nhiệt: <b>p₁V₁ = p₂V₂</b>. Dưới nước: p = p₀ + ρgh.</p>',
+    levels: [
+      { vi: '10 L khí ở 1 atm nén đẳng nhiệt còn 2 L. Áp suất?', en: '10 L at 1 atm to 2 L.', t: '10 L · 1 atm → 2 L', u: ['p', 0, 10, .5, 'atm'], sol: [5], tol: 0 },
+      { vi: '6 L ở 2·10⁵ Pa. Khi p = 3·10⁵ Pa thì V = ?', en: 'Find V.', t: '6 L · 2·10⁵ Pa → 3·10⁵ Pa', u: ['V', 0, 10, .5, 'L'], sol: [4], tol: 0 },
+      { vi: 'Quả bóng 0,04 m³ ở 120 kPa nén còn 0,025 m³. p = ?', en: 'Squeeze the ball.', t: '0,04 m³ · 120 kPa → 0,025 m³', u: ['p', 0, 300, 2, 'kPa'], sol: [192], tol: 0 },
+      { vi: 'Bọt khí 2 cm³ ở độ sâu 20 m nổi lên mặt nước (p₀ = 10⁵ Pa). V = ?', en: 'Rising bubble.', t: '2 cm³ · sâu 20 m → mặt nước', u: ['V', 0, 12, .5, 'cm³'], sol: [6], tol: 0 },
+      { vi: 'Nén 9 L → 6 L thì p tăng thêm 0,5·10⁵ Pa. p đầu = ? (10⁵ Pa)', en: 'Find the initial p.', t: '9 L → 6 L · Δp = 0,5·10⁵ Pa', u: ['p', 0, 3, .1, '·10⁵ Pa'], sol: [1], tol: .001 }
+    ], draw: pistonDraw });
+
+  calc('h23', { lesson: '122.3', icon: '🎈', title: 'Khinh khí cầu', desc: 'Vận dụng V/T = hằng số.', en: ['Hot-air balloon', 'Use V/T = constant.'], act: '🔥 Đốt / Heat', dur: 1.6,
+    tip: '<p>Đẳng áp: <b>V₁/T₁ = V₂/T₂</b>, T = t + 273.</p>',
+    levels: [
+      { vi: '5 L khí ở 250 K đun đẳng áp đến 400 K. V = ?', en: 'Find V.', t: '5 L · 250 K → 400 K', u: ['V', 0, 15, .5, 'L'], sol: [8], tol: 0 },
+      { vi: '4 L ở 27 °C đun đẳng áp đến 177 °C. V = ?', en: 'Mind the kelvin.', t: '4 L · 27 °C → 177 °C', u: ['V', 0, 15, .5, 'L'], sol: [6], tol: 0 },
+      { vi: '9 L ở 27 °C làm lạnh còn 6 L. t = ?', en: 'Find t.', t: '9 L · 27 °C → 6 L', u: ['t', -200, 100, 1, '°C'], sol: [-73], tol: 0 },
+      { vi: 'Đun tăng 30 K thì V tăng 10%. T ban đầu = ?', en: 'Initial temperature.', t: 'ΔT = 30 K · V tăng 10%', u: ['T', 100, 500, 5, 'K'], sol: [300], tol: 0 },
+      { vi: 'V tăng 1,5 lần từ 7 °C. t cuối = ?', en: 'Final temperature.', t: '7 °C · V × 1,5', u: ['t', 0, 300, 1, '°C'], sol: [147], tol: 0 }
+    ], draw: thermoDraw });
+
+  calc('h24', { lesson: '122.4', icon: '🧮', title: 'Bậc thầy pV = nRT', desc: 'Vận dụng phương trình trạng thái.', en: ['Ideal gas master', 'Use pV = nRT.'], act: '✅ Kiểm tra / Check', dur: 1.3,
+    tip: '<p><b>pV = nRT</b>, R = 8,31; <b>p₁V₁/T₁ = p₂V₂/T₂</b>.</p>',
+    levels: [
+      { vi: 'Số mol khí: V = 16,62 L, t = 27 °C, p = 3·10⁵ Pa?', en: 'Moles of gas.', t: '16,62 L · 300 K · 3·10⁵ Pa', u: ['n', 0, 5, .5, 'mol'], sol: [2], tol: 0 },
+      { vi: 'Bình kín 3 atm ở 27 °C, đun đến 127 °C. p = ?', en: 'Constant volume.', t: '3 atm · 27 °C → 127 °C', u: ['p', 0, 10, .5, 'atm'], sol: [4], tol: 0 },
+      { vi: 'Khí 100 cm³, 300 K, 1 atm nén còn 20 cm³, 312 K. p = ?', en: 'Combined law.', t: '100 cm³ → 20 cm³ · 300 K → 312 K', u: ['p', 0, 10, .1, 'atm'], sol: [5.2], tol: .001 },
+      { vi: 'Bình 2 kg khí ở 10⁷ Pa, xả đến 2,5·10⁶ Pa. Lấy ra mấy kg?', en: 'Mass removed.', t: '2 kg · 10⁷ → 2,5·10⁶ Pa', u: ['Δm', 0, 2, .1, 'kg'], sol: [1.5], tol: .001 },
+      { vi: 'Khối lượng helium trong 24,93 L ở 27 °C, 2·10⁵ Pa?', en: 'Mass of helium.', t: '24,93 L · 300 K · 2·10⁵ Pa', u: ['m', 0, 20, 1, 'g'], sol: [8], tol: 0 }
+    ], draw: potDraw('🫙', '💨') });
+
+  calc('h25', { lesson: '122.5', icon: '🏎️', title: 'Đua phân tử', desc: 'Liên hệ động năng, tốc độ và nhiệt độ.', en: ['Molecular race', 'Energy, speed, temperature.'], act: '🏁 Xuất phát / Go', dur: 1.4,
+    tip: '<p><b>E = (3/2)kT</b>; tốc độ căn quân phương tỉ lệ √(T/M).</p>',
+    levels: [
+      { vi: 'H₂ (M = 2) nhanh gấp mấy lần O₂ (M = 32) ở cùng T?', en: 'H₂ vs O₂.', t: 'cùng nhiệt độ', u: ['k', 1, 16, 1, 'lần'], sol: [4], tol: 0 },
+      { vi: 'T tăng từ 300 K đến bao nhiêu thì tốc độ gấp đôi?', en: 'Double the speed.', t: '300 K → ?', u: ['T', 300, 2000, 50, 'K'], sol: [1200], tol: 0 },
+      { vi: 'E ở 300 K là 6,21·10⁻²¹ J. Ở 600 K là x·10⁻²¹ J, x = ?', en: 'Energy at 600 K.', t: '300 K → 600 K', u: ['x', 0, 20, .01, ''], sol: [12.42], tol: .001 },
+      { vi: 'μ = 3·10²⁵ m⁻³, E = 6·10⁻²¹ J. p = x·10⁵ Pa, x = ?', en: 'Pressure.', t: 'p = (2/3)μE', u: ['x', 0, 3, .1, ''], sol: [1.2], tol: .001 },
+      { vi: 'Tốc độ căn quân phương của N₂ ở 300 K (làm tròn chục m/s)?', en: 'r.m.s. speed of N₂.', t: 'M = 0,028 kg/mol · 300 K', u: ['v', 0, 1000, 10, 'm/s'], sol: [520], tol: 0 }
+    ], draw: potDraw('⚛️', '💨') });
+
+  calc('h26', { lesson: '122.6', icon: '🔧', title: 'Kĩ sư chất khí', desc: 'Giải bài toán tổng hợp về khí.', en: ['Gas engineer', 'Mixed gas problems.'], act: '✅ Chạy thử / Run', dur: 1.5,
+    tip: '<p>Hỏi trước: lượng khí có đổi không? thông số nào không đổi?</p>',
+    levels: [
+      { vi: 'Nắp 0,02 m² chịu chênh áp 3·10⁴ Pa. Lực = ?', en: 'Force on the lid.', t: 'F = Δp·S', u: ['F', 0, 1000, 10, 'N'], sol: [600], tol: 0 },
+      { vi: '40 atm, xả 1/4 lượng khí, T không đổi. p = ?', en: 'Gas escapes.', t: '40 atm · còn 3/4', u: ['p', 0, 50, 1, 'atm'], sol: [30], tol: 0 },
+      { vi: '12 L, 300 K, 1 atm → 4 L, 3,5 atm. T = ?', en: 'Find T.', t: '12 L → 4 L · 1 → 3,5 atm', u: ['T', 100, 600, 5, 'K'], sol: [350], tol: 0 },
+      { vi: '40 atm, 27 °C; T còn 12 °C và một nửa khí thoát ra. p = ?', en: 'Two changes.', t: '27 °C → 12 °C · còn 1/2', u: ['p', 0, 50, 1, 'atm'], sol: [19], tol: 0 },
+      { vi: 'Bình 20 L, 100 atm bơm được mấy quả bóng 5 L, 2 atm?', en: 'How many balloons?', t: 'bình còn lại 2 atm', u: ['N', 0, 300, 1, 'quả'], sol: [196], tol: 0 }
+    ], draw: potDraw('🛢️', '💨') });
+
+  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26'];
   window.K12_SELFTEST = () => window.K12_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();

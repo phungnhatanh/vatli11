@@ -2354,6 +2354,2027 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 122,
+"grade": 12,
+"n": 2,
+"color": "#ea580c",
+"icon": "🎈",
+"title": "Khí lí tưởng",
+"en": "Ideal gases",
+"desc": "Mô hình động học phân tử, các định luật chất khí, pV = nRT, áp suất và động năng phân tử.",
+"lessons": [
+{
+"id": "122.1",
+"title": "Mô hình động học phân tử chất khí",
+"sim": null,
+"phet": [
+[
+"Tính chất chất khí · Gas Properties",
+"gas-properties",
+"Bơm khí vào hộp; đổi nhiệt độ và xem tốc độ phân tử."
+],
+[
+"Khuếch tán · Diffusion",
+"diffusion",
+"Bỏ vách ngăn hai loại khí; quan sát chúng trộn vào nhau."
+]
+],
+"en": {
+"title": "The kinetic model of gases",
+"sum": "Gas molecules are very small compared with their separation and move randomly all the time. Their collisions with the walls cause pressure. An ideal gas has point molecules that interact only in perfectly elastic collisions.",
+"vocab": [
+[
+"chất khí",
+"gas"
+],
+[
+"phân tử",
+"molecule"
+],
+[
+"chuyển động Brown",
+"Brownian motion"
+],
+[
+"hỗn loạn",
+"random"
+],
+[
+"va chạm",
+"collision"
+],
+[
+"đàn hồi",
+"elastic"
+],
+[
+"áp suất",
+"pressure"
+],
+[
+"thành bình",
+"container wall"
+],
+[
+"lực liên kết",
+"intermolecular force"
+],
+[
+"tốc độ trung bình",
+"average speed"
+],
+[
+"khí lí tưởng",
+"ideal gas"
+],
+[
+"chất điểm",
+"point particle"
+],
+[
+"mật độ",
+"density"
+],
+[
+"kính hiển vi",
+"microscope"
+]
+]
+},
+"goal": "Chuyển động Brown; mô hình động học phân tử; khí lí tưởng.",
+"html": "<div class=\"prose\">\n<h3>1. Chuyển động phân tử</h3><p>Chuyển động Brown chứng tỏ phân tử khí chuyển động hỗn loạn, không ngừng.</p>\n<h3>2. Mô hình động học</h3><p>Phân tử rất nhỏ, ở xa nhau; va chạm vào thành bình gây áp suất.</p>\n<h3>3. Khí lí tưởng</h3><p>Chất điểm, chỉ tương tác khi va chạm đàn hồi.</p></div>",
+"ex": [
+{
+"q": "Năm phân tử khí có tốc độ 200, 300, 400, 500 và 600 m/s. Tính tốc độ trung bình.",
+"en": [
+"Five molecules move at 200, 300, 400, 500, 600 m/s. Find the mean speed.",
+"",
+""
+],
+"sol": "<p>v̄=<span class=\"fr\"><span>200+300+400+500+600</span><span>5</span></span></p><p>v̄=400 m/s</p><p><b>Đáp số:</b> 400 m/s</p>",
+"hint": "Cộng các tốc độ rồi chia cho số phân tử."
+},
+{
+"q": "Một phân tử bay với tốc độ 500 m/s trong hộp dài 0,2 m, va vuông góc vào hai mặt đối diện. Mỗi giây nó va vào một mặt bao nhiêu lần?",
+"en": [
+"A molecule at 500 m/s bounces in a 0.2 m box. How many hits per second on one wall?",
+"",
+""
+],
+"sol": "<p>Giữa hai lần va vào cùng một mặt, phân tử đi quãng đường 2l = 0,4 m.</p><p>n=<span class=\"fr\"><span>v</span><span>2l</span></span>=<span class=\"fr\"><span>500</span><span>0,4</span></span>=1250</p><p><b>Đáp số:</b> 1250 lần/s</p>",
+"hint": "Một lượt đi và về dài 2l."
+},
+{
+"q": "1 mol khí có 6,02·10²³ phân tử. Tính số phân tử trong 4 g khí helium (M = 4 g/mol) và trong 16 g khí oxygen (M = 32 g/mol).",
+"en": [
+"Count the molecules in 4 g of He and 16 g of O₂.",
+"",
+""
+],
+"sol": "<p>N=(m/M) N<sub>A</sub></p><p>Helium: 1 mol nên N = 6,02·10²³.</p><p>Oxygen: 0,5 mol nên N = 3,01·10²³.</p><p><b>Đáp số:</b> 6,02·10²³ và 3,01·10²³</p>",
+"hint": "n = m/M, N = n·N_A."
+},
+{
+"q": "Một phòng chứa 60 m³ không khí, khối lượng riêng 1,2 kg/m³. Tính khối lượng không khí trong phòng.",
+"en": [
+"Mass of 60 m³ of air of density 1.2 kg/m³?",
+"",
+""
+],
+"sol": "<p>m=ρ V=1,2×60</p><p>m=72 kg</p><p><b>Đáp số:</b> 72 kg – không khí cũng \"nặng\"</p>",
+"hint": "m = ρV."
+},
+{
+"q": "Vì sao bơm xe càng nhiều thì lốp càng cứng (coi nhiệt độ và thể tích lốp gần như không đổi)?",
+"en": [
+"Why does a tyre get harder as you pump in more air?",
+"",
+""
+],
+"sol": "<p>Số phân tử trong lốp tăng, số va chạm vào thành lốp trong mỗi giây tăng.</p><p>Lực trung bình lên mỗi đơn vị diện tích tăng nên áp suất tăng.</p><p><b>Đáp số:</b> Áp suất tăng vì va chạm nhiều hơn</p>",
+"hint": "Nghĩ tới số va chạm mỗi giây."
+},
+{
+"q": "Khi 1 cm³ nước hoá hơi ở 100 °C thành khoảng 1700 cm³ hơi, khoảng cách trung bình giữa các phân tử tăng khoảng mấy lần?",
+"en": [
+"Water vapour takes 1700 times the volume of liquid. By what factor does the molecular spacing grow?",
+"",
+""
+],
+"sol": "<p>Thể tích ứng với mỗi phân tử tỉ lệ với lập phương khoảng cách.</p><p><span class=\"fr\"><span>d<sub>2</sub></span><span>d<sub>1</sub></span></span>=∛1700≈12</p><p><b>Đáp số:</b> Khoảng 12 lần</p>",
+"hint": "Thể tích tỉ lệ lập phương khoảng cách."
+}
+],
+"quiz": [
+{
+"q": "Chuyển động của hạt khói trong không khí quan sát bằng kính hiển vi là",
+"o": [
+"chuyển động thẳng đều",
+"chuyển động Brown",
+"dao động điều hoà",
+"rơi tự do"
+],
+"a": 1,
+"e": "Mục 1.",
+"en": [
+"Smoke particles in air show",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nội dung nào KHÔNG thuộc mô hình động học phân tử chất khí?",
+"o": [
+"Phân tử đứng yên ở vị trí cố định",
+"Phân tử chuyển động không ngừng",
+"Phân tử va chạm với thành bình",
+"Kích thước phân tử rất nhỏ"
+],
+"a": 0,
+"e": "Đó là chất rắn.",
+"en": [
+"Which is NOT part of the model?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Áp suất khí lên thành bình là do",
+"o": [
+"khối lượng bình",
+"va chạm của phân tử vào thành bình",
+"lực hút giữa các phân tử",
+"màu của khí"
+],
+"a": 1,
+"e": "Va chạm.",
+"en": [
+"Gas pressure is due to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong khí lí tưởng, các phân tử được coi là",
+"o": [
+"quả cầu lớn",
+"vật rắn biến dạng",
+"chất điểm",
+"sóng âm"
+],
+"a": 2,
+"e": "Định nghĩa.",
+"en": [
+"Ideal gas molecules are treated as",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chất khí dễ nén vì",
+"o": [
+"khoảng cách giữa các phân tử lớn",
+"phân tử mềm",
+"phân tử đứng yên",
+"khí không có khối lượng"
+],
+"a": 0,
+"e": "Còn nhiều khoảng trống.",
+"en": [
+"Gases compress easily because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "122.2",
+"title": "Định luật Boyle",
+"sim": null,
+"phet": [
+[
+"Tính chất chất khí · Gas Properties",
+"gas-properties",
+"Giữ T không đổi, đổi thể tích hộp, đọc áp suất."
+],
+[
+"Khí nhập môn · Gases Intro",
+"gases-intro",
+"Đẩy thành hộp và quan sát số va chạm."
+]
+],
+"en": {
+"title": "Boyle’s law",
+"sum": "The state of a gas is given by p, V and T. For a fixed mass of gas at constant temperature, the pressure is inversely proportional to the volume: p₁V₁ = p₂V₂. Isotherms on a p–V diagram are hyperbolas.",
+"vocab": [
+[
+"thông số trạng thái",
+"state variable"
+],
+[
+"áp suất",
+"pressure"
+],
+[
+"thể tích",
+"volume"
+],
+[
+"nhiệt độ tuyệt đối",
+"absolute temperature"
+],
+[
+"quá trình đẳng nhiệt",
+"isothermal process"
+],
+[
+"đường đẳng nhiệt",
+"isotherm"
+],
+[
+"tỉ lệ nghịch",
+"inversely proportional"
+],
+[
+"xi lanh",
+"cylinder"
+],
+[
+"pit-tông",
+"piston"
+],
+[
+"áp kế",
+"pressure gauge"
+],
+[
+"nén",
+"compress"
+],
+[
+"giãn",
+"expand"
+],
+[
+"hằng số",
+"constant"
+],
+[
+"áp suất khí quyển",
+"atmospheric pressure"
+]
+]
+},
+"goal": "Quá trình đẳng nhiệt; pV = hằng số; đường đẳng nhiệt.",
+"html": "<div class=\"prose\">\n<h3>1. Đẳng nhiệt</h3><p>Nhiệt độ không đổi, khối lượng khí xác định.</p>\n<h3>2. Định luật Boyle</h3><p><b>pV = hằng số</b>, p₁V₁ = p₂V₂.</p>\n<h3>3. Đồ thị</h3><p>Đường đẳng nhiệt (p, V) là hypebol. Dưới nước p = p₀ + ρgh.</p></div>",
+"ex": [
+{
+"q": "Một lượng khí có V = 10 L ở áp suất 10⁵ Pa. Tính thể tích ở áp suất 1,25·10⁵ Pa, nhiệt độ không đổi.",
+"en": [
+"10 L of gas at 1.00·10⁵ Pa. Find V at 1.25·10⁵ Pa (constant T).",
+"",
+""
+],
+"sol": "<p>p<sub>1</sub> V<sub>1</sub>=p<sub>2</sub> V<sub>2</sub></p><p>V<sub>2</sub>=<span class=\"fr\"><span>10<sup>5</sup>×10</span><span>1,25·10<sup>5</sup></span></span>=8 L</p><p><b>Đáp số:</b> V₂ = 8 L</p>",
+"hint": "p₁V₁ = p₂V₂."
+},
+{
+"q": "Quả bóng chứa 0,04 m³ không khí ở 120 kPa. Nén còn 0,025 m³ ở nhiệt độ không đổi. Tính áp suất.",
+"en": [
+"A ball holds 0.04 m³ at 120 kPa. It is squeezed to 0.025 m³. Find the pressure.",
+"",
+""
+],
+"sol": "<p>p<sub>2</sub>=<span class=\"fr\"><span>p<sub>1</sub> V<sub>1</sub></span><span>V<sub>2</sub></span></span>=<span class=\"fr\"><span>120×0,04</span><span>0,025</span></span></p><p>p<sub>2</sub>=192 kPa</p><p><b>Đáp số:</b> 192 kPa</p>",
+"hint": "Cùng đơn vị ở hai vế."
+},
+{
+"q": "Bọt khí nổi từ đáy giếng sâu 6 m lên mặt nước. Thể tích tăng mấy lần? (p₀ = 1,013·10⁵ Pa; ρ = 1003 kg/m³; g = 9,8; T không đổi)",
+"en": [
+"A bubble rises 6 m in a well. By what factor does its volume grow?",
+"",
+""
+],
+"sol": "<p>p<sub>1</sub>=p<sub>0</sub>+ρ g h=1,013·10<sup>5</sup>+1003×9,8×6</p><p>p<sub>1</sub>≈1,603·10<sup>5</sup> Pa</p><p><span class=\"fr\"><span>V<sub>2</sub></span><span>V<sub>1</sub></span></span>=<span class=\"fr\"><span>p<sub>1</sub></span><span>p<sub>0</sub></span></span>≈1,58</p><p><b>Đáp số:</b> Khoảng 1,58 lần</p>",
+"hint": "Áp suất đáy giếng p₀ + ρgh."
+},
+{
+"q": "Nén đẳng nhiệt khí từ 9 L xuống 6 L thì áp suất tăng thêm 0,5·10⁵ Pa. Tính áp suất ban đầu.",
+"en": [
+"Compressing from 9 L to 6 L raises p by 0.5·10⁵ Pa. Find the initial pressure.",
+"",
+""
+],
+"sol": "<p>9 p=6 (p+0,5·10<sup>5</sup>)</p><p>p=10<sup>5</sup> Pa</p><p><b>Đáp số:</b> p₁ = 10⁵ Pa</p>",
+"hint": "Viết p₂ = p₁ + 0,5·10⁵."
+},
+{
+"q": "Bơm mỗi lần đưa 0,5 L không khí ở 10⁵ Pa vào bình 5 L ban đầu chứa không khí ở 10⁵ Pa. Sau 20 lần bơm, áp suất là bao nhiêu (T không đổi)?",
+"en": [
+"A pump adds 0.5 L of air per stroke to a 5 L tank. Find p after 20 strokes.",
+"",
+""
+],
+"sol": "<p>Tổng thể tích khí ở 10⁵ Pa: 5 + 20×0,5 = 15 L, nay bị nhốt trong 5 L.</p><p>p<sub>2</sub>=10<sup>5</sup>×<span class=\"fr\"><span>15</span><span>5</span></span>=3·10<sup>5</sup> Pa</p><p><b>Đáp số:</b> 3·10⁵ Pa</p>",
+"hint": "Quy tất cả khí về áp suất 10⁵ Pa."
+},
+{
+"q": "Bình 40 L chứa oxygen ở 150 atm. Lấy hết ra ở 1 atm, cùng nhiệt độ, được bao nhiêu lít (kể cả phần còn trong bình)?",
+"en": [
+"A 40 L cylinder at 150 atm: what volume of gas is this at 1 atm?",
+"",
+""
+],
+"sol": "<p>V<sub>2</sub>=150×<span class=\"fr\"><span>40</span><span>1</span></span>=6000 L</p><p><b>Đáp số:</b> 6000 L = 6 m³</p>",
+"hint": "Cả khối khí ra 1 atm."
+}
+],
+"quiz": [
+{
+"q": "Đại lượng nào KHÔNG là thông số trạng thái của lượng khí?",
+"o": [
+"áp suất",
+"thể tích",
+"nhiệt độ",
+"nhiệt lượng"
+],
+"a": 3,
+"e": "p, V, T.",
+"en": [
+"Which is not a state variable?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hệ thức của định luật Boyle là",
+"o": [
+"pV=const",
+"<span class=\"fr\"><span>p</span><span>V</span></span>=const",
+"<span class=\"fr\"><span>V</span><span>T</span></span>=const",
+"<span class=\"fr\"><span>p</span><span>T</span></span>=const"
+],
+"a": 0,
+"e": "Mục 2.",
+"en": [
+"Boyle’s law",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thể tích giảm 2 lần ở nhiệt độ không đổi thì áp suất",
+"o": [
+"giảm 2 lần",
+"không đổi",
+"tăng 2 lần",
+"tăng 4 lần"
+],
+"a": 2,
+"e": "Tỉ lệ nghịch.",
+"en": [
+"V halved, p is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khí ở 2·10⁵ Pa có V = 6 L. Khi p = 3·10⁵ Pa (đẳng nhiệt) thì V bằng",
+"o": [
+"9 L",
+"3 L",
+"4 L",
+"2 L"
+],
+"a": 2,
+"e": "12/3.",
+"en": [
+"2·10⁵ Pa, 6 L → 3·10⁵ Pa",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồ thị p theo 1/V ở nhiệt độ không đổi là",
+"o": [
+"hypebol",
+"đường thẳng hướng về gốc toạ độ",
+"đường nằm ngang",
+"đường thẳng song song trục p"
+],
+"a": 1,
+"e": "p tỉ lệ 1/V.",
+"en": [
+"p against 1/V is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "122.3",
+"title": "Định luật Charles",
+"sim": null,
+"phet": [
+[
+"Khí nhập môn · Gases Intro",
+"gases-intro",
+"Giữ áp suất không đổi, đun nóng và xem hộp giãn ra."
+],
+[
+"Tính chất chất khí · Gas Properties",
+"gas-properties",
+"Chọn giữ p cố định; lập bảng V theo T."
+]
+],
+"en": {
+"title": "Charles’s law",
+"sum": "For a fixed mass of gas at constant pressure, the volume is directly proportional to the absolute temperature: V₁/T₁ = V₂/T₂. Extrapolating the V–t line to zero volume gives absolute zero, about −273 °C.",
+"vocab": [
+[
+"quá trình đẳng áp",
+"isobaric process"
+],
+[
+"đường đẳng áp",
+"isobar"
+],
+[
+"tỉ lệ thuận",
+"directly proportional"
+],
+[
+"độ không tuyệt đối",
+"absolute zero"
+],
+[
+"thang Kelvin",
+"Kelvin scale"
+],
+[
+"thang Celsius",
+"Celsius scale"
+],
+[
+"giãn nở",
+"expansion"
+],
+[
+"co lại",
+"contraction"
+],
+[
+"ngoại suy",
+"extrapolate"
+],
+[
+"đồ thị",
+"graph"
+],
+[
+"nhiệt kế điện tử",
+"digital thermometer"
+],
+[
+"khí thực",
+"real gas"
+],
+[
+"khối lượng riêng",
+"density"
+],
+[
+"hằng số",
+"constant"
+]
+]
+},
+"goal": "Quá trình đẳng áp; V/T = hằng số; độ không tuyệt đối.",
+"html": "<div class=\"prose\">\n<h3>1. Đẳng áp</h3><p>Áp suất không đổi, khối lượng khí xác định.</p>\n<h3>2. Định luật Charles</h3><p><b>V/T = hằng số</b>, T = t + 273 (K).</p>\n<h3>3. Đồ thị</h3><p>Đường đẳng áp (V, T) thẳng, hướng về gốc; p càng lớn đường càng thấp.</p></div>",
+"ex": [
+{
+"q": "Đun đẳng áp một lượng khí từ 32 °C lên 117 °C thì thể tích tăng thêm 1,7 L. Tính thể tích trước và sau.",
+"en": [
+"Heating from 32 °C to 117 °C at constant p adds 1.7 L. Find both volumes.",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>V<sub>1</sub></span><span>305</span></span>=<span class=\"fr\"><span>V<sub>1</sub>+1,7</span><span>390</span></span></p><p>V<sub>1</sub>=6,1 L</p><p>V<sub>2</sub>=V<sub>1</sub>+1,7=7,8 L</p><p><b>Đáp số:</b> 6,1 L và 7,8 L</p>",
+"hint": "Đổi sang kelvin trước."
+},
+{
+"q": "Thể tích khí tăng thêm 10% khi được đun đẳng áp tới 47 °C. Tính nhiệt độ ban đầu.",
+"en": [
+"Volume rises 10% on heating to 47 °C. Find the initial temperature.",
+"",
+""
+],
+"sol": "<p>T<sub>1</sub>=<span class=\"fr\"><span>T<sub>2</sub></span><span>1,1</span></span>=<span class=\"fr\"><span>320</span><span>1,1</span></span>≈291 K</p><p>t<sub>1</sub>≈18 °C</p><p><b>Đáp số:</b> Khoảng 18 °C</p>",
+"hint": "V₂ = 1,1V₁."
+},
+{
+"q": "12 g khí chiếm 4 L ở 7 °C. Đun đẳng áp đến khi khối lượng riêng còn 1,2 g/L. Tính nhiệt độ lúc đó.",
+"en": [
+"12 g of gas occupies 4 L at 7 °C. Heated at constant p until density is 1.2 g/L. Find T.",
+"",
+""
+],
+"sol": "<p>V<sub>2</sub>=<span class=\"fr\"><span>12</span><span>1,2</span></span>=10 L</p><p>T<sub>2</sub>=T<sub>1</sub> <span class=\"fr\"><span>V<sub>2</sub></span><span>V<sub>1</sub></span></span>=280×<span class=\"fr\"><span>10</span><span>4</span></span>=700 K</p><p>t<sub>2</sub>=427 °C</p><p><b>Đáp số:</b> t₂ = 427 °C</p>",
+"hint": "D = m/V."
+},
+{
+"q": "Một lượng khí có V = 3,0 L ở 27 °C. Đẳng áp, nhiệt độ nào làm thể tích còn 2,0 L?",
+"en": [
+"3.0 L at 27 °C. At what temperature is it 2.0 L at the same pressure?",
+"",
+""
+],
+"sol": "<p>T<sub>2</sub>=300×<span class=\"fr\"><span>2</span><span>3</span></span>=200 K</p><p>t<sub>2</sub>=−73 °C</p><p><b>Đáp số:</b> t₂ = −73 °C</p>",
+"hint": "T₂ = T₁V₂/V₁."
+},
+{
+"q": "Vì sao không được viết V₁/t₁ = V₂/t₂ với t là độ Celsius? Thử với 2 L ở 10 °C đun lên 20 °C.",
+"en": [
+"Why can we not use Celsius? Test with 2 L heated from 10 °C to 20 °C.",
+"",
+""
+],
+"sol": "<p>Định luật chỉ đúng với nhiệt độ tuyệt đối.</p><p>V<sub>2</sub>=2×<span class=\"fr\"><span>293</span><span>283</span></span>≈2,07 L</p><p>Thể tích chỉ tăng khoảng 4%, không phải gấp đôi.</p><p><b>Đáp số:</b> V₂ ≈ 2,07 L</p>",
+"hint": "Dùng T, không dùng t."
+},
+{
+"q": "Theo số liệu thí nghiệm: 30 mL ở 297,5 K. Dự đoán thể tích ở 350 K, áp suất không đổi.",
+"en": [
+"30 mL at 297.5 K. Predict V at 350 K.",
+"",
+""
+],
+"sol": "<p>V<sub>2</sub>=30×<span class=\"fr\"><span>350</span><span>297,5</span></span>≈35,3 mL</p><p><b>Đáp số:</b> Khoảng 35,3 mL</p>",
+"hint": "V tỉ lệ với T."
+}
+],
+"quiz": [
+{
+"q": "Quá trình đẳng áp là quá trình có",
+"o": [
+"nhiệt độ không đổi",
+"thể tích không đổi",
+"áp suất không đổi",
+"khối lượng thay đổi"
+],
+"a": 2,
+"e": "Định nghĩa.",
+"en": [
+"Isobaric means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong định luật Charles, nhiệt độ phải tính theo thang",
+"o": [
+"Celsius",
+"Fahrenheit",
+"bất kì",
+"Kelvin"
+],
+"a": 3,
+"e": "Nhiệt độ tuyệt đối.",
+"en": [
+"Temperature must be in",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "27 °C ứng với",
+"o": [
+"27 K",
+"300 K",
+"246 K",
+"327 K"
+],
+"a": 1,
+"e": "27+273.",
+"en": [
+"27 °C is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường đẳng áp trong hệ (V, T) là",
+"o": [
+"hypebol",
+"parabol",
+"đường thẳng có đường kéo dài qua gốc toạ độ",
+"đường thẳng song song trục T"
+],
+"a": 2,
+"e": "V = const·T.",
+"en": [
+"An isobar on V–T is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khí 4 L ở 300 K đun đẳng áp đến 450 K có thể tích",
+"o": [
+"2,7 L",
+"5 L",
+"8 L",
+"6 L"
+],
+"a": 3,
+"e": "4×450/300.",
+"en": [
+"4 L, 300 K → 450 K",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "122.4",
+"title": "Phương trình trạng thái của khí lí tưởng",
+"sim": null,
+"phet": [
+[
+"Tính chất chất khí · Gas Properties",
+"gas-properties",
+"Thêm hạt, đổi V và T; kiểm tra pV/(NT) không đổi."
+],
+[
+"Khí nhập môn · Gases Intro",
+"gases-intro",
+"Giữ thể tích không đổi, đun nóng và đọc áp suất."
+]
+],
+"en": {
+"title": "The ideal gas equation",
+"sum": "For a fixed mass of ideal gas pV/T is constant. For n moles, pV = nRT with R = 8.31 J/(mol·K). At constant volume the pressure is proportional to the absolute temperature.",
+"vocab": [
+[
+"phương trình trạng thái",
+"equation of state"
+],
+[
+"khí lí tưởng",
+"ideal gas"
+],
+[
+"số mol",
+"amount of substance"
+],
+[
+"khối lượng mol",
+"molar mass"
+],
+[
+"hằng số khí",
+"gas constant"
+],
+[
+"quá trình đẳng tích",
+"isochoric process"
+],
+[
+"đường đẳng tích",
+"isochor"
+],
+[
+"điều kiện tiêu chuẩn",
+"standard conditions"
+],
+[
+"trạng thái trung gian",
+"intermediate state"
+],
+[
+"khí cầu",
+"balloon"
+],
+[
+"túi khí",
+"airbag"
+],
+[
+"khối lượng riêng",
+"density"
+],
+[
+"nén",
+"compress"
+],
+[
+"khí quyển",
+"atmosphere"
+]
+]
+},
+"goal": "pV/T = hằng số; pV = nRT; quá trình đẳng tích.",
+"html": "<div class=\"prose\">\n<h3>1. Phương trình trạng thái</h3><p><b>p₁V₁/T₁ = p₂V₂/T₂</b>.</p>\n<h3>2. Clapeyron</h3><p><b>pV = nRT</b>; n = m/M; R = 8,31 J/(mol·K); dùng Pa, m³, K.</p>\n<h3>3. Đẳng tích</h3><p>p/T = hằng số.</p></div>",
+"ex": [
+{
+"q": "Bơm chứa 100 cm³ không khí ở 27 °C, 10⁵ Pa. Nén còn 20 cm³, nhiệt độ tăng lên 39 °C. Tính áp suất.",
+"en": [
+"A pump holds 100 cm³ at 27 °C and 10⁵ Pa. It is compressed to 20 cm³ at 39 °C. Find p.",
+"",
+""
+],
+"sol": "<p>p<sub>2</sub>=<span class=\"fr\"><span>p<sub>1</sub> V<sub>1</sub> T<sub>2</sub></span><span>T<sub>1</sub> V<sub>2</sub></span></span></p><p>p<sub>2</sub>=<span class=\"fr\"><span>10<sup>5</sup>×100×312</span><span>300×20</span></span>=5,2·10<sup>5</sup> Pa</p><p><b>Đáp số:</b> 5,2·10⁵ Pa</p>",
+"hint": "T tính bằng kelvin."
+},
+{
+"q": "Tính số mol khí trong bình 16,62 L ở 27 °C, áp suất 3·10⁵ Pa (R = 8,31).",
+"en": [
+"Moles of gas in 16.62 L at 27 °C and 3·10⁵ Pa?",
+"",
+""
+],
+"sol": "<p>n=<span class=\"fr\"><span>p V</span><span>R T</span></span>=<span class=\"fr\"><span>3·10<sup>5</sup>×16,62·10<sup>-3</sup></span><span>8,31×300</span></span></p><p>n=2 mol</p><p><b>Đáp số:</b> 2 mol</p>",
+"hint": "n = pV/RT, V đổi ra m³."
+},
+{
+"q": "Bóng thám không lên tầng khí quyển có p = 0,03·10⁶ Pa, T = 200 K thì bán kính 10 m. Tính bán kính lúc bơm ở 1,02·10⁵ Pa, 300 K.",
+"en": [
+"At 0.3·10⁵ Pa and 200 K a balloon has radius 10 m. Find its radius when filled at 1.02·10⁵ Pa, 300 K.",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>V<sub>1</sub></span><span>V<sub>2</sub></span></span>=<span class=\"fr\"><span>p<sub>2</sub> T<sub>1</sub></span><span>p<sub>1</sub> T<sub>2</sub></span></span>=<span class=\"fr\"><span>0,3×300</span><span>1,02×200</span></span></p><p>r<sub>1</sub>=10×∛(0,4412)</p><p>r<sub>1</sub>≈7,6 m</p><p><b>Đáp số:</b> Khoảng 7,6 m</p>",
+"hint": "V tỉ lệ r³."
+},
+{
+"q": "Túi khí: 100 g NaN₃ (M = 65 g/mol) phân huỷ theo 2NaN₃ → 2Na + 3N₂. Tính áp suất khí N₂ trong túi 48 L ở 30 °C.",
+"en": [
+"100 g of NaN₃ decomposes. Find the N₂ pressure in a 48 L airbag at 30 °C.",
+"",
+""
+],
+"sol": "<p>n=<span class=\"fr\"><span>150</span><span>65</span></span>≈2,31 mol</p><p>p=<span class=\"fr\"><span>n R T</span><span>V</span></span>=<span class=\"fr\"><span>2,31×8,31×303</span><span>0,048</span></span></p><p>p≈1,21·10<sup>5</sup> Pa</p><p><b>Đáp số:</b> Khoảng 1,21·10⁵ Pa</p>",
+"hint": "2 mol NaN₃ tạo 3 mol N₂."
+},
+{
+"q": "Bình kín chứa khí ở 27 °C, 2 atm. Đun nóng đến 327 °C, thể tích không đổi. Áp suất?",
+"en": [
+"A sealed vessel at 27 °C, 2 atm is heated to 327 °C. Find p.",
+"",
+""
+],
+"sol": "<p>p<sub>2</sub>=<span class=\"fr\"><span>p<sub>1</sub> T<sub>2</sub></span><span>T<sub>1</sub></span></span>=<span class=\"fr\"><span>2×600</span><span>300</span></span>=4 atm</p><p><b>Đáp số:</b> 4 atm</p>",
+"hint": "Thể tích không đổi."
+},
+{
+"q": "Tính khối lượng riêng của oxygen (M = 32 g/mol) ở 27 °C, 10⁵ Pa.",
+"en": [
+"Density of oxygen at 27 °C and 10⁵ Pa?",
+"",
+""
+],
+"sol": "<p>D=<span class=\"fr\"><span>p M</span><span>R T</span></span>=<span class=\"fr\"><span>10<sup>5</sup>×0,032</span><span>8,31×300</span></span></p><p>D≈1,28 kg/m³</p><p><b>Đáp số:</b> Khoảng 1,28 kg/m³</p>",
+"hint": "D = m/V = pM/RT."
+}
+],
+"quiz": [
+{
+"q": "Phương trình trạng thái của một lượng khí lí tưởng xác định là",
+"o": [
+"<span class=\"fr\"><span>pV</span><span>T</span></span>=const",
+"<span class=\"fr\"><span>pT</span><span>V</span></span>=const",
+"<span class=\"fr\"><span>VT</span><span>p</span></span>=const",
+"pVT=const"
+],
+"a": 0,
+"e": "Mục 1.",
+"en": [
+"Combined gas law",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Giá trị hằng số khí R là",
+"o": [
+"1,38·10⁻²³ J/K",
+"6,02·10²³ mol⁻¹",
+"8,31 J/(mol·K)",
+"22,4 J/(mol·K)"
+],
+"a": 2,
+"e": "Hằng số khí.",
+"en": [
+"Value of R",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "p tăng 3 lần, V giảm còn một nửa thì T",
+"o": [
+"tăng 6 lần",
+"giảm 1,5 lần",
+"tăng 1,5 lần",
+"không đổi"
+],
+"a": 2,
+"e": "3×0,5.",
+"en": [
+"p ×3, V ×½: T",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Số mol của 56 g khí N₂ (M = 28 g/mol) là",
+"o": [
+"0,5",
+"1",
+"28",
+"2"
+],
+"a": 3,
+"e": "56/28.",
+"en": [
+"Moles in 56 g N₂",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bình kín 27 °C được đun đến 57 °C thì áp suất",
+"o": [
+"tăng hơn 2 lần",
+"giảm",
+"không đổi",
+"tăng 1,1 lần"
+],
+"a": 3,
+"e": "330/300.",
+"en": [
+"Sealed vessel 27 → 57 °C: p",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "122.5",
+"title": "Áp suất khí và động năng phân tử",
+"sim": null,
+"phet": [
+[
+"Tính chất chất khí · Gas Properties",
+"gas-properties",
+"Bật biểu đồ tốc độ; so hạt nặng và hạt nhẹ cùng T."
+],
+[
+"Khuếch tán · Diffusion",
+"diffusion",
+"So tốc độ khuếch tán của hai loại hạt."
+]
+],
+"en": {
+"title": "Gas pressure and molecular kinetic energy",
+"sum": "Gas pressure comes from molecular collisions: p = (1/3)μm⟨v²⟩ = (2/3)μE. The mean translational kinetic energy of a molecule is (3/2)kT, so absolute temperature measures molecular kinetic energy.",
+"vocab": [
+[
+"động lượng",
+"momentum"
+],
+[
+"độ biến thiên",
+"change"
+],
+[
+"mật độ phân tử",
+"number density"
+],
+[
+"động năng trung bình",
+"mean kinetic energy"
+],
+[
+"trung bình bình phương tốc độ",
+"mean square speed"
+],
+[
+"tốc độ căn quân phương",
+"r.m.s. speed"
+],
+[
+"hằng số Boltzmann",
+"Boltzmann constant"
+],
+[
+"số Avogadro",
+"Avogadro constant"
+],
+[
+"chuyển động tịnh tiến",
+"translation"
+],
+[
+"xung lượng",
+"impulse"
+],
+[
+"hình lập phương",
+"cube"
+],
+[
+"lực trung bình",
+"mean force"
+],
+[
+"khối lượng phân tử",
+"molecular mass"
+],
+[
+"nhiệt độ tuyệt đối",
+"absolute temperature"
+]
+]
+},
+"goal": "p = (1/3)μmv²; động năng trung bình E = (3/2)kT.",
+"html": "<div class=\"prose\">\n<h3>1. Áp suất</h3><p><b>p = (1/3)μmv² = (2/3)μE</b>, μ = N/V.</p>\n<h3>2. Động năng và nhiệt độ</h3><p><b>E = (3/2)kT</b>, k = 1,38·10⁻²³ J/K.</p>\n<h3>3. Tốc độ căn quân phương</h3><p>√(3RT/M).</p></div>",
+"ex": [
+{
+"q": "Tính động năng tịnh tiến trung bình của phân tử khí ở 27 °C (k = 1,38·10⁻²³ J/K).",
+"en": [
+"Mean translational kinetic energy at 27 °C?",
+"",
+""
+],
+"sol": "<p>E<sub>đ</sub>=<span class=\"fr\"><span>3</span><span>2</span></span> k T=1,5×1,38·10<sup>-23</sup>×300</p><p>E<sub>đ</sub>≈6,21·10<sup>-21</sup> J</p><p><b>Đáp số:</b> Khoảng 6,21·10⁻²¹ J</p>",
+"hint": "E = 3kT/2, T bằng kelvin."
+},
+{
+"q": "Tính tốc độ căn quân phương của phân tử N₂ (M = 28 g/mol) ở 300 K.",
+"en": [
+"r.m.s. speed of N₂ at 300 K?",
+"",
+""
+],
+"sol": "<p>v=√<span class=\"ov\"><span class=\"fr\"><span>3×8,31×300</span><span>0,028</span></span></span></p><p>v≈517 m/s</p><p><b>Đáp số:</b> Khoảng 517 m/s</p>",
+"hint": "M tính bằng kg/mol."
+},
+{
+"q": "Một bình khí có mật độ phân tử 2,5·10²⁵ m⁻³, động năng trung bình 6,21·10⁻²¹ J. Tính áp suất.",
+"en": [
+"Number density 2.5·10²⁵ m⁻³ and mean KE 6.21·10⁻²¹ J. Find p.",
+"",
+""
+],
+"sol": "<p>p=<span class=\"fr\"><span>2 μ E<sub>đ</sub></span><span>3</span></span>=<span class=\"fr\"><span>2×2,5·10<sup>25</sup>×6,21·10<sup>-21</sup></span><span>3</span></span></p><p>p≈1,04·10<sup>5</sup> Pa</p><p><b>Đáp số:</b> Khoảng 1,04·10⁵ Pa</p>",
+"hint": "p = 2μE/3."
+},
+{
+"q": "Phải đun khí từ 27 °C đến bao nhiêu độ C để tốc độ căn quân phương tăng gấp đôi?",
+"en": [
+"To what temperature must a gas at 27 °C be heated to double its r.m.s. speed?",
+"",
+""
+],
+"sol": "<p>v tỉ lệ với √T nên T phải tăng 4 lần.</p><p>T<sub>2</sub>=1200 K</p><p>t<sub>2</sub>=927 °C</p><p><b>Đáp số:</b> 927 °C</p>",
+"hint": "v tỉ lệ √T."
+},
+{
+"q": "Ở cùng nhiệt độ, phân tử H₂ (M = 2) chạy nhanh gấp mấy lần phân tử O₂ (M = 32)?",
+"en": [
+"At the same T, how many times faster is H₂ than O₂?",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>v<sub>H</sub></span><span>v<sub>O</sub></span></span>=√<span class=\"ov\"><span class=\"fr\"><span>32</span><span>2</span></span></span>=4</p><p><b>Đáp số:</b> 4 lần</p>",
+"hint": "v tỉ lệ 1/√M."
+},
+{
+"q": "Không khí gồm N₂, O₂, CO₂ trong cùng một phòng. So sánh động năng trung bình và tốc độ của ba loại phân tử.",
+"en": [
+"Compare N₂, O₂ and CO₂ in the same room.",
+"",
+""
+],
+"sol": "<p>Cùng nhiệt độ nên động năng trung bình bằng nhau.</p><p>Khối lượng: N₂ < O₂ < CO₂ nên tốc độ: N₂ > O₂ > CO₂.</p><p><b>Đáp số:</b> Cùng động năng, khác tốc độ</p>",
+"hint": "Cùng T thì cùng E."
+}
+],
+"quiz": [
+{
+"q": "Công thức áp suất khí theo mô hình động học là",
+"o": [
+"p=μ m v<sup>2</sup>",
+"p=<span class=\"fr\"><span>1</span><span>3</span></span> μ m v<sup>2</sup>",
+"p=<span class=\"fr\"><span>3</span><span>2</span></span> μ m v<sup>2</sup>",
+"p=<span class=\"fr\"><span>1</span><span>2</span></span> μ m v<sup>2</sup>"
+],
+"a": 1,
+"e": "Mục 1.",
+"en": [
+"Kinetic theory pressure",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Động năng tịnh tiến trung bình của phân tử khí lí tưởng là",
+"o": [
+"E<sub>đ</sub>=<span class=\"fr\"><span>3</span><span>2</span></span> k T",
+"E<sub>đ</sub>=<span class=\"fr\"><span>2</span><span>3</span></span> k T",
+"E<sub>đ</sub>=k T",
+"E<sub>đ</sub>=3 R T"
+],
+"a": 0,
+"e": "Mục 2.",
+"en": [
+"Mean translational KE",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một phân tử va vuông góc, đàn hồi vào thành bình. Độ lớn độ biến thiên động lượng là",
+"o": [
+"mv",
+"2mv",
+"0",
+"mv/2"
+],
+"a": 1,
+"e": "+mv → −mv.",
+"en": [
+"Momentum change on rebound",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai khí khác nhau cùng nhiệt độ thì phân tử của chúng có cùng",
+"o": [
+"tốc độ trung bình",
+"khối lượng",
+"động năng tịnh tiến trung bình",
+"động lượng"
+],
+"a": 2,
+"e": "E chỉ phụ thuộc T.",
+"en": [
+"Two gases at the same T have equal",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "T tăng 4 lần thì tốc độ căn quân phương",
+"o": [
+"tăng 2 lần",
+"tăng 4 lần",
+"tăng 16 lần",
+"không đổi"
+],
+"a": 0,
+"e": "√T.",
+"en": [
+"T ×4: r.m.s. speed",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "122.6",
+"title": "Bài tập về khí lí tưởng",
+"sim": null,
+"phet": [
+[
+"Tính chất chất khí · Gas Properties",
+"gas-properties",
+"Tự đặt một bài toán, tính trước rồi kiểm tra bằng mô phỏng."
+],
+[
+"Khí nhập môn · Gases Intro",
+"gases-intro",
+"Lần lượt giữ T, p, V không đổi và ghi số liệu."
+]
+],
+"en": {
+"title": "Ideal gas problems",
+"sum": "To solve a gas problem: check whether the amount of gas is fixed, write down the initial and final states, then choose the right equation. Always use kelvin.",
+"vocab": [
+[
+"quá trình đẳng nhiệt",
+"isothermal"
+],
+[
+"quá trình đẳng áp",
+"isobaric"
+],
+[
+"quá trình đẳng tích",
+"isochoric"
+],
+[
+"chu trình",
+"cycle"
+],
+[
+"đồ thị trạng thái",
+"state diagram"
+],
+[
+"lực tối thiểu",
+"minimum force"
+],
+[
+"nắp đậy",
+"lid"
+],
+[
+"tiết diện",
+"cross-section"
+],
+[
+"áp lực",
+"thrust"
+],
+[
+"thoát khí",
+"gas escaping"
+],
+[
+"số mol",
+"number of moles"
+],
+[
+"dữ kiện",
+"given data"
+],
+[
+"quy đổi đơn vị",
+"unit conversion"
+],
+[
+"điều kiện tiêu chuẩn",
+"STP"
+]
+]
+},
+"goal": "Ôn tập: các định luật chất khí, pV = nRT, đồ thị trạng thái.",
+"html": "<div class=\"prose\">\n<h3>Ba bước</h3><p>Lượng khí – trạng thái đầu/cuối – chọn hệ thức.</p>\n<h3>Công thức</h3><p>pV/T = hằng số; pV = nRT; đổi T sang kelvin.</p>\n<h3>Đồ thị</h3><p>Đẳng tích: đường (p, T) hướng về gốc. Đẳng áp: đường (V, T) hướng về gốc.</p></div>",
+"ex": [
+{
+"q": "Bình trụ 8 L chứa khí ở 100 °C, áp suất bằng áp suất khí quyển 10⁵ Pa. Nhiệt độ giảm còn 20 °C. Tính áp suất khí.",
+"en": [
+"An 8 L vessel at 100 °C and 10⁵ Pa cools to 20 °C. Find p.",
+"",
+""
+],
+"sol": "<p>Đẳng tích:</p><p>p<sub>2</sub>=<span class=\"fr\"><span>p<sub>1</sub> T<sub>2</sub></span><span>T<sub>1</sub></span></span>=<span class=\"fr\"><span>10<sup>5</sup>×293</span><span>373</span></span></p><p>p<sub>2</sub>≈7,86·10<sup>4</sup> Pa</p><p><b>Đáp số:</b> Khoảng 7,9·10⁴ Pa</p>",
+"hint": "Thể tích không đổi."
+},
+{
+"q": "Bình trên có nắp nặng 2 kg, đường kính 20 cm (g = 9,8). Tính lực tối thiểu để mở nắp.",
+"en": [
+"The lid has mass 2 kg and diameter 20 cm. Minimum force to open it?",
+"",
+""
+],
+"sol": "<p>S=π <span class=\"fr\"><span>d<sup>2</sup></span><span>4</span></span>≈0,0314 m²</p><p>F=m g+(p<sub>0</sub>−p<sub>2</sub>) S</p><p>F=19,6+(10<sup>5</sup>−78552)×0,0314≈693 N</p><p><b>Đáp số:</b> Khoảng 693 N</p>",
+"hint": "Xét các lực lên nắp."
+},
+{
+"q": "Bình kín chứa 1,00 kg khí ở 10⁷ Pa. Lấy khí ra đến khi áp suất còn 2,5·10⁶ Pa, nhiệt độ không đổi. Tính khối lượng khí lấy ra.",
+"en": [
+"1.00 kg of gas at 10⁷ Pa; gas is let out until p = 2.5·10⁶ Pa. Mass removed?",
+"",
+""
+],
+"sol": "<p>V, T không đổi nên p tỉ lệ với m.</p><p>m<sub>2</sub>=m<sub>1</sub> <span class=\"fr\"><span>p<sub>2</sub></span><span>p<sub>1</sub></span></span>=1,00×0,25=0,25 kg</p><p>Δm=0,75 kg</p><p><b>Đáp số:</b> Lấy ra 0,75 kg</p>",
+"hint": "p tỉ lệ m."
+},
+{
+"q": "Bình 40 L chứa 3,96 kg oxygen, chịu được tối đa 60 atm. Ở nhiệt độ nào bình có thể vỡ? (D ở 0 °C, 1 atm: 1,43 kg/m³)",
+"en": [
+"A 40 L cylinder holds 3.96 kg of O₂ and bursts above 60 atm. At what temperature?",
+"",
+""
+],
+"sol": "<p>V<sub>0</sub>=<span class=\"fr\"><span>3,96</span><span>1,43</span></span>≈2,77 m³</p><p>T=<span class=\"fr\"><span>60×0,040×273</span><span>1×2,77</span></span>≈237 K</p><p>t≈−36 °C</p><p><b>Đáp số:</b> Từ khoảng −36 °C trở lên</p>",
+"hint": "Quy lượng khí về điều kiện tiêu chuẩn."
+},
+{
+"q": "Bình chứa khí ở 27 °C, 40 atm. Nhiệt độ giảm còn 12 °C và một nửa lượng khí thoát ra. Tính áp suất.",
+"en": [
+"Gas at 27 °C, 40 atm. T falls to 12 °C and half the gas escapes. Find p.",
+"",
+""
+],
+"sol": "<p>p<sub>2</sub>=p<sub>1</sub>×(<span class=\"fr\"><span>n<sub>2</sub></span><span>n<sub>1</sub></span></span>)×(<span class=\"fr\"><span>T<sub>2</sub></span><span>T<sub>1</sub></span></span>)</p><p>p<sub>2</sub>=40×(<span class=\"fr\"><span>1</span><span>2</span></span>)×(<span class=\"fr\"><span>285</span><span>300</span></span>)=19 atm</p><p><b>Đáp số:</b> 19 atm</p>",
+"hint": "n giảm còn một nửa."
+},
+{
+"q": "Một lượng khí ở điều kiện tiêu chuẩn có thể tích 2 m³. Nén đẳng nhiệt đến 5·10⁵ Pa (coi p₀ = 10⁵ Pa). Tính thể tích.",
+"en": [
+"2 m³ of gas at standard pressure is compressed isothermally to 5·10⁵ Pa. Find V.",
+"",
+""
+],
+"sol": "<p>V<sub>2</sub>=10<sup>5</sup>×<span class=\"fr\"><span>2</span><span>5·10<sup>5</sup></span></span>=0,4 m³</p><p><b>Đáp số:</b> 0,4 m³</p>",
+"hint": "Đẳng nhiệt."
+}
+],
+"quiz": [
+{
+"q": "Lốp xe để ngoài nắng, thể tích coi không đổi. Quá trình là",
+"o": [
+"đẳng nhiệt",
+"đẳng áp",
+"đẳng tích",
+"không phải ba loại trên"
+],
+"a": 2,
+"e": "V không đổi.",
+"en": [
+"A tyre in the sun with fixed volume",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khí trong xi lanh có pit-tông tự do được đun từ từ. Quá trình là",
+"o": [
+"đẳng áp",
+"đẳng tích",
+"đẳng nhiệt",
+"đoạn nhiệt"
+],
+"a": 0,
+"e": "p không đổi.",
+"en": [
+"Gas under a free piston is heated",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong hệ (p, T), đường đẳng tích là đường",
+"o": [
+"hypebol",
+"kéo dài qua gốc toạ độ",
+"song song trục T",
+"song song trục p"
+],
+"a": 1,
+"e": "p/T const.",
+"en": [
+"An isochor on p–T",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bình kín xả bớt một nửa khối lượng khí, T không đổi, áp suất",
+"o": [
+"không đổi",
+"tăng 2 lần",
+"giảm 2 lần",
+"giảm 4 lần"
+],
+"a": 2,
+"e": "p tỉ lệ m.",
+"en": [
+"Half the gas is released: p",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "3 L khí ở 2 atm, 300 K. Thành 1 L, 450 K thì p bằng",
+"o": [
+"4 atm",
+"6 atm",
+"3 atm",
+"9 atm"
+],
+"a": 3,
+"e": "2×3×1,5.",
+"en": [
+"3 L, 2 atm, 300 K → 1 L, 450 K",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 30,
+"qs": [
+{
+"q": "Hạt khói chuyển động được là do",
+"o": [
+"nó tự sinh lực",
+"trọng lực",
+"phân tử không khí va chạm không cân bằng",
+"ánh sáng đẩy"
+],
+"a": 2,
+"e": "Va chạm.",
+"en": [
+"The smoke particle moves because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi nhiệt độ khí tăng thì",
+"o": [
+"khối lượng phân tử tăng",
+"phân tử ngừng va chạm",
+"kích thước phân tử tăng",
+"tốc độ trung bình của phân tử tăng"
+],
+"a": 3,
+"e": "Mục 2.",
+"en": [
+"When temperature rises",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Va chạm giữa phân tử khí lí tưởng và thành bình là",
+"o": [
+"mềm",
+"làm mất động năng",
+"làm phân tử dính lại",
+"hoàn toàn đàn hồi"
+],
+"a": 3,
+"e": "Giả thiết.",
+"en": [
+"Wall collisions are",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tốc độ trung bình của ba phân tử 300, 400, 500 m/s là",
+"o": [
+"300 m/s",
+"400 m/s",
+"500 m/s",
+"1200 m/s"
+],
+"a": 1,
+"e": "1200/3.",
+"en": [
+"Mean of 300, 400, 500 m/s",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quá trình đẳng nhiệt là quá trình có",
+"o": [
+"áp suất không đổi",
+"nhiệt độ không đổi",
+"thể tích không đổi",
+"không trao đổi nhiệt"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Isothermal means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường đẳng nhiệt trong hệ (p, V) là",
+"o": [
+"đường thẳng qua gốc",
+"đường hypebol",
+"đường parabol",
+"đường tròn"
+],
+"a": 1,
+"e": "p = const/V.",
+"en": [
+"An isotherm on p–V is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai đường đẳng nhiệt của cùng lượng khí: đường ở cao hơn ứng với",
+"o": [
+"khối lượng nhỏ hơn",
+"thể tích không đổi",
+"nhiệt độ thấp hơn",
+"nhiệt độ cao hơn"
+],
+"a": 3,
+"e": "pV lớn hơn.",
+"en": [
+"The higher isotherm has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở độ sâu 10 m trong nước (p₀ ≈ 10⁵ Pa, ρgh ≈ 10⁵ Pa), áp suất tuyệt đối khoảng",
+"o": [
+"2·10⁵ Pa",
+"10⁵ Pa",
+"0,5·10⁵ Pa",
+"10⁶ Pa"
+],
+"a": 0,
+"e": "p₀ + ρgh.",
+"en": [
+"Absolute pressure 10 m deep",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hệ thức định luật Charles là",
+"o": [
+"pV=const",
+"<span class=\"fr\"><span>V</span><span>T</span></span>=const",
+"VT=const",
+"<span class=\"fr\"><span>p</span><span>T</span></span>=const"
+],
+"a": 1,
+"e": "Mục 1.",
+"en": [
+"Charles’s law",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đẳng áp, T tăng 2 lần thì V",
+"o": [
+"tăng 2 lần",
+"giảm 2 lần",
+"không đổi",
+"tăng 4 lần"
+],
+"a": 0,
+"e": "Tỉ lệ thuận.",
+"en": [
+"T doubled, V",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường đẳng áp dốc hơn trong hệ (V, T) ứng với áp suất",
+"o": [
+"nhỏ hơn",
+"lớn hơn",
+"bằng 0",
+"không xác định"
+],
+"a": 0,
+"e": "V = (nR/p)T.",
+"en": [
+"A steeper isobar means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở 0 °C khí có thể tích V₀. Đẳng áp, ở 273 °C thể tích bằng",
+"o": [
+"V₀",
+"2V₀",
+"273V₀",
+"V₀/2"
+],
+"a": 1,
+"e": "T gấp đôi.",
+"en": [
+"V₀ at 0 °C; at 273 °C",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phương trình Clapeyron là",
+"o": [
+"pV=<span class=\"fr\"><span>RT</span><span>n</span></span>",
+"pV=nRT",
+"p=nRTV",
+"pT=nRV"
+],
+"a": 1,
+"e": "Mục 2.",
+"en": [
+"Clapeyron equation",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quá trình đẳng tích có",
+"o": [
+"pT không đổi",
+"p tỉ lệ nghịch với T",
+"p không đổi",
+"p/T không đổi"
+],
+"a": 3,
+"e": "Hệ quả.",
+"en": [
+"At constant volume",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "p, V, T đều tăng 2 lần thì lượng khí",
+"o": [
+"không đổi",
+"tăng 2 lần",
+"giảm 2 lần",
+"tăng 4 lần"
+],
+"a": 1,
+"e": "n = pV/RT.",
+"en": [
+"p, V, T all double: the amount of gas",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 mol khí ở điều kiện tiêu chuẩn (0 °C, 1 atm) chiếm",
+"o": [
+"22,4 L",
+"8,31 L",
+"24,8 m³",
+"1 L"
+],
+"a": 0,
+"e": "Đã biết.",
+"en": [
+"Molar volume at STP",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đại lượng μ trong công thức áp suất là",
+"o": [
+"khối lượng mol",
+"số mol",
+"mật độ phân tử",
+"khối lượng phân tử"
+],
+"a": 2,
+"e": "N/V.",
+"en": [
+"μ is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hằng số Boltzmann bằng",
+"o": [
+"8,31 J/K",
+"6,02·10²³ J/K",
+"9,8 J/K",
+"1,38·10⁻²³ J/K"
+],
+"a": 3,
+"e": "R/N<sub>A</sub>.",
+"en": [
+"Boltzmann constant",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "T tăng từ 300 K lên 600 K thì động năng trung bình",
+"o": [
+"không đổi",
+"tăng √2 lần",
+"tăng 4 lần",
+"tăng 2 lần"
+],
+"a": 3,
+"e": "Tỉ lệ T.",
+"en": [
+"300 → 600 K: mean KE",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mật độ phân tử và nhiệt độ đều tăng 2 lần thì áp suất",
+"o": [
+"tăng 2 lần",
+"tăng 4 lần",
+"không đổi",
+"giảm 2 lần"
+],
+"a": 1,
+"e": "p = μkT.",
+"en": [
+"μ and T both double: p",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong hệ (V, T), đường đẳng nhiệt là đường thẳng",
+"o": [
+"qua gốc O",
+"song song trục T",
+"không tồn tại",
+"vuông góc trục T"
+],
+"a": 3,
+"e": "T không đổi.",
+"en": [
+"An isotherm on V–T is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đun đẳng tích từ 300 K đến 450 K, áp suất từ 2 atm thành",
+"o": [
+"1,3 atm",
+"3 atm",
+"4 atm",
+"2,5 atm"
+],
+"a": 1,
+"e": "2×1,5.",
+"en": [
+"300 → 450 K at constant V",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực do chênh lệch áp suất Δp lên nắp diện tích S là",
+"o": [
+"F=Δp S",
+"F=<span class=\"fr\"><span>Δp</span><span>S</span></span>",
+"F=<span class=\"fr\"><span>S</span><span>Δp</span></span>",
+"F=Δp S<sup>2</sup>"
+],
+"a": 0,
+"e": "Định nghĩa áp suất.",
+"en": [
+"Force from pressure difference",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Theo đồ thị hai đường đẳng nhiệt, cắt bằng đường đẳng áp có V₁ < V₂ thì",
+"o": [
+"T₁ > T₂",
+"T₁ < T₂",
+"T₁ = T₂",
+"không so sánh được"
+],
+"a": 1,
+"e": "V tỉ lệ T.",
+"en": [
+"With V₁ < V₂ on an isobar",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -2466,6 +4487,102 @@ Object.assign(VIDEOS, {
 "t": "How much thermal energy turns ice into steam? – heating curve problems",
 "en": "Turning ice into steam – heating curve problems",
 "n": "Giai đoạn nào cần nhiều năng lượng nhất?",
+"ne": ""
+}
+],
+"122.1": [
+{
+"id": "d3olkzJX9AA",
+"t": "Thầy Vũ Tuấn Anh – Bài 8: Mô hình động học phân tử chất khí (KNTT)",
+"en": "The kinetic model of gases (Vietnamese)",
+"n": "Chuyển động Brown chứng tỏ điều gì?",
+"ne": ""
+},
+{
+"id": "yLoR__BFuRY",
+"t": "Kinetic Molecular Theory: assumptions, visualizations and limitations",
+"en": "Kinetic molecular theory",
+"n": "Which assumption explains why gases compress easily?",
+"ne": ""
+}
+],
+"122.2": [
+{
+"id": "iPZCsEMSsmo",
+"t": "Thí nghiệm minh hoạ định luật Boyle",
+"en": "Verifying Boyle’s law (Vietnamese)",
+"n": "Vì sao phải nén khí thật chậm?",
+"ne": ""
+},
+{
+"id": "N5xft2fIqQU",
+"t": "Boyle's Law demonstrations",
+"en": "Boyle’s law demonstrations",
+"n": "What happens to the balloon when the pressure drops?",
+"ne": ""
+}
+],
+"122.3": [
+{
+"id": "0lOPMkNNQ_w",
+"t": "Thí nghiệm minh hoạ định luật Charles",
+"en": "Demonstrating Charles’s law (Vietnamese)",
+"n": "Vì sao pit-tông phải trơn?",
+"ne": ""
+},
+{
+"id": "pWfyGwEuhyA",
+"t": "Charles's Law – A-level practical",
+"en": "Charles’s law practical",
+"n": "How is absolute zero estimated from the graph?",
+"ne": ""
+}
+],
+"122.4": [
+{
+"id": "d_HzVpSAO0w",
+"t": "Thầy Vũ Tuấn Anh – Bài 11: Phương trình trạng thái (KNTT)",
+"en": "The ideal gas equation (Vietnamese)",
+"n": "Vì sao phải đổi nhiệt độ sang kelvin?",
+"ne": ""
+},
+{
+"id": "qObcdZj8YTM",
+"t": "Khan Academy – The ideal gas law PV = nRT",
+"en": "The ideal gas law PV = nRT",
+"n": "Which units must be used with R = 8.31?",
+"ne": ""
+}
+],
+"122.5": [
+{
+"id": "F-nuzg9rl_0",
+"t": "Thầy Vũ Tuấn Anh – Bài 12: Áp suất và động năng phân tử (KNTT)",
+"en": "Pressure and kinetic energy (Vietnamese)",
+"n": "Vì sao có thừa số 1/3?",
+"ne": ""
+},
+{
+"id": "2DzA2_ej_SU",
+"t": "Molecular Kinetic Theory: a simple derivation",
+"en": "Deriving the kinetic theory equation",
+"n": "Why is the momentum change 2mc?",
+"ne": ""
+}
+],
+"122.6": [
+{
+"id": "5zv8l31pg5U",
+"t": "Bài 13: Bài tập về khí lí tưởng (KNTT)",
+"en": "Ideal gas problems (Vietnamese)",
+"n": "Bước đầu tiên khi giải là gì?",
+"ne": ""
+},
+{
+"id": "kzESbNoNTn4",
+"t": "Gas law practice problems: Boyle, Charles, Gay-Lussac, combined",
+"en": "Gas law practice problems",
+"n": "Which law fits each problem?",
 "ne": ""
 }
 ]

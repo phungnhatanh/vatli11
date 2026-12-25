@@ -7,6 +7,7 @@ const LECT = {};
 [[101, 3], [102, 9], [103, 10], [104, 5], [105, 3], [106, 2], [107, 2]].forEach(([c, n]) => { for (let b = 1; b <= n; b++) LECT[`${c}.${b}`] = `bai_giang/K10_Chuong${c - 100}_Bai${b}_song_ngu.pptx`; });
 /* Khối 12: Chương I, mã bài '121.1' … '121.7' */
 for (let b = 1; b <= 7; b++) LECT[`121.${b}`] = `bai_giang/K12_Chuong1_Bai${b}_song_ngu.pptx`;
+for (let b = 1; b <= 6; b++) LECT[`122.${b}`] = `bai_giang/K12_Chuong2_Bai${b}_song_ngu.pptx`;
 /* Chuyên đề Vật lí 10: mã bài '111.1' … '113.4' */
 [[111, 3], [112, 3], [113, 4]].forEach(([c, n]) => { for (let b = 1; b <= n; b++) LECT[`${c}.${b}`] = `bai_giang/K10_ChuyenDe${c - 110}_Bai${b}_song_ngu.pptx`; });
 const GK = {
