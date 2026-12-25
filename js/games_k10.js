@@ -1,4 +1,4 @@
-/* Game Vật lí 10 (khóa k11…k29, bài '101.1' … '102.9'). Mỗi màn có `sol` = đáp án mẫu để tự kiểm tra. */
+/* Game Vật lí 10 (khóa k11…k40, bài '101.1' … '103.10'). Mỗi màn có `sol` = đáp án mẫu để tự kiểm tra. */
 (function () {
   const g = 9.8, fm = (x, d = 2) => GK.fmt(x, d);
 
@@ -260,7 +260,186 @@
       else GK.circ(c, X(0), Y(lv.H), 11, '#e11d48', '#7f1d1d');
       GK.txt(c, `H = ${fm(lv.H)} m · v₀ = ${fm(v[0])} m/s · α = ${fm(v[1])}°`, 24, 36, { s: 22, b: 1 }); } });
 
-  window.K10_GAMES = ['k11', 'k12', 'k13', 'k21', 'k22', 'k23', 'k24', 'k25', 'k26', 'k27', 'k28', 'k29'];
+  /* ======== Chương III – Động lực học (k31…k40, bài '103.1' … '103.10') ======== */
+  const D2R = Math.PI / 180;
+  /* Khung tính một đại lượng: lv.u = [nhãn, min, max, bước, đơn vị], lv.sol = [đáp án], lv.tol = sai lệch cho phép */
+  function calc(key, o) {
+    o.sl = lv => [[lv.u[0], lv.u[1], lv.u[2], lv.u[3], lv.u[1], lv.u[4]]];
+    o.judge = (lv, v) => { const d = v[0] - lv.sol[0], ok = Math.abs(d) <= lv.tol + 1e-9;
+      return { ok, vi: ok ? `${lv.u[0]} = ${fm(v[0])} ${lv.u[4]} – chính xác!` : `${lv.u[0]} đang ${d > 0 ? 'lớn' : 'nhỏ'} quá.`, en: ok ? 'Correct.' : (d > 0 ? 'Too large.' : 'Too small.') }; };
+    mk(key, o);
+  }
+  const head = (c, t) => GK.txt(c, t, 30, 44, { s: 25, b: 1 });
+  const big = (c, lv, v, x = 480, y = 455) => GK.txt(c, `${lv.u[0]} = ${fm(v[0])} ${lv.u[4]}`, x, y, { a: 'center', s: 34, b: 1, c: '#e11d48' });
+  const vec = (c, x, y, deg, len, col, lab) => { if (len <= 2) return; const co = Math.cos(deg * D2R), si = Math.sin(deg * D2R); GK.arrow(c, x, y, len * co, -len * si, col, '', 5);
+    GK.txt(c, lab, x + (len + 14) * co, y - (len + 14) * si + 8 - (Math.abs(si) < .2 ? 20 : 0), { a: co > .3 ? 'left' : co < -.3 ? 'right' : 'center', s: 24, b: 1, c: col }); };
+
+  const net = (lv, F, a) => { let x = F * Math.cos(a * D2R), y = F * Math.sin(a * D2R); lv.f.forEach(q => { x += q[0] * Math.cos(q[1] * D2R); y += q[0] * Math.sin(q[1] * D2R); }); return [x, y]; };
+  mk('k31', { lesson: '103.1', icon: '🪢', title: 'Giữ vòng cân bằng', desc: 'Chọn lực thứ ba để vòng đứng yên.',
+    en: ['Balance the ring', 'Add one force so that the ring stays at rest.'], dur: 1,
+    tip: '<p>Vật cân bằng khi hợp lực bằng 0: lực cần thêm ngược hướng và cùng độ lớn với hợp lực của các lực còn lại. Góc đo từ trục Ox (sang phải), ngược chiều kim đồng hồ.</p>',
+    levels: [
+      { vi: 'F₁ = 6 N hướng phải, F₂ = 8 N hướng trái. Thêm lực nào?', en: 'Two forces on one line.', f: [[6, 0], [8, 180]], sol: [2, 0] },
+      { vi: 'F₁ = 30 N (0°), F₂ = 40 N (90°).', en: 'Perpendicular forces.', f: [[30, 0], [40, 90]], sol: [50, 233] },
+      { vi: 'F₁ = 10 N (0°), F₂ = 10 N (120°).', en: '120° apart.', f: [[10, 0], [10, 120]], sol: [10, 240] },
+      { vi: 'F₁ = 20 N (30°), F₂ = 20 N (150°).', en: 'Symmetric forces.', f: [[20, 30], [20, 150]], sol: [20, 270] },
+      { vi: 'Ba lực: 50 N (0°), 30 N (90°), 20 N (180°).', en: 'Three forces.', f: [[50, 0], [30, 90], [20, 180]], sol: [42.5, 225] }
+    ],
+    sl: () => [['F', 0, 60, .5, 0, 'N'], ['Góc', 0, 359, 1, 90, '°']],
+    judge: (lv, v) => { const r = Math.hypot(...net(lv, v[0], v[1])), ok = r <= .8; return { ok, vi: ok ? 'Vòng đứng yên – cân bằng!' : `Còn hợp lực ${fm(r, 1)} N nên vòng bị kéo đi.`, en: ok ? 'Balanced.' : 'Not balanced yet.' }; },
+    draw: (c, lv, v, p) => { const big_ = Math.max(lv.sol[0], ...lv.f.map(q => q[0])), k = 170 / big_, n = net(lv, v[0], v[1]), m = p === null ? 0 : p;
+      const x = 480 + n[0] * k * m * .6, y = 250 - n[1] * k * m * .6;
+      GK.circ(c, 480, 250, 6, '#94a3b8'); lv.f.forEach((q, i) => vec(c, x, y, q[1], q[0] * k, ['#2563eb', '#16a34a', '#7c3aed'][i], `F${'₁₂₃'[i]} = ${q[0]} N`));
+      vec(c, x, y, v[1], Math.min(195, v[0] * k), '#e11d48', 'F'); GK.circ(c, x, y, 16, '#fde68a', '#b45309', 4);
+      head(c, `F = ${fm(v[0])} N · góc ${fm(v[1])}°`); } });
+
+  sorter('k32', { lesson: '103.2', icon: '🚌', title: 'Chuyến xe quán tính', desc: 'Nhận biết quán tính và định luật 1 Newton.',
+    en: ['Inertia ride', 'Spot inertia and Newton’s first law.'],
+    tip: '<p>Vật không chịu lực hoặc chịu các lực cân bằng thì giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều. Quán tính là xu hướng bảo toàn vận tốc.</p>',
+    levels: [
+      { vi: 'Trên xe buýt, hành khách bị <b>xô về phía nào</b>?', en: 'Which way do passengers lurch?', cats: ['Về trước', 'Về sau', 'Sang trái', 'Sang phải'],
+        items: [['Xe đang đứng yên bỗng chuyển bánh tới trước', 1], ['Xe đang chạy thì phanh gấp', 0], ['Xe đang chạy rẽ sang phải', 2], ['Xe đang chạy rẽ sang trái', 3], ['Xe đang chạy bỗng tăng ga', 1], ['Xe đang lùi thì phanh gấp', 1]] },
+      { vi: 'Hiện tượng nào <b>do quán tính</b>?', en: 'Caused by inertia?', cats: ['Do quán tính', 'Không do quán tính'],
+        items: [['Giũ quần áo cho bụi văng ra', 0], ['Gõ cán búa xuống đất để đầu búa lắp chặt', 0], ['Quả táo rụng từ trên cây xuống', 1], ['Vận động viên chạy đà trước khi nhảy xa', 0], ['Nam châm hút đinh sắt', 1], ['Rút nhanh tờ giấy, cốc nước vẫn đứng yên', 0], ['Lò xo bị kéo dãn rồi co lại', 1]] },
+      { vi: 'Phát biểu <b>đúng</b> hay <b>sai</b>?', en: 'True or false?', cats: ['Đúng', 'Sai'],
+        items: [['Vật đang chuyển động thì chắc chắn có lực tác dụng theo hướng chuyển động', 1], ['Vật chịu các lực cân bằng có thể chuyển động thẳng đều', 0], ['Khối lượng càng lớn thì quán tính càng lớn', 0], ['Không còn lực tác dụng thì vật đang chạy dừng lại ngay', 1], ['Vật đứng yên vẫn có thể đang chịu nhiều lực', 0], ['Quán tính là một loại lực', 1]] }
+    ] });
+
+  const cartA = (lv, v) => lv.a !== undefined ? lv.a : v[0];
+  calc('k33', { lesson: '103.3', icon: '🛒', title: 'Đẩy xe đúng gia tốc', desc: 'Vận dụng a = F/m để tìm lực, khối lượng, gia tốc.',
+    en: ['Push the cart', 'Use a = F/m to find force, mass or acceleration.'], act: '🛒 Đẩy / Push', dur: 1.6,
+    tip: '<p>Định luật 2 Newton: <b>F = m·a</b>, trong đó F là hợp lực tác dụng lên vật.</p>',
+    levels: [
+      { vi: 'Xe 2 kg cần gia tốc 3 m/s². Hợp lực F = ?', en: 'm = 2 kg, a = 3 m/s². F = ?', t: 'm = 2 kg · a = 3 m/s²', u: ['F', 0, 20, .5, 'N'], sol: [6], tol: 0 },
+      { vi: 'Hợp lực 20 N tác dụng lên xe 5 kg. a = ?', en: 'F = 20 N, m = 5 kg. a = ?', t: 'F = 20 N · m = 5 kg', u: ['a', 0, 10, .5, 'm/s²'], sol: [4], tol: 0 },
+      { vi: 'Lực 12 N gây gia tốc 1,5 m/s². Khối lượng m = ?', en: 'F = 12 N, a = 1.5 m/s². m = ?', t: 'F = 12 N · a = 1,5 m/s²', u: ['m', 1, 20, .5, 'kg'], sol: [8], tol: 0 },
+      { vi: 'Ô tô 1 000 kg tăng tốc từ 0 đến 20 m/s trong 10 s. F = ?', en: '1000 kg car, 0 to 20 m/s in 10 s.', t: 'm = 1000 kg · 0 → 20 m/s trong 10 s', u: ['F', 0, 4000, 100, 'N'], sol: [2000], tol: 0 },
+      { vi: 'Lực kéo 10 N, lực cản 4 N, m = 2 kg. a = ?', en: 'Pull 10 N, resistance 4 N, m = 2 kg.', t: 'F kéo = 10 N · F cản = 4 N · m = 2 kg', u: ['a', 0, 10, .5, 'm/s²'], sol: [3], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const ok = p !== null && Math.abs(v[0] - lv.sol[0]) < 1e-9, q = p === null ? 0 : p, x = 120 + (p === null ? 0 : (ok ? 560 : 560 * Math.min(1.25, Math.max(.15, v[0] / lv.sol[0])))) * q * q;
+      GK.line(c, [[0, 360], [960, 360]], '#475569', 5); GK.line(c, [[745, 180], [745, 360]], '#16a34a', 4, [10, 8]); GK.txt(c, '🏁 đúng đích', 745, 165, { a: 'center', s: 20, b: 1, c: '#16a34a' });
+      GK.rect(c, x - 60, 270, 130, 62, '#60a5fa', '#1e3a8a', 10); GK.circ(c, x - 32, 345, 15, '#111827'); GK.circ(c, x + 42, 345, 15, '#111827'); GK.arrow(c, x + 70, 300, 90, 0, '#e11d48', 'F', 6);
+      head(c, lv.t); big(c, lv, v); } });
+
+  sorter('k34', { lesson: '103.4', icon: '🤝', title: 'Lực và phản lực', desc: 'Phân biệt cặp lực – phản lực với hai lực cân bằng.',
+    en: ['Action and reaction', 'Tell a third-law pair from balanced forces.'],
+    tip: '<p>Cặp lực – phản lực: cùng độ lớn, ngược chiều, cùng loại, đặt vào <b>hai vật khác nhau</b>. Hai lực cân bằng: cùng đặt vào <b>một vật</b>.</p>',
+    levels: [
+      { vi: 'Hai lực này là <b>cặp lực – phản lực</b> hay <b>hai lực cân bằng</b>?', en: 'Third-law pair or balanced forces?', cats: ['Lực – phản lực', 'Hai lực cân bằng'],
+        items: [['Trọng lực của sách và lực đỡ của bàn lên sách', 1], ['Búa đóng vào đinh và đinh tác dụng lại búa', 0], ['Trái Đất hút quả táo và quả táo hút Trái Đất', 0], ['Lực căng dây và trọng lực của đèn đang treo', 1], ['Chân đẩy lùi mặt đường và mặt đường đẩy chân tới', 0], ['Sách ép xuống bàn và bàn đỡ sách', 0], ['Lực kéo và lực ma sát khi thùng trượt đều', 1]] },
+      { vi: 'Phản lực của lực đã cho là lực nào?', en: 'Who does the reaction force act on?', cats: ['Lên Trái Đất', 'Lên nước / không khí', 'Lên mặt đường / bàn'],
+        items: [['Phản lực của trọng lực tác dụng lên em', 0], ['Người bơi nhận lực đẩy tới của nước', 1], ['Cánh quạt máy bay được không khí đẩy tới', 1], ['Bánh xe được mặt đường đẩy tới', 2], ['Phản lực của trọng lực lên Mặt Trăng', 0], ['Cốc nước được mặt bàn đỡ lên', 2]] },
+      { vi: 'Phát biểu <b>đúng</b> hay <b>sai</b>?', en: 'True or false?', cats: ['Đúng', 'Sai'],
+        items: [['Lực và phản lực xuất hiện và mất đi đồng thời', 0], ['Lực và phản lực triệt tiêu nhau vì ngược chiều', 1], ['Xe tải đâm xe con thì xe tải chịu lực nhỏ hơn', 1], ['Hai người trượt băng đẩy nhau, người nhẹ có gia tốc lớn hơn', 0], ['Lực và phản lực luôn cùng loại', 0], ['Ngựa kéo xe được vì lực ngựa kéo xe lớn hơn lực xe kéo ngựa', 1]] }
+    ] });
+
+  calc('k35', { lesson: '103.5', icon: '🏮', title: 'Treo đèn an toàn', desc: 'Tính trọng lượng và lực căng dây.',
+    en: ['Hang the lamp', 'Find weight and tension.'], act: '🏮 Treo / Hang', dur: .8,
+    tip: '<p>P = m·g. Vật treo đứng yên: tổng lực bằng 0. Hai dây đối xứng hợp với phương ngang góc θ: <b>2T·sinθ = P</b>.</p>',
+    levels: [
+      { vi: 'Vật 2 kg treo vào một sợi dây (g = 9,8). T = ?', en: '2 kg on one string. T = ?', m: 'm = 2 kg · g = 9,8 m/s²', th: 90, u: ['T', 0, 40, .2, 'N'], sol: [19.6], tol: .001 },
+      { vi: 'Trên Mặt Trăng g = 1,6 m/s². Vật 10 kg có P = ?', en: 'Moon: g = 1.6, m = 10 kg. W = ?', m: 'm = 10 kg · g = 1,6 m/s²', th: 90, u: ['P', 0, 100, 1, 'N'], sol: [16], tol: 0 },
+      { vi: 'Đèn P = 20 N treo bằng hai dây hợp với phương ngang 30°. T mỗi dây = ?', en: 'Two strings at 30°.', m: 'P = 20 N · θ = 30°', th: 30, u: ['T', 0, 40, .5, 'N'], sol: [20], tol: 0 },
+      { vi: 'Đèn P = 40 N, hai dây hợp phương ngang 60°. T = ?', en: 'Two strings at 60°.', m: 'P = 40 N · θ = 60°', th: 60, u: ['T', 0, 40, .1, 'N'], sol: [23.1], tol: .11 },
+      { vi: 'Đèn P = 30 N, hai dây gần căng ngang, θ = 10°. T = ?', en: 'Nearly horizontal strings.', m: 'P = 30 N · θ = 10°', th: 10, u: ['T', 0, 100, .5, 'N'], sol: [86.5], tol: .5 }
+    ],
+    draw: (c, lv, v) => { GK.rect(c, 120, 70, 720, 22, '#92400e'); const bx = 480, by = 260;
+      if (lv.th === 90) GK.line(c, [[bx, 92], [bx, by]], '#334155', 5); else { const dx = Math.min(330, (by - 92) / Math.tan(lv.th * D2R)); GK.line(c, [[bx - dx, lv.th === 10 ? 200 : 92], [bx, by], [bx + dx, lv.th === 10 ? 200 : 92]], '#334155', 5);
+        if (lv.th === 10) { GK.line(c, [[bx - dx, 92], [bx - dx, 200]], '#92400e', 14); GK.line(c, [[bx + dx, 92], [bx + dx, 200]], '#92400e', 14); } }
+      GK.circ(c, bx, by + 45, 46, '#f87171', '#7f1d1d', 4); GK.txt(c, '🏮', bx, by + 62, { a: 'center', s: 48 }); GK.arrow(c, bx, by + 91, 0, 50, '#7c3aed', 'P', 6);
+      head(c, lv.m); big(c, lv, v, 190, 420); } });
+
+  calc('k36', { lesson: '103.6', icon: '📦', title: 'Thợ đẩy thùng', desc: 'Tính lực đẩy và hệ số ma sát.',
+    en: ['Crate mover', 'Find the push and the friction coefficient.'], act: '💪 Đẩy / Push', dur: 1.5,
+    tip: '<p>Trên sàn ngang, lực đẩy ngang: N = m·g, ma sát trượt <b>F_ms = μ·N</b>. Ma sát nghỉ cực đại xấp xỉ μₙ·N. Lấy g = 9,8 m/s².</p>',
+    levels: [
+      { vi: 'm = 10 kg, μ = 0,3. Đẩy lực bao nhiêu để thùng <b>trượt đều</b>?', en: 'Uniform motion: F = ?', t: 'm = 10 kg · μ = 0,3', u: ['F', 0, 60, .2, 'N'], sol: [29.4], tol: .001 },
+      { vi: 'm = 20 kg, μ = 0,25. Lực đẩy để trượt đều?', en: 'm = 20 kg, μ = 0.25.', t: 'm = 20 kg · μ = 0,25', u: ['F', 0, 80, 1, 'N'], sol: [49], tol: 0 },
+      { vi: 'm = 5 kg trượt đều khi đẩy 15 N. μ = ?', en: '5 kg moves uniformly with 15 N. μ = ?', t: 'm = 5 kg · F = 15 N · trượt đều', u: ['μ', 0, 1, .01, ''], sol: [.31], tol: .001 },
+      { vi: 'm = 10 kg, μ = 0,2. Muốn a = 1 m/s² thì F = ?', en: 'a = 1 m/s²: F = ?', t: 'm = 10 kg · μ = 0,2 · a = 1 m/s²', u: ['F', 0, 60, .2, 'N'], sol: [29.6], tol: .001 },
+      { vi: 'm = 5 kg, μₙ = 0,4. Đẩy tối đa bao nhiêu mà thùng <b>chưa trượt</b>?', en: 'Largest push before sliding.', t: 'm = 5 kg · μₙ = 0,4', u: ['F', 0, 40, .2, 'N'], sol: [19.6], tol: .001 }
+    ],
+    draw: (c, lv, v, p) => { const ok = p !== null && Math.abs(v[0] - lv.sol[0]) <= lv.tol + 1e-9, x = 330 + (ok ? 260 * p : 0);
+      GK.line(c, [[0, 350], [960, 350]], '#475569', 5); for (let i = 0; i < 32; i++) GK.line(c, [[i * 30 + 20, 350], [i * 30 + 2, 366]], '#94a3b8', 2);
+      GK.rect(c, x, 230, 150, 120, '#fcd34d', '#92400e', 8, 4); GK.txt(c, '📦', x + 75, 310, { a: 'center', s: 62 }); GK.txt(c, '🧍', x - 110, 335, { a: 'center', s: 90 });
+      GK.arrow(c, x - 80, 280, 75, 0, '#e11d48', 'F', 7); GK.arrow(c, x + 120, 392, -100, 0, '#2563eb', '', 6); GK.txt(c, 'lực ma sát', x + 135, 400, { s: 22, b: 1, c: '#2563eb' });
+      head(c, lv.t); big(c, lv, v); } });
+
+  const vg = (m, k) => Math.sqrt(m * g / k);
+  calc('k37', { lesson: '103.7', icon: '🪂', title: 'Nhảy dù an toàn', desc: 'Lực cản, lực nâng và vận tốc giới hạn.',
+    en: ['Safe skydive', 'Drag, lift and terminal speed.'], act: '🪂 Kiểm tra / Jump', dur: 1.5,
+    tip: '<p>Vật đạt <b>vận tốc giới hạn</b> khi lực cản bằng trọng lực: F_cản = m·g. Trong game này F_cản = k·v². Máy bay bay ngang đều: lực nâng = trọng lực, lực đẩy = lực cản.</p>',
+    levels: [
+      { vi: 'Người 80 kg chưa mở dù, F_cản = 0,25·v². Vận tốc giới hạn v = ?', en: 'Terminal speed before opening.', t: 'm = 80 kg · F cản = 0,25·v²', u: ['v', 0, 70, .5, 'm/s'], sol: [56], tol: 0 },
+      { vi: 'Đã mở dù: F_cản = 20·v². Vận tốc giới hạn mới?', en: 'Canopy open.', t: 'm = 80 kg · F cản = 20·v²', u: ['v', 0, 20, .1, 'm/s'], sol: [6.3], tol: .001 },
+      { vi: 'Muốn tiếp đất với v = 5 m/s thì dù phải có hệ số k = ?', en: 'Find k for 5 m/s.', t: 'm = 80 kg · v = 5 m/s', u: ['k', 1, 50, .2, ''], sol: [31.4], tol: .41 },
+      { vi: 'Máy bay 1 000 kg bay ngang đều. Lực nâng bằng bao nhiêu kN?', en: 'Lift on a 1000 kg plane in level flight.', t: 'Máy bay m = 1000 kg · bay ngang đều', u: ['Lực nâng', 0, 20, .2, 'kN'], sol: [9.8], tol: .001 },
+      { vi: 'Ô tô chạy đều, lực kéo của động cơ 2 000 N. Tổng lực cản = ?', en: 'Constant speed: total resistance?', t: 'Ô tô chạy thẳng đều · F kéo = 2000 N', u: ['F cản', 0, 4000, 100, 'N'], sol: [2000], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const y = 180 + (p === null ? 0 : 60 * p); GK.rect(c, 0, 390, 960, 40, '#86efac');
+      const icon = /Máy bay/.test(lv.t) ? '✈️' : /Ô tô/.test(lv.t) ? '🚗' : /k = |v = 5|20·v/.test(lv.t + lv.vi) ? '🪂' : '🤸';
+      GK.txt(c, icon, 480, y + 40, { a: 'center', s: 110 });
+      if (/Ô tô/.test(lv.t)) { GK.arrow(c, 560, y + 10, 130, 0, '#e11d48', 'F kéo', 6); GK.arrow(c, 400, y + 10, -130, 0, '#2563eb', 'F cản', 6); }
+      else { GK.arrow(c, 480, y - 75, 0, -70, '#2563eb', /Máy bay/.test(lv.t) ? 'F nâng' : 'F cản', 6); GK.arrow(c, 480, y + 62, 0, 70, '#7c3aed', 'P', 6); }
+      head(c, lv.t); big(c, lv, v); } });
+
+  calc('k38', { lesson: '103.8', icon: '⛷️', title: 'Chinh phục mặt dốc', desc: 'Giải bài toán động lực học trên sàn và dốc.',
+    en: ['Slope master', 'Solve dynamics problems on floors and slopes.'], act: '⛷️ Thử / Try', dur: 1.6,
+    tip: '<p>Vẽ lực, chọn trục, áp dụng F = ma. Trên dốc: <b>a = g(sinα − μcosα)</b>. Sàn ngang: F = m(a + μg). g = 9,8 m/s².</p>',
+    levels: [
+      { vi: 'Dốc nhẵn góc 30°. Gia tốc trượt a = ?', en: 'Frictionless 30° slope.', t: 'α = 30° · μ = 0', al: 30, u: ['a', 0, 10, .1, 'm/s²'], sol: [4.9], tol: .001 },
+      { vi: 'Dốc 30°, μ = 0,2. a = ?', en: '30° slope, μ = 0.2.', t: 'α = 30° · μ = 0,2', al: 30, u: ['a', 0, 10, .1, 'm/s²'], sol: [3.2], tol: .001 },
+      { vi: 'μ = 0,2. Góc nghiêng nhỏ nhất để vật trượt đều α = ?', en: 'Angle for uniform sliding.', t: 'μ = 0,2 · trượt đều', al: 11, u: ['α', 0, 45, .1, '°'], sol: [11.3], tol: .11 },
+      { vi: 'Sàn ngang: m = 50 kg, μ = 0,25, a = 1,15 m/s². Lực đẩy F = ?', en: 'Level floor: F = ?', t: 'm = 50 kg · μ = 0,25 · a = 1,15 m/s²', al: 0, u: ['F', 0, 300, 1, 'N'], sol: [180], tol: 1 },
+      { vi: 'Vật 5 kg và 10 kg nối dây; kéo vật 10 kg bằng 45 N, μ = 0,2. Lực căng T = ?', en: 'Two blocks: tension?', t: 'm₁ = 5 kg · m₂ = 10 kg · F = 45 N · μ = 0,2', al: 0, two: 1, u: ['T', 0, 45, .5, 'N'], sol: [15], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const ok = p !== null && Math.abs(v[0] - lv.sol[0]) <= lv.tol + 1e-9, q = ok ? p : 0;
+      if (lv.al) { const a = lv.al * D2R, L = 620, x0 = 150, y0 = 390 - L * Math.sin(a) * .9, x1 = x0 + L * Math.cos(a), y1 = 390 + 0;
+        GK.line(c, [[x0, y0], [x1, y1], [x0, y1], [x0, y0]], '#475569', 4); const t = .12 + .6 * q, bx = x0 + (x1 - x0) * t, by = y0 + (y1 - y0) * t;
+        c.save(); c.translate(bx, by); c.rotate(Math.atan2(y1 - y0, x1 - x0)); GK.rect(c, -40, -52, 80, 50, '#fcd34d', '#92400e', 6, 4); c.restore(); GK.txt(c, 'α', x1 - 90, y1 - 10, { s: 24, b: 1 }); }
+      else { GK.line(c, [[0, 350], [960, 350]], '#475569', 5); const x = 250 + 180 * q;
+        if (lv.two) { GK.rect(c, x, 285, 90, 65, '#93c5fd', '#1e3a8a', 6); GK.txt(c, 'm₁', x + 45, 325, { a: 'center', s: 24, b: 1 }); GK.line(c, [[x + 90, 318], [x + 200, 318]], '#334155', 4); GK.rect(c, x + 200, 255, 130, 95, '#fcd34d', '#92400e', 6); GK.txt(c, 'm₂', x + 265, 310, { a: 'center', s: 26, b: 1 }); GK.arrow(c, x + 330, 300, 100, 0, '#e11d48', 'F', 7); }
+        else { GK.rect(c, x, 250, 140, 100, '#fcd34d', '#92400e', 8, 4); GK.arrow(c, x - 110, 300, 100, 0, '#e11d48', 'F', 7); } }
+      head(c, lv.t); big(c, lv, v); } });
+
+  const tilt = (lv, v) => { const X = v[0]; let L = 0, R = 0; lv.L.forEach(q => L += (q[0] === null ? X : q[0]) * (q[1] === null ? X : q[1])); lv.R.forEach(q => R += (q[0] === null ? X : q[0]) * (q[1] === null ? X : q[1])); return R - L; };
+  calc('k39', { lesson: '103.9', icon: '⚖️', title: 'Bập bênh cân bằng', desc: 'Áp dụng quy tắc moment.',
+    en: ['Balance the seesaw', 'Use the principle of moments.'], act: '⚖️ Thả tay / Release', dur: 1,
+    tip: '<p>Moment M = F·d. Cân bằng khi tổng moment bên trái bằng tổng moment bên phải.</p>',
+    levels: [
+      { vi: 'Bên phải: 300 N cách trục 1 m. Người 200 N bên trái ngồi cách trục d = ?', en: '300 N at 1 m; where for 200 N?', L: [[200, null]], R: [[300, 1]], u: ['d', 0, 3, .1, 'm'], sol: [1.5], tol: .001 },
+      { vi: 'Bên trái: 400 N cách 1,5 m. Người 500 N bên phải ngồi cách d = ?', en: '400 N at 1.5 m; 500 N where?', L: [[400, 1.5]], R: [[500, null]], u: ['d', 0, 3, .1, 'm'], sol: [1.2], tol: .001 },
+      { vi: 'Trái: 300 N cách 2 m. Phải: 200 N cách 1 m và 400 N cách d = ?', en: 'Two loads on the right.', L: [[300, 2]], R: [[200, 1], [400, null]], u: ['d', 0, 3, .1, 'm'], sol: [1], tol: .001 },
+      { vi: 'Người bên phải nặng 500 N cách 0,8 m. Người bên trái cách 2 m có trọng lượng P = ?', en: 'Find the unknown weight.', L: [[null, 2]], R: [[500, .8]], u: ['P', 0, 600, 10, 'N'], sol: [200], tol: 0 }
+    ],
+    draw: (c, lv, v, p) => { const m = tilt(lv, v), q = p === null ? 0 : p, a = Math.max(-.16, Math.min(.16, m / 900)) * q, cx = 480, cy = 300;
+      GK.line(c, [[cx, cy], [cx - 45, cy + 90], [cx + 45, cy + 90], [cx, cy]], '#78350f', 6); c.save(); c.translate(cx, cy); c.rotate(a);
+      GK.rect(c, -420, -14, 840, 16, '#2dd4bf', '#0f766e', 6);
+      [[lv.L, -1], [lv.R, 1]].forEach(([arr, s]) => arr.forEach(w => { const P = w[0] === null ? v[0] : w[0], d = w[1] === null ? v[0] : w[1], x = s * d * 130;
+        GK.rect(c, x - 36, -76, 72, 60, w[0] === null || w[1] === null ? '#fb923c' : '#818cf8', '#312e81', 8); GK.txt(c, `${fm(P)} N`, x, -40, { a: 'center', s: 20, b: 1 }); GK.txt(c, `${fm(d)} m`, x, 26, { a: 'center', s: 18, b: 1 }); }));
+      c.restore(); head(c, 'M = F·d  ·  trái = phải'); big(c, lv, v); } });
+
+  calc('k40', { lesson: '103.10', icon: '🔬', title: 'Phòng thực hành lực', desc: 'Tổng hợp lực đồng quy và lực song song.',
+    en: ['Force lab', 'Combine concurrent and parallel forces.'], act: '🔬 Đối chiếu / Check', dur: .8,
+    tip: '<p>Đồng quy: <b>F = √(F₁² + F₂² + 2F₁F₂cosα)</b>. Song song cùng chiều: F = F₁ + F₂ và F₁·OA = F₂·OB.</p>',
+    levels: [
+      { vi: 'F₁ = 3 N, F₂ = 4 N vuông góc. Hợp lực F = ?', en: 'Perpendicular: F = ?', f1: 3, f2: 4, al: 90, u: ['F', 0, 8, .1, 'N'], sol: [5], tol: .001 },
+      { vi: 'F₁ = F₂ = 3 N, α = 60°. F = ?', en: '3 N and 3 N at 60°.', f1: 3, f2: 3, al: 60, u: ['F', 0, 8, .1, 'N'], sol: [5.2], tol: .001 },
+      { vi: 'F₁ = 2 N, F₂ = 2,5 N, α = 70°. F = ?', en: 'At 70°.', f1: 2, f2: 2.5, al: 70, u: ['F', 0, 8, .1, 'N'], sol: [3.7], tol: .001 },
+      { vi: 'Song song: 1 N tại A, 3 N tại B, AB = 40 cm. OA = ?', en: 'Parallel forces: OA = ?', f1: 1, f2: 3, AB: 40, u: ['OA', 0, 40, 1, 'cm'], sol: [30], tol: 0 },
+      { vi: 'Song song: 0,5 N tại A, 1 N tại B, AB = 30 cm. OA = ?', en: 'OA = ?', f1: .5, f2: 1, AB: 30, u: ['OA', 0, 30, 1, 'cm'], sol: [20], tol: 0 }
+    ],
+    draw: (c, lv, v) => { if (lv.AB) { const A = 180, B = 780, x = A + (B - A) * v[0] / lv.AB, k = 130 / Math.max(lv.f1 + lv.f2, 1);
+          GK.rect(c, 140, 160, 680, 18, '#eab308', '#854d0e', 4); GK.arrow(c, A, 178, 0, lv.f1 * k + 20, '#e11d48', `${fm(lv.f1)} N`, 6); GK.arrow(c, B, 178, 0, lv.f2 * k + 20, '#2563eb', `${fm(lv.f2)} N`, 6);
+          GK.arrow(c, x, 178, 0, 170, '#7c3aed', 'F', 7); GK.txt(c, 'A', A, 145, { a: 'center', s: 26, b: 1 }); GK.txt(c, 'B', B, 145, { a: 'center', s: 26, b: 1 }); GK.txt(c, 'O', x, 145, { a: 'center', s: 26, b: 1 });
+          head(c, `AB = ${lv.AB} cm · hai lực song song cùng chiều`); }
+        else { const k = 55, cx = 330, cy = 360, a = lv.al * D2R, x2 = lv.f2 * Math.cos(a), y2 = lv.f2 * Math.sin(a), sx = lv.f1 + x2;
+          vec(c, cx, cy, 0, lv.f1 * k, '#e11d48', 'F₁'); vec(c, cx, cy, lv.al, lv.f2 * k, '#2563eb', 'F₂');
+          GK.line(c, [[cx + lv.f1 * k, cy], [cx + sx * k, cy - y2 * k], [cx + x2 * k, cy - y2 * k]], '#94a3b8', 2, [8, 6]);
+          vec(c, cx, cy, Math.atan2(y2, sx) / D2R, v[0] * k, '#7c3aed', 'F'); GK.circ(c, cx + sx * k, cy - y2 * k, 8, '#16a34a'); head(c, `F₁ = ${fm(lv.f1)} N · F₂ = ${fm(lv.f2)} N · α = ${lv.al}°`); }
+        big(c, lv, v); } });
+
+  window.K10_GAMES = ['k11', 'k12', 'k13', 'k21', 'k22', 'k23', 'k24', 'k25', 'k26', 'k27', 'k28', 'k29', 'k31', 'k32', 'k33', 'k34', 'k35', 'k36', 'k37', 'k38', 'k39', 'k40'];
   /* Dùng cho kiểm tra tự động: đáp án mẫu của mọi màn phải được chấm đúng */
   window.K10_SELFTEST = () => window.K10_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();

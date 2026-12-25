@@ -3688,6 +3688,2923 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 103,
+"grade": 10,
+"n": 3,
+"color": "#16a34a",
+"icon": "⚙️",
+"title": "Động lực học",
+"en": "Dynamics",
+"desc": "Tổng hợp lực, ba định luật Newton, các lực cơ học, moment lực và cân bằng vật rắn.",
+"lessons": [
+{
+"id": "103.1",
+"title": "Tổng hợp và phân tích lực. Cân bằng lực",
+"sim": null,
+"phet": [
+[
+"Cộng vectơ · Vector Addition",
+"vector-addition",
+"Chọn “Equations” hoặc “Explore 2D”; kéo hai vectơ, bật “Sum” và thay đổi góc giữa chúng."
+],
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Thẻ “Net Force”: xếp người kéo hai phía, quan sát hợp lực và chuyển động của xe."
+]
+],
+"en": {
+"title": "Adding and resolving forces",
+"sum": "Forces are vectors. The resultant of two concurrent forces is the diagonal of the parallelogram: F² = F1² + F2² + 2F1F2 cos α, and |F1 − F2| ≤ F ≤ F1 + F2. Balanced forces have zero resultant, so the object stays at rest or moves uniformly. A force can be resolved into perpendicular components Fx = F cos α and Fy = F sin α; on a slope the weight has components P sin α along it and P cos α into it.",
+"vocab": [
+[
+"lực",
+"force"
+],
+[
+"tổng hợp lực",
+"addition of forces"
+],
+[
+"hợp lực",
+"resultant / net force"
+],
+[
+"lực thành phần",
+"component"
+],
+[
+"lực đồng quy",
+"concurrent forces"
+],
+[
+"quy tắc hình bình hành",
+"parallelogram rule"
+],
+[
+"cùng phương, cùng chiều",
+"same line, same direction"
+],
+[
+"ngược chiều",
+"opposite directions"
+],
+[
+"lực cân bằng",
+"balanced forces"
+],
+[
+"lực không cân bằng",
+"unbalanced forces"
+],
+[
+"trạng thái cân bằng",
+"equilibrium"
+],
+[
+"phân tích lực",
+"resolving a force"
+],
+[
+"mặt phẳng nghiêng",
+"inclined plane"
+],
+[
+"phản lực (pháp tuyến)",
+"normal force"
+]
+]
+},
+"goal": "Tổng hợp lực đồng quy bằng quy tắc hình bình hành; lực cân bằng; phân tích lực thành hai thành phần vuông góc.",
+"html": "<div class=\"prose\">\n<h3>1. Tổng hợp lực</h3><p>Hợp lực <b>F⃗ = F⃗<sub>1</sub> + F⃗<sub>2</sub></b> là đường chéo hình bình hành. F² = F<sub>1</sub>² + F<sub>2</sub>² + 2F<sub>1</sub>F<sub>2</sub>cos α; &nbsp; |F<sub>1</sub> − F<sub>2</sub>| ≤ F ≤ F<sub>1</sub> + F<sub>2</sub>.</p>\n<h3>2. Cân bằng lực</h3><p>Hợp lực bằng 0: vật đứng yên hoặc chuyển động thẳng đều. Hợp lực khác 0: vận tốc của vật thay đổi.</p>\n<h3>3. Phân tích lực</h3><p>F<sub>x</sub> = F cos α, F<sub>y</sub> = F sin α. Trên mặt phẳng nghiêng: P<sub>1</sub> = P sin α, P<sub>2</sub> = P cos α.</p>\n<h3>4. Ví dụ</h3><p>Hai tàu lai kéo 8 000 N mỗi tàu, góc 30°: F ≈ 15 455 N.</p></div>",
+"ex": [
+{
+"q": "Hai lực đồng quy có độ lớn 6 N và 8 N. Tìm góc giữa hai lực khi hợp lực bằng: a) 14 N; b) 2 N; c) 10 N.",
+"en": [
+"Forces of 6 N and 8 N: find the angle when the resultant is 14 N, 2 N, 10 N.",
+"",
+""
+],
+"sol": "<p>a) 14 = 6 + 8: hai lực cùng chiều, α = 0°.</p><p>b) 2 = 8 − 6: hai lực ngược chiều, α = 180°.</p><p>c) 10² = 6² + 8² nên hai lực vuông góc, α = 90°.</p><p><b>Đáp số:</b> α = 0°; 180°; 90°</p>",
+"hint": "Cùng phương: cùng chiều thì cộng, ngược chiều thì trừ độ lớn."
+},
+{
+"q": "Hai tàu lai dắt kéo một tàu chở hàng, mỗi lực kéo 8 000 N, hai dây cáp hợp với nhau góc 30°. a) Tính hợp lực. b) Nếu góc giữa hai dây là 90° thì hợp lực bằng bao nhiêu?",
+"en": [
+"Two tugboats pull with 8 000 N each at 30°. Find the resultant; repeat for 90°.",
+"",
+""
+],
+"sol": "<p>Hai lực bằng nhau: đường chéo là phân giác, F = 2.F₁.cos(α/2).</p><p>a)  F=2×8000×cos 15°≈15455 N</p><p>b)  F=8000×√<span class=\"ov\">2</span>≈11314 N</p><p>Góc giữa hai dây càng nhỏ thì hợp lực càng lớn.</p><p><b>Đáp số:</b> a) ≈ 15 455 N;  b) ≈ 11 314 N</p>",
+"hint": "Hai lực vuông góc: dùng định lí Pythagore."
+},
+{
+"q": "Một ô tô chịu lực kéo 400 N hướng về phía trước và lực cản 300 N hướng về phía sau. Các lực có cân bằng không? Xác định hợp lực.",
+"en": [
+"A car: 400 N forward, 300 N backward. Balanced? Find the net force.",
+"",
+""
+],
+"sol": "<p>Hai lực cùng phương, ngược chiều, độ lớn khác nhau nên không cân bằng.</p><p>F=400−300=100 N</p><p>Hợp lực hướng về phía trước.</p><p><b>Đáp số:</b> F = 100 N, hướng về phía trước</p>",
+"hint": "Vẽ hình bình hành rồi dùng công thức có cos α."
+},
+{
+"q": "Hai lực đồng quy cùng độ lớn 10 N. Tính hợp lực khi góc giữa chúng là 60° và 120°.",
+"en": [
+"Two 10 N forces: find the resultant for 60° and 120°.",
+"",
+""
+],
+"sol": "<p>F=2×10×cos 30°≈17,3 N</p><p>F=2×10×cos 60°=10 N</p><p>Khi α = 120°, hợp lực bằng độ lớn mỗi lực thành phần.</p><p><b>Đáp số:</b> α = 60°: ≈ 17,3 N;  α = 120°: 10 N</p>",
+"hint": "Ghép hai lực kéo của hai tàu trước, chú ý góc giữa chúng."
+},
+{
+"q": "Hai công nhân kéo một chiếc thuyền bằng hai lực 40,0 N (hợp với trục Ox góc 45°) và 30,0 N (hợp với Ox góc 37° về phía bên kia). Tìm hợp lực (theo Giancoli, Example 4-9).",
+"en": [
+"Two ropes pull a boat: 40.0 N at 45° and 30.0 N at 37° on the other side. Find the net force.",
+"",
+""
+],
+"sol": "<p>F<sub>x</sub>=40 cos 45°+30 cos 37°≈52,2 N</p><p>F<sub>y</sub>=40 sin 45°−30 sin 37°≈10,2 N</p><p>F=√<span class=\"ov\">52,2<sup>2</sup>+10,2<sup>2</sup></span>≈53,2 N</p><p>tan θ=<span class=\"fr\"><span>10,2</span><span>52,2</span></span>  ⇒  θ ≈ 11°</p><p><b>Đáp số:</b> F ≈ 53 N, lệch 11° so với Ox về phía lực 40 N</p>",
+"hint": "Muốn cân bằng thì lực thứ ba ngược với hợp lực của hai lực kia."
+},
+{
+"q": "Vật trọng lượng 50 N đặt trên mặt phẳng nghiêng góc 30°. Phân tích trọng lực thành hai thành phần song song và vuông góc với mặt nghiêng.",
+"en": [
+"A 50 N weight on a 30° slope: find the parallel and perpendicular components.",
+"",
+""
+],
+"sol": "<p>P<sub>1</sub>=50×sin 30°=25 N</p><p>P<sub>2</sub>=50×cos 30°≈43,3 N</p><p>Kiểm tra: 25² + 43,3² ≈ 50².</p><p><b>Đáp số:</b> P₁ = 25 N;  P₂ ≈ 43,3 N</p>",
+"hint": "Phân tích lực theo phương ngang và phương thẳng đứng."
+},
+{
+"q": "Vật trọng lượng 20 N được giữ yên trên mặt phẳng nghiêng nhẵn góc 30° nhờ một lò xo đặt dọc theo mặt nghiêng. Tính lực đàn hồi của lò xo và phản lực của mặt nghiêng.",
+"en": [
+"A 20 N block is held by a spring on a smooth 30° slope. Find the spring force and the normal force.",
+"",
+""
+],
+"sol": "<p>Vật cân bằng: F⃗_đh + N⃗ + P⃗ = 0.</p><p>F<sub>đh</sub>=P sin 30°=10 N</p><p>N=P cos 30°≈17,3 N</p><p><b>Đáp số:</b> F<sub>đh</sub> = 10 N;  N ≈ 17,3 N</p>",
+"hint": "Phân tích trọng lực theo phương song song và vuông góc mặt nghiêng."
+}
+],
+"quiz": [
+{
+"q": "Hai lực cùng phương, cùng chiều 3 N và 5 N có hợp lực",
+"o": [
+"2 N",
+"4 N",
+"15 N",
+"8 N"
+],
+"a": 3,
+"e": "3 + 5.",
+"en": [
+"3 N and 5 N in the same direction:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai lực 5 N và 12 N. Giá trị nào KHÔNG thể là độ lớn của hợp lực?",
+"o": [
+"7 N",
+"13 N",
+"17 N",
+"18 N"
+],
+"a": 3,
+"e": "7 ≤ F ≤ 17.",
+"en": [
+"5 N and 12 N: which cannot be the resultant?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai lực cùng độ lớn 10 N hợp nhau góc 120°. Hợp lực có độ lớn",
+"o": [
+"20 N",
+"10 N",
+"17,3 N",
+"5 N"
+],
+"a": 1,
+"e": "2 × 10 × cos 60°.",
+"en": [
+"Two 10 N forces at 120°:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực F = 20 N hợp với trục Ox góc 30°. Thành phần Fₓ bằng",
+"o": [
+"10 N",
+"17,3 N",
+"20 N",
+"34,6 N"
+],
+"a": 1,
+"e": "20 cos 30°.",
+"en": [
+"F = 20 N at 30° to Ox: Fx =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật trọng lượng P trên mặt phẳng nghiêng góc α. Thành phần song song với mặt nghiêng là",
+"o": [
+"P cos α",
+"P tan α",
+"P / sin α",
+"P sin α"
+],
+"a": 3,
+"e": "P₁ = P sin α.",
+"en": [
+"Component of weight along the slope:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.2",
+"title": "Định luật 1 Newton",
+"sim": null,
+"phet": [
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Thẻ “Motion”: đẩy vật rồi bỏ tay, chỉnh ma sát bằng 0 và quan sát vận tốc."
+]
+],
+"en": {
+"title": "Newton’s first law",
+"sum": "Newton’s first law: if the net force on an object is zero, an object at rest stays at rest and a moving object keeps moving in a straight line at constant velocity. Galileo showed that force is not needed to maintain motion; friction is what stops a sliding object. Inertia is the tendency to resist a change in velocity, which explains why passengers lurch forward when a car brakes.",
+"vocab": [
+[
+"quán tính",
+"inertia"
+],
+[
+"định luật 1 Newton",
+"Newton’s first law"
+],
+[
+"định luật quán tính",
+"law of inertia"
+],
+[
+"đứng yên",
+"at rest"
+],
+[
+"chuyển động thẳng đều",
+"uniform straight-line motion"
+],
+[
+"hợp lực bằng 0",
+"zero net force"
+],
+[
+"lực ma sát",
+"friction"
+],
+[
+"duy trì chuyển động",
+"keep moving"
+],
+[
+"máng nghiêng",
+"inclined track"
+],
+[
+"hệ quy chiếu quán tính",
+"inertial reference frame"
+],
+[
+"phanh gấp",
+"brake suddenly"
+],
+[
+"dây an toàn",
+"seat belt"
+],
+[
+"chúi về phía trước",
+"lurch forward"
+],
+[
+"ngả về phía sau",
+"fall backwards"
+]
+]
+},
+"goal": "Định luật 1 Newton; quán tính và các ứng dụng, an toàn giao thông.",
+"html": "<div class=\"prose\">\n<h3>1. Lực và chuyển động</h3><p>Galilei: nếu không có ma sát, vật trên mặt ngang sẽ chuyển động mãi. <b>Lực không duy trì chuyển động</b>, lực làm thay đổi vận tốc.</p>\n<h3>2. Định luật 1 Newton</h3><p>Hợp lực bằng 0 thì vật đứng yên tiếp tục đứng yên, đang chuyển động tiếp tục chuyển động thẳng đều.</p>\n<h3>3. Quán tính</h3><p>Tính chất bảo toàn trạng thái đứng yên hay chuyển động. Ứng dụng: dây an toàn, tra búa, giữ khoảng cách khi lái xe.</p></div>",
+"ex": [
+{
+"q": "Một người đẩy quyển sách trượt đều trên mặt bàn ngang bằng lực 2,0 N theo phương ngang. Tính lực ma sát tác dụng lên sách.",
+"en": [
+"A book is pushed at constant velocity with a 2.0 N force. Find the friction force.",
+"",
+""
+],
+"sol": "<p>Sách chuyển động thẳng đều nên hợp lực bằng 0.</p><p>F<sub>ms</sub>=F=2,0 N</p><p>Lực ma sát ngược chiều chuyển động.</p><p><b>Đáp số:</b> F<sub>ms</sub> = 2,0 N, ngược chiều chuyển động</p>",
+"hint": "Xét xem khi không còn lực cản thì viên bi có cần dừng lại không."
+},
+{
+"q": "Một người nhảy dù cùng thiết bị có trọng lượng 800 N đang rơi thẳng đều. Tính lực cản của không khí.",
+"en": [
+"A parachutist of total weight 800 N falls at constant velocity. Find the air resistance.",
+"",
+""
+],
+"sol": "<p>Rơi thẳng đều: trọng lực và lực cản cân bằng.</p><p>F<sub>c</sub>=P=800 N</p><p>Lực cản hướng thẳng đứng lên trên.</p><p><b>Đáp số:</b> F<sub>c</sub> = 800 N, hướng lên</p>",
+"hint": "Liệt kê các lực tác dụng lên vật và kiểm tra chúng có cân bằng không."
+},
+{
+"q": "Một thùng hàng được hai người đẩy cùng chiều, mỗi người 120 N, và trượt thẳng đều trên sàn. Tính lực ma sát.",
+"en": [
+"Two people push a crate in the same direction with 120 N each; it moves at constant velocity. Find the friction.",
+"",
+""
+],
+"sol": "<p>Hợp lực bằng 0 theo phương ngang.</p><p>F<sub>ms</sub>=120+120=240 N</p><p><b>Đáp số:</b> F<sub>ms</sub> = 240 N</p>",
+"hint": "Thân người có xu hướng giữ vận tốc cũ."
+},
+{
+"q": "Một đèn có trọng lượng 30 N treo vào trần bằng một sợi dây và đứng yên. Tính lực căng của dây.",
+"en": [
+"A 30 N lamp hangs at rest from a cord. Find the tension.",
+"",
+""
+],
+"sol": "<p>Đèn đứng yên: T⃗ + P⃗ = 0.</p><p>T=P=30 N</p><p>Lực căng hướng thẳng đứng lên.</p><p><b>Đáp số:</b> T = 30 N</p>",
+"hint": "Cán dừng đột ngột, đầu búa thì sao?"
+},
+{
+"q": "Một ô tô đang chạy thẳng đều với tốc độ 54 km/h. Lực kéo của động cơ là 900 N. Tính lực cản tổng cộng và quãng đường xe đi trong 2 phút.",
+"en": [
+"A car moves uniformly at 54 km/h with a 900 N driving force. Find the total resistance and the distance in 2 minutes.",
+"",
+""
+],
+"sol": "<p>Chuyển động thẳng đều nên lực cản cân bằng lực kéo.</p><p>F<sub>c</sub>=900 N</p><p>54 km/h = 15 m/s;  t = 120 s.</p><p>s=15×120=1800 m</p><p><b>Đáp số:</b> F<sub>c</sub> = 900 N;  s = 1 800 m</p>",
+"hint": "Khi rút nhanh, lực ma sát tác dụng trong thời gian rất ngắn."
+},
+{
+"q": "Giải thích: Vì sao khi xe buýt đột ngột phanh, các ba lô đặt trên sàn trượt về phía trước? Lực nào đã đẩy chúng?",
+"en": [
+"When a bus brakes suddenly, backpacks on the floor slide forward. What force pushes them?",
+"",
+""
+],
+"sol": "<p>Không có lực nào đẩy ba lô về phía trước.</p><p>Sàn xe chậm lại, còn ba lô theo quán tính vẫn giữ vận tốc cũ nên trượt tới trước so với xe.</p><p>Lực ma sát với sàn (hướng về sau) sau đó làm chúng chậm lại.</p><p><b>Đáp số:</b> Do quán tính, không do lực đẩy nào</p>",
+"hint": "Vật chuyển động thẳng đều thì hợp lực bằng bao nhiêu?"
+}
+],
+"quiz": [
+{
+"q": "Theo định luật 1 Newton, một vật chịu các lực có hợp lực bằng 0 thì",
+"o": [
+"chuyển động chậm dần rồi dừng",
+"đứng yên hoặc chuyển động thẳng đều",
+"chuyển động nhanh dần đều",
+"luôn luôn đứng yên"
+],
+"a": 1,
+"e": "Định luật 1.",
+"en": [
+"With zero net force an object",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một quyển sách trượt trên bàn rồi dừng lại là do",
+"o": [
+"không còn lực đẩy",
+"quán tính",
+"trọng lực",
+"lực ma sát"
+],
+"a": 3,
+"e": "Ma sát cản chuyển động.",
+"en": [
+"A sliding book stops because of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi xe đang chạy bỗng phanh gấp, hành khách",
+"o": [
+"ngả về phía sau",
+"chúi về phía trước",
+"nghiêng sang trái",
+"không bị ảnh hưởng"
+],
+"a": 1,
+"e": "Quán tính.",
+"en": [
+"When a car brakes suddenly, passengers",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một vật đang chuyển động với vận tốc 5 m/s thì các lực tác dụng lên nó mất đi. Vật sẽ",
+"o": [
+"dừng ngay",
+"chậm dần rồi dừng",
+"đổi hướng",
+"tiếp tục chuyển động thẳng đều với 5 m/s"
+],
+"a": 3,
+"e": "Định luật 1.",
+"en": [
+"All forces vanish while v = 5 m/s. The object",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đẩy hộp trượt đều trên sàn bằng lực ngang 50 N. Lực ma sát có độ lớn",
+"o": [
+"lớn hơn 50 N",
+"nhỏ hơn 50 N",
+"50 N",
+"0 N"
+],
+"a": 2,
+"e": "Hợp lực bằng 0.",
+"en": [
+"A box pushed at constant velocity with 50 N: friction is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.3",
+"title": "Định luật 2 Newton",
+"sim": null,
+"phet": [
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Thẻ “Acceleration”: đổi lực đẩy, khối lượng và đọc gia tốc."
+]
+],
+"en": {
+"title": "Newton’s second law",
+"sum": "Newton’s second law: the acceleration of an object has the direction of the net force, is proportional to it and inversely proportional to the mass, a = F/m. Mass measures inertia. One newton is the force that gives 1 kg an acceleration of 1 m/s². Experiments with a glider show that a–F and a–1/m graphs are straight lines through the origin.",
+"vocab": [
+[
+"định luật 2 Newton",
+"Newton’s second law"
+],
+[
+"gia tốc",
+"acceleration"
+],
+[
+"khối lượng",
+"mass"
+],
+[
+"hợp lực",
+"net force"
+],
+[
+"tỉ lệ thuận",
+"directly proportional"
+],
+[
+"tỉ lệ nghịch",
+"inversely proportional"
+],
+[
+"niutơn",
+"newton (N)"
+],
+[
+"mức quán tính",
+"measure of inertia"
+],
+[
+"xe trượt",
+"glider"
+],
+[
+"đệm không khí",
+"air track"
+],
+[
+"cổng quang điện",
+"light gate"
+],
+[
+"tấm chắn sáng",
+"light card"
+],
+[
+"quả nặng",
+"hanging mass"
+],
+[
+"đường thẳng qua gốc",
+"straight line through origin"
+]
+]
+},
+"goal": "a = F/m; khối lượng và mức quán tính; đơn vị niutơn; thí nghiệm kiểm chứng.",
+"html": "<div class=\"prose\">\n<h3>1. Định luật 2</h3><p><b>a⃗ = F⃗/m</b> (F⃗ là hợp lực). 1 N = 1 kg.m/s².</p>\n<h3>2. Khối lượng</h3><p>Đặc trưng cho mức quán tính: cùng một lực, khối lượng lớn thì gia tốc nhỏ.</p>\n<h3>3. Thí nghiệm</h3><p>a tỉ lệ thuận F (m không đổi); a tỉ lệ nghịch m (F không đổi).</p>\n<h3>4. Ví dụ</h3><p>Bóng 0,50 kg đá bằng 250 N trong 0,020 s: a = 500 m/s², v = 10 m/s.</p></div>",
+"ex": [
+{
+"q": "Một quả bóng khối lượng 0,50 kg đang nằm yên. Cầu thủ đá bằng lực 250 N, thời gian chân tác dụng vào bóng là 0,020 s. Tính tốc độ bóng bay đi.",
+"en": [
+"A 0.50 kg ball at rest is kicked with 250 N for 0.020 s. Find its speed.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>F</span><span>m</span></span>=<span class=\"fr\"><span>250</span><span>0,50</span></span>=500 m/s²</p><p>v=a.Δt=500×0,020=10 m/s</p><p><b>Đáp số:</b> v = 10 m/s</p>",
+"hint": "Dùng a = F/m."
+},
+{
+"q": "Dưới tác dụng của hợp lực 20 N, một chiếc xe có gia tốc 0,4 m/s². Dưới tác dụng của hợp lực 50 N, xe có gia tốc bao nhiêu?",
+"en": [
+"A net force of 20 N gives 0.4 m/s². What acceleration does 50 N give?",
+"",
+""
+],
+"sol": "<p>m=<span class=\"fr\"><span>20</span><span>0,4</span></span>=50 kg</p><p>a=<span class=\"fr\"><span>50</span><span>50</span></span>=1,0 m/s²</p><p>Cách khác: a tỉ lệ với F nên a = 0,4 × 50 : 20.</p><p><b>Đáp số:</b> a = 1,0 m/s²</p>",
+"hint": "Tìm gia tốc bằng công thức động học trước, rồi F = ma."
+},
+{
+"q": "Ước tính hợp lực cần thiết để một ô tô 1 000 kg có gia tốc ½g ≈ 5 m/s² và để quả táo 200 g có cùng gia tốc (theo Giancoli, Example 4-2).",
+"en": [
+"Estimate the net force to give a 1000 kg car and a 200 g apple an acceleration of 5 m/s².",
+"",
+""
+],
+"sol": "<p>F<sub>1</sub>=1000×5=5000 N</p><p>F<sub>2</sub>=0,2×5=1 N</p><p>Khối lượng ô tô lớn gấp 5 000 lần nên cần lực lớn gấp 5 000 lần.</p><p><b>Đáp số:</b> Ô tô: 5 000 N;  quả táo: 1 N</p>",
+"hint": "So sánh gia tốc khi lực như nhau mà khối lượng khác nhau."
+},
+{
+"q": "Ô tô 1 500 kg đang chạy 100 km/h thì hãm phanh, dừng lại sau 55 m. Tính độ lớn hợp lực hãm (theo Giancoli, Example 4-3).",
+"en": [
+"A 1500 kg car at 100 km/h stops in 55 m. Find the net braking force.",
+"",
+""
+],
+"sol": "<p>100 km/h ≈ 27,8 m/s.</p><p>a=<span class=\"fr\"><span>0−27,8<sup>2</sup></span><span>2×55</span></span>≈−7,0 m/s²</p><p>F=1500×7,0≈1,05·10<sup>4</sup> N</p><p>Lực hãm ngược chiều chuyển động.</p><p><b>Đáp số:</b> F ≈ 1,1·10⁴ N</p>",
+"hint": "Hợp lực bằng lực kéo trừ lực cản."
+},
+{
+"q": "Một thùng 20 kg trên sàn ngang được kéo bằng lực ngang 70 N, lực ma sát 30 N. Tính gia tốc và quãng đường thùng đi được trong 3,0 s đầu (xuất phát từ nghỉ).",
+"en": [
+"A 20 kg crate: 70 N pull, 30 N friction. Find a and the distance in the first 3.0 s from rest.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>70−30</span><span>20</span></span>=2,0 m/s²</p><p>d=<span class=\"fr\"><span>2,0×3,0<sup>2</sup></span><span>2</span></span>=9,0 m</p><p><b>Đáp số:</b> a = 2,0 m/s²;  d = 9,0 m</p>",
+"hint": "Tính a từ định luật 2 rồi dùng công thức động học."
+},
+{
+"q": "Trong thí nghiệm Hình 15.2, hệ có M + m = 0,5 kg và lực kéo F = 1 N. Tính gia tốc lí thuyết và thời gian xe đi 0,5 m từ nghỉ. So sánh với số đo t = 0,71 s.",
+"en": [
+"Experiment: total mass 0.5 kg, F = 1 N. Find theoretical a and the time for 0.5 m.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>1</span><span>0,5</span></span>=2,0 m/s²</p><p>t=√<span class=\"ov\">2×<span class=\"fr\"><span>0,5</span><span>2,0</span></span></span>≈0,71 s</p><p>Số đo 0,71 s (a = 1,99 m/s²) phù hợp rất tốt với lí thuyết.</p><p><b>Đáp số:</b> a = 2,0 m/s²;  t ≈ 0,71 s</p>",
+"hint": "Gia tốc a = Δv/Δt, sau đó F = ma."
+}
+],
+"quiz": [
+{
+"q": "Biểu thức đúng của định luật 2 Newton là",
+"o": [
+"F⃗ = m.a",
+"F⃗ = −m.a⃗",
+"F⃗ = m.a⃗",
+"−F⃗ = m.a⃗"
+],
+"a": 2,
+"e": "Vectơ lực cùng hướng vectơ gia tốc.",
+"en": [
+"The correct form of the second law is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hợp lực tác dụng lên vật không đổi, khối lượng tăng gấp đôi thì gia tốc",
+"o": [
+"tăng gấp đôi",
+"không đổi",
+"giảm một nửa",
+"giảm bốn lần"
+],
+"a": 2,
+"e": "a tỉ lệ nghịch m.",
+"en": [
+"Same force, double the mass: the acceleration",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hợp lực 12 N tác dụng lên vật 4 kg. Gia tốc của vật là",
+"o": [
+"48 m/s²",
+"3 m/s²",
+"8 m/s²",
+"0,33 m/s²"
+],
+"a": 1,
+"e": "12/4.",
+"en": [
+"12 N on 4 kg gives a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Từ đồ thị F – a là đường thẳng qua gốc, hệ số góc của đồ thị cho biết",
+"o": [
+"vận tốc",
+"khối lượng",
+"quãng đường",
+"thời gian"
+],
+"a": 1,
+"e": "F = m.a.",
+"en": [
+"The gradient of an F–a graph gives",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một vật 5 kg chịu hai lực cùng phương ngược chiều 30 N và 10 N. Gia tốc là",
+"o": [
+"8 m/s²",
+"2 m/s²",
+"6 m/s²",
+"4 m/s²"
+],
+"a": 3,
+"e": "(30 − 10)/5.",
+"en": [
+"5 kg with 30 N and 10 N opposite: a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.4",
+"title": "Định luật 3 Newton",
+"sim": null,
+"phet": [
+[
+"Va chạm · Collision Lab",
+"collision-lab",
+"Cho hai quả cầu va chạm, bật hiển thị vận tốc và so sánh sự thay đổi vận tốc của hai quả có khối lượng khác nhau."
+]
+],
+"en": {
+"title": "Newton’s third law",
+"sum": "Newton’s third law: when body A exerts a force on body B, B simultaneously exerts an equal and opposite force on A. The two forces are of the same type, act along the same line and on different bodies, so they never cancel each other. This explains walking, driving, swimming and rocket propulsion.",
+"vocab": [
+[
+"định luật 3 Newton",
+"Newton’s third law"
+],
+[
+"lực tác dụng",
+"action force"
+],
+[
+"phản lực",
+"reaction force"
+],
+[
+"cặp lực – phản lực",
+"action–reaction pair"
+],
+[
+"tương tác",
+"interaction"
+],
+[
+"lực trực đối",
+"equal and opposite forces"
+],
+[
+"điểm đặt",
+"point of application"
+],
+[
+"đồng thời",
+"simultaneously"
+],
+[
+"cùng loại",
+"of the same type"
+],
+[
+"lực kế",
+"newtonmeter"
+],
+[
+"mặt đường đẩy",
+"push from the road"
+],
+[
+"tên lửa",
+"rocket"
+],
+[
+"nam châm",
+"magnet"
+],
+[
+"khử nhau",
+"cancel out"
+]
+]
+},
+"goal": "Hai lực trực đối; đặc điểm lực – phản lực; phân biệt với lực cân bằng.",
+"html": "<div class=\"prose\">\n<h3>1. Định luật 3</h3><p><b>F⃗<sub>AB</sub> = −F⃗<sub>BA</sub></b>: hai lực trực đối, đặt vào hai vật khác nhau.</p>\n<h3>2. Đặc điểm</h3><p>Xuất hiện đồng thời, cùng loại, cùng độ lớn, không cân bằng nhau.</p>\n<h3>3. Ứng dụng</h3><p>Đi bộ, ô tô, bơi, tên lửa đều nhờ phản lực.</p></div>",
+"ex": [
+{
+"q": "Hai lực kế móc vào nhau. Kéo lực kế A chỉ 5 N. a) Lực kế B chỉ bao nhiêu? b) Nếu cả hai cùng kéo mạnh lên 12 N thì sao?",
+"en": [
+"Two hooked spring balances: A reads 5 N. What does B read?",
+"",
+""
+],
+"sol": "<p>Lực A kéo B và lực B kéo A là cặp lực – phản lực.</p><p>a) B chỉ 5 N.</p><p>b) Cả hai đều chỉ 12 N.</p><p><b>Đáp số:</b> Hai số chỉ luôn bằng nhau</p>",
+"hint": "Hai lực của cặp lực – phản lực đặt vào hai vật khác nhau."
+},
+{
+"q": "Một xe lăn khối lượng 0,20 kg và một xe khối lượng 0,40 kg đặt sát nhau, giữa có lò xo bị nén. Khi đốt dây, xe thứ nhất thu gia tốc 6,0 m/s². Tính gia tốc xe thứ hai.",
+"en": [
+"Two trolleys 0.20 kg and 0.40 kg are pushed apart; the first has 6.0 m/s². Find the second.",
+"",
+""
+],
+"sol": "<p>Hai lực lò xo tác dụng lên hai xe cùng độ lớn (định luật 3).</p><p>F=0,20×6,0=1,2 N</p><p>a<sub>2</sub>=<span class=\"fr\"><span>1,2</span><span>0,40</span></span>=3,0 m/s²</p><p>Hai gia tốc ngược chiều.</p><p><b>Đáp số:</b> a₂ = 3,0 m/s², ngược chiều xe thứ nhất</p>",
+"hint": "Xác định hai vật đang tương tác trong mỗi trường hợp."
+},
+{
+"q": "Một người 60 kg đứng trên sân băng đẩy vào tường bằng lực 90 N. Tính lực tường tác dụng lên người và gia tốc của người (bỏ qua ma sát).",
+"en": [
+"A 60 kg skater pushes the wall with 90 N. Find the force on the skater and the acceleration.",
+"",
+""
+],
+"sol": "<p>Theo định luật 3, tường đẩy người 90 N, ngược chiều lực người đẩy.</p><p>a=<span class=\"fr\"><span>90</span><span>60</span></span>=1,5 m/s²</p><p><b>Đáp số:</b> F = 90 N;  a = 1,5 m/s²</p>",
+"hint": "Lực hai người tác dụng lên nhau bằng nhau; so sánh a = F/m."
+},
+{
+"q": "Một quả bóng 0,40 kg đập vào tường và bị tường tác dụng một lực 80 N. Lực bóng tác dụng lên tường bằng bao nhiêu? Gia tốc của bóng?",
+"en": [
+"A wall pushes a 0.40 kg ball with 80 N. Find the force on the wall and the ball’s acceleration.",
+"",
+""
+],
+"sol": "<p>Bóng tác dụng lên tường 80 N (phản lực).</p><p>a=<span class=\"fr\"><span>80</span><span>0,40</span></span>=200 m/s²</p><p>Tường rất lớn và gắn với nhà nên gần như không chuyển động.</p><p><b>Đáp số:</b> 80 N;  a = 200 m/s²</p>",
+"hint": "Phản lực có cùng độ lớn, ngược chiều; dùng a = F/m cho từng vật."
+},
+{
+"q": "Một ô tô tải va chạm với một ô tô con đi ngược chiều. So sánh lực hai xe tác dụng lên nhau và giải thích vì sao ô tô con thường bị hư hại nặng hơn.",
+"en": [
+"A truck collides with a small car. Compare the forces; why is the small car damaged more?",
+"",
+""
+],
+"sol": "<p>Hai lực có độ lớn bằng nhau (định luật 3).</p><p>Ô tô con khối lượng nhỏ nên gia tốc (độ thay đổi vận tốc) lớn hơn nhiều.</p><p>Khung vỏ xe con cũng thường kém cứng vững hơn.</p><p><b>Đáp số:</b> Lực bằng nhau; xe con có gia tốc lớn hơn</p>",
+"hint": "Xét riêng các lực tác dụng lên quyển sách."
+},
+{
+"q": "Một con ngựa kéo xe. “Lực ngựa kéo xe bằng lực xe kéo ngựa, vậy sao xe vẫn chuyển động?” Hãy giải thích.",
+"en": [
+"The horse–cart paradox: why does the cart move if the forces are equal?",
+"",
+""
+],
+"sol": "<p>Hai lực đó đặt vào hai vật khác nhau nên không khử nhau.</p><p>Xe chuyển động vì lực ngựa kéo lớn hơn lực ma sát cản xe.</p><p>Ngựa tiến được vì đất đẩy chân ngựa (ngựa đạp đất) mạnh hơn lực xe kéo lại.</p><p><b>Đáp số:</b> Xét từng vật: cần xét mọi lực đặt vào vật đó</p>",
+"hint": "Lực làm xe chuyển động là lực mặt đường tác dụng lên bánh xe."
+}
+],
+"quiz": [
+{
+"q": "Theo định luật 3 Newton, lực và phản lực",
+"o": [
+"đặt vào cùng một vật",
+"đặt vào hai vật khác nhau, cùng độ lớn, ngược chiều",
+"cùng chiều",
+"có độ lớn khác nhau"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"By the third law, action and reaction forces",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Điều nào KHÔNG phải đặc điểm của cặp lực – phản lực?",
+"o": [
+"Cân bằng nhau",
+"Xuất hiện đồng thời",
+"Cùng loại",
+"Cùng độ lớn"
+],
+"a": 0,
+"e": "Đặt vào hai vật nên không cân bằng.",
+"en": [
+"Which is NOT a feature of the pair?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quả táo nặng 1 N đang rơi. Phản lực của trọng lực đặt vào",
+"o": [
+"quả táo",
+"mặt bàn",
+"không khí",
+"Trái Đất"
+],
+"a": 3,
+"e": "Quả táo hút Trái Đất.",
+"en": [
+"A 1 N apple falls. The reaction to its weight acts on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xe tải và xe con va chạm. Lực xe tải tác dụng lên xe con so với lực xe con tác dụng lên xe tải",
+"o": [
+"lớn hơn",
+"nhỏ hơn",
+"bằng nhau",
+"tùy xe nào nhanh hơn"
+],
+"a": 2,
+"e": "Định luật 3.",
+"en": [
+"Truck vs car forces in a collision:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một lực kế bị kéo hai đầu bởi hai lực 20 N ngược chiều. Số chỉ của lực kế là",
+"o": [
+"0 N",
+"40 N",
+"10 N",
+"20 N"
+],
+"a": 3,
+"e": "Lực kế chỉ độ lớn lực tại một đầu.",
+"en": [
+"A newtonmeter pulled by 20 N at both ends reads",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.5",
+"title": "Trọng lực và lực căng",
+"sim": null,
+"phet": [
+[
+"Lò xo và khối lượng · Masses and Springs: Basics",
+"masses-and-springs-basics",
+"Treo vật vào lò xo, đổi hành tinh (g) và quan sát độ dãn: trọng lượng thay đổi, khối lượng không đổi."
+],
+[
+"Lực hấp dẫn · Gravity Force Lab: Basics",
+"gravity-force-lab-basics",
+"Đổi khối lượng và khoảng cách hai quả cầu; đọc độ lớn lực hút."
+]
+],
+"en": {
+"title": "Weight and tension",
+"sum": "Weight is the gravitational force of the Earth on an object, W = mg, acting vertically downwards through the centre of gravity. Mass is constant but weight varies with g. Tension acts along a string and pulls the object towards the string; a light string over a light pulley has the same tension everywhere.",
+"vocab": [
+[
+"trọng lực",
+"weight (gravitational force)"
+],
+[
+"trọng lượng",
+"weight (its size)"
+],
+[
+"khối lượng",
+"mass"
+],
+[
+"gia tốc rơi tự do",
+"acceleration of free fall"
+],
+[
+"trọng tâm",
+"centre of gravity"
+],
+[
+"phương thẳng đứng",
+"vertical"
+],
+[
+"lực kế",
+"newtonmeter"
+],
+[
+"cân lò xo",
+"spring scale"
+],
+[
+"lực căng",
+"tension"
+],
+[
+"sợi dây",
+"string / cord"
+],
+[
+"ròng rọc",
+"pulley"
+],
+[
+"giới hạn chịu lực",
+"breaking strength"
+],
+[
+"đồng chất",
+"uniform"
+],
+[
+"thang máy",
+"lift / elevator"
+]
+]
+},
+"goal": "P = mg, trọng tâm; lực căng dây; bài toán vật treo, thang máy.",
+"html": "<div class=\"prose\">\n<h3>1. Trọng lực</h3><p><b>P⃗ = m.g⃗</b>; phương thẳng đứng, chiều xuống, đặt tại trọng tâm. Khối lượng không đổi, trọng lượng đổi theo g.</p>\n<h3>2. Lực căng</h3><p>Dọc theo dây, hướng từ vật vào dây. Dây, ròng rọc nhẹ: lực căng như nhau.</p>\n<h3>3. Ví dụ</h3><p>Đèn 500 g: T = 4,9 N. Kéo lên nhanh dần: T = m(g + a).</p></div>",
+"ex": [
+{
+"q": "Một bóng đèn khối lượng 500 g treo đứng yên vào trần bằng một sợi dây. a) Biểu diễn các lực. b) Tính lực căng. c) Dây chịu được tối đa 5,5 N thì có đứt không? (g = 9,8 m/s²)",
+"en": [
+"A 500 g lamp hangs from a string. Draw the forces, find the tension; will a 5.5 N string break?",
+"",
+""
+],
+"sol": "<p>Đèn đứng yên: T⃗ + P⃗ = 0.</p><p>T=P=m g=0,5×9,8=4,9 N</p><p>4,9 N < 5,5 N nên dây không đứt.</p><p><b>Đáp số:</b> T = 4,9 N, dây không đứt</p>",
+"hint": "Dùng P = mg."
+},
+{
+"q": "Một vật khối lượng 2,0 kg được treo bằng dây và kéo lên nhanh dần đều với gia tốc 1,2 m/s². Tính lực căng của dây. (g = 9,8 m/s²)",
+"en": [
+"A 2.0 kg object is pulled upwards with 1.2 m/s². Find the tension.",
+"",
+""
+],
+"sol": "<p>Chọn chiều dương hướng lên: T − P = m.a.</p><p>T=m(g+a)=2,0×(9,8+1,2)=22 N</p><p><b>Đáp số:</b> T = 22 N</p>",
+"hint": "Khối lượng không đổi, gia tốc rơi tự do thay đổi."
+},
+{
+"q": "Người 65 kg đứng trên cân trong thang máy. Thang đi xuống với gia tốc 0,20g. Cân chỉ bao nhiêu (tính theo niutơn)? (theo Giancoli, Example 4-8, g = 9,8 m/s²)",
+"en": [
+"A 65 kg person in a lift accelerating downward at 0.20g. What force does the scale read?",
+"",
+""
+],
+"sol": "<p>Chiều dương hướng xuống: P − N = m.a.</p><p>N=m(g−a)=65×0,80×9,8≈510 N</p><p>Cân chỉ nhỏ hơn trọng lượng 637 N.</p><p><b>Đáp số:</b> N ≈ 510 N</p>",
+"hint": "Vật treo đứng yên: lực căng cân bằng trọng lực."
+},
+{
+"q": "Một hộp 10,0 kg nằm trên bàn ngang. Tính phản lực của bàn khi: a) không có lực nào khác; b) ấn hộp xuống lực 40 N; c) kéo hộp lên lực 40 N (dây thẳng đứng). (g = 9,8 m/s²)",
+"en": [
+"A 10 kg box on a table: find the normal force with no push, a 40 N push down and a 40 N pull up.",
+"",
+""
+],
+"sol": "<p>a)  N=m g=10×9,8=98 N</p><p>b)  N=98+40=138 N</p><p>c)  N=98−40=58 N</p><p><b>Đáp số:</b> N = 98 N; 138 N; 58 N</p>",
+"hint": "Chiếu các lực lên phương thẳng đứng và phương ngang."
+},
+{
+"q": "Một đèn giao thông trọng lượng 100 N treo bằng hai dây đối xứng, mỗi dây hợp với phương ngang góc 30°. Tính lực căng mỗi dây.",
+"en": [
+"A 100 N traffic light hangs from two strings at 30° to the horizontal. Find each tension.",
+"",
+""
+],
+"sol": "<p>Theo phương thẳng đứng hai dây cùng đỡ trọng lượng.</p><p>2T sin 30°=P</p><p>T=<span class=\"fr\"><span>100</span><span>2×0,5</span></span>=100 N</p><p>Góc càng nhỏ (dây càng ngang) thì T càng lớn.</p><p><b>Đáp số:</b> T = 100 N</p>",
+"hint": "Hai dây đối xứng: 2T sin θ = P."
+},
+{
+"q": "Một người kéo thùng 30 kg bằng dây hợp với phương ngang 30°, lực kéo 100 N. Tính phản lực của sàn. (g = 9,8 m/s²)",
+"en": [
+"A 30 kg crate is pulled with 100 N at 30° above horizontal. Find the normal force.",
+"",
+""
+],
+"sol": "<p>Theo phương thẳng đứng: N + T sin30° = m.g.</p><p>N=30×9,8−100×sin 30°=294−50=244 N</p><p><b>Đáp số:</b> N = 244 N</p>",
+"hint": "Lập hai phương trình theo phương ngang và đứng cho hai dây."
+}
+],
+"quiz": [
+{
+"q": "Vật khối lượng 3 kg ở nơi g = 9,8 m/s² có trọng lượng",
+"o": [
+"29,4 N",
+"3 N",
+"30 kg",
+"12,8 N"
+],
+"a": 0,
+"e": "3 × 9,8.",
+"en": [
+"Weight of 3 kg at g = 9.8:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi đem vật lên Mặt Trăng",
+"o": [
+"khối lượng giảm",
+"trọng lượng không đổi",
+"khối lượng tăng",
+"trọng lượng giảm, khối lượng không đổi"
+],
+"a": 3,
+"e": "g nhỏ hơn.",
+"en": [
+"On the Moon",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đèn 500 g treo đứng yên (g = 9,8). Lực căng dây là",
+"o": [
+"500 N",
+"5,5 N",
+"0,5 N",
+"4,9 N"
+],
+"a": 3,
+"e": "0,5 × 9,8.",
+"en": [
+"500 g lamp at rest: tension?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 2 kg kéo lên nhanh dần đều với a = 2 m/s² (g = 9,8). Lực căng dây là",
+"o": [
+"23,6 N",
+"19,6 N",
+"15,6 N",
+"4 N"
+],
+"a": 0,
+"e": "2 × 11,8.",
+"en": [
+"2 kg up with 2 m/s²: T =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đèn 100 N treo bằng hai dây đối xứng cùng hợp với phương ngang 30°. Mỗi lực căng là",
+"o": [
+"100 N",
+"50 N",
+"200 N",
+"86,6 N"
+],
+"a": 0,
+"e": "2T sin30° = 100.",
+"en": [
+"100 N light on two strings at 30°: T =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.6",
+"title": "Lực ma sát",
+"sim": null,
+"phet": [
+[
+"Ma sát · Friction",
+"friction",
+"Xát hai quyển sách và quan sát chuyển động của các phân tử ở mặt tiếp xúc."
+],
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Thẻ “Friction”: tăng dần lực đẩy đến khi vật trượt, đổi mức ma sát."
+]
+],
+"en": {
+"title": "Friction",
+"sum": "Static friction holds an object at rest and matches the applied force up to a maximum. Sliding friction opposes relative motion, F = μN, where the coefficient μ depends on the materials and surface condition but not on the contact area or speed. On a level road a skidding car decelerates at μg.",
+"vocab": [
+[
+"lực ma sát",
+"friction"
+],
+[
+"ma sát nghỉ",
+"static friction"
+],
+[
+"ma sát trượt",
+"sliding (kinetic) friction"
+],
+[
+"ma sát lăn",
+"rolling friction"
+],
+[
+"hệ số ma sát",
+"coefficient of friction"
+],
+[
+"áp lực",
+"pressing force"
+],
+[
+"phản lực pháp tuyến",
+"normal force"
+],
+[
+"bề mặt tiếp xúc",
+"contact surface"
+],
+[
+"độ nhám",
+"roughness"
+],
+[
+"hãm phanh",
+"braking"
+],
+[
+"trượt",
+"slide / skid"
+],
+[
+"ổ bi",
+"ball bearing"
+],
+[
+"bôi trơn",
+"lubrication"
+],
+[
+"gai lốp",
+"tyre tread"
+]
+]
+},
+"goal": "Ma sát nghỉ, ma sát trượt F = μN; vai trò trong đời sống.",
+"html": "<div class=\"prose\">\n<h3>1. Ma sát nghỉ</h3><p>Bằng lực làm vật có xu hướng trượt, tối đa F<sub>0</sub>.</p>\n<h3>2. Ma sát trượt</h3><p><b>F<sub>ms</sub> = μ.N</b>, ngược chiều chuyển động; không phụ thuộc diện tích và tốc độ.</p>\n<h3>3. Đời sống</h3><p>Tăng ma sát: rãnh lốp; giảm: bôi trơn, ổ bi.</p>\n<h3>4. Ví dụ</h3><p>Xe đạp 86 kg trượt 2 m từ 4 m/s: F = 344 N, μ = 0,4.</p></div>",
+"ex": [
+{
+"q": "Một người đi xe đạp, tổng khối lượng 86 kg, đang chạy với v₀ = 4 m/s thì hãm phanh cho bánh không quay, xe trượt 2 m rồi dừng. a) Lực nào gây gia tốc, độ lớn bao nhiêu? b) Tính hệ số ma sát trượt. (g = 10 m/s²)",
+"en": [
+"Cyclist: 86 kg, 4 m/s, skids 2 m to rest. Find the friction force and the coefficient.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>0−4<sup>2</sup></span><span>2×2</span></span>=−4 m/s²</p><p>F<sub>ms</sub>=m a=86×4=344 N</p><p>Mặt đường nằm ngang: N = mg = 860 N.</p><p>μ=<span class=\"fr\"><span>F<sub>ms</sub></span><span>N</span></span>=<span class=\"fr\"><span>344</span><span>860</span></span>=0,4</p><p><b>Đáp số:</b> F<sub>ms</sub> = 344 N;  μ = 0,4</p>",
+"hint": "Trượt đều thì lực kéo bằng lực ma sát trượt."
+},
+{
+"q": "Để đẩy một chiếc tủ cần lực ngang tối thiểu 300 N để thắng ma sát nghỉ. Một người kéo 35 N, người kia đẩy 260 N cùng chiều. Tủ có dịch chuyển không?",
+"en": [
+"A cupboard needs at least 300 N. One pulls 35 N, another pushes 260 N. Does it move?",
+"",
+""
+],
+"sol": "<p>Tổng lực cùng chiều:</p><p>F=35+260=295 N</p><p>295 N < 300 N nên tủ vẫn đứng yên; ma sát nghỉ bằng 295 N.</p><p><b>Đáp số:</b> Không dịch chuyển; F<sub>msn</sub> = 295 N</p>",
+"hint": "Tính N trước, rồi F_ms = μN."
+},
+{
+"q": "Xe chở hàng (Hình 18.5) chịu F<sub>A</sub>, F<sub>B</sub>, F<sub>C</sub>, F<sub>D</sub>. a) Các lực này có tên gì? b) Chỉ ra các cặp lực cân bằng khi xe chạy thẳng đều.",
+"en": [
+"A cart has forces A, B, C, D. Name them and give the balanced pairs at constant velocity.",
+"",
+""
+],
+"sol": "<p>F<sub>A</sub>: lực kéo;  F<sub>B</sub>: trọng lực;  F<sub>C</sub>: lực ma sát (cản);  F<sub>D</sub>: phản lực của mặt đường.</p><p>Cặp cân bằng: F<sub>A</sub> và F<sub>C</sub>;  F<sub>B</sub> và F<sub>D</sub>.</p><p><b>Đáp số:</b> Kéo – ma sát; trọng lực – phản lực</p>",
+"hint": "So lực đẩy với ma sát nghỉ cực đại."
+},
+{
+"q": "Hộp 10 kg trên sàn ngang, μ nghỉ = 0,40, μ trượt = 0,30, g = 9,8 m/s². Tính lực ma sát khi đẩy ngang: a) 10 N; b) 38 N; c) 40 N, và gia tốc ở trường hợp c (theo Giancoli, Example 4-16).",
+"en": [
+"10 kg box, μs = 0.40, μk = 0.30. Find friction for 10, 38, 40 N and the acceleration.",
+"",
+""
+],
+"sol": "<p>Ma sát nghỉ cực đại: 0,40 × 98 = 39,2 N.</p><p>a) 10 N < 39,2 N: đứng yên, F<sub>ms</sub> = 10 N.    b) 38 N: đứng yên, F<sub>ms</sub> = 38 N.</p><p>c) 40 N > 39,2 N: trượt, F<sub>ms</sub> = 0,30 × 98 = 29,4 N.</p><p>a=<span class=\"fr\"><span>40−29,4</span><span>10</span></span>≈1,06 m/s²</p><p><b>Đáp số:</b> 10 N; 38 N; 29,4 N;  a ≈ 1,1 m/s²</p>",
+"hint": "a = (F − μmg)/m."
+},
+{
+"q": "Kéo vật 5 kg trượt đều trên bàn ngang bằng lực ngang 10 N. Tính hệ số ma sát trượt (g = 10 m/s²). Nếu tăng lực kéo lên 15 N thì gia tốc bằng bao nhiêu?",
+"en": [
+"A 5 kg object slides uniformly with a 10 N pull. Find μ; with 15 N find a.",
+"",
+""
+],
+"sol": "<p>μ=<span class=\"fr\"><span>F<sub>ms</sub></span><span>N</span></span>=<span class=\"fr\"><span>10</span><span>5×10</span></span>=0,2</p><p>a=<span class=\"fr\"><span>15−10</span><span>5</span></span>=1,0 m/s²</p><p><b>Đáp số:</b> μ = 0,2;  a = 1,0 m/s²</p>",
+"hint": "Chỉ còn ma sát theo phương ngang: a = μg."
+},
+{
+"q": "Ô tô đang chạy 20 m/s thì phanh gấp, bánh trượt trên đường khô (μ = 0,70) và đường ướt (μ = 0,50). Tính quãng đường trượt trong mỗi trường hợp (g = 10 m/s²).",
+"en": [
+"A car at 20 m/s skids on a dry (0.70) and a wet (0.50) road. Find each distance.",
+"",
+""
+],
+"sol": "<p>a=−μ g</p><p>Khô:  s=<span class=\"fr\"><span>20<sup>2</sup></span><span>2×0,70×10</span></span>≈28,6 m</p><p>Ướt:  s=<span class=\"fr\"><span>20<sup>2</sup></span><span>2×0,50×10</span></span>=40 m</p><p>Đường ướt quãng đường phanh dài hơn: phải giảm tốc độ.</p><p><b>Đáp số:</b> Khô ≈ 28,6 m;  ướt 40 m</p>",
+"hint": "Chọn lại N khi lực kéo chếch lên hoặc trên mặt nghiêng."
+}
+],
+"quiz": [
+{
+"q": "Công thức lực ma sát trượt là",
+"o": [
+"F<sub>ms</sub>=μ m",
+"F<sub>ms</sub>=<span class=\"fr\"><span>N</span><span>μ</span></span>",
+"F<sub>ms</sub>=μ N",
+"F<sub>ms</sub>=μ+N"
+],
+"a": 2,
+"e": "Công thức.",
+"en": [
+"Sliding friction is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực ma sát trượt KHÔNG phụ thuộc",
+"o": [
+"áp lực",
+"vật liệu",
+"tình trạng bề mặt",
+"diện tích tiếp xúc"
+],
+"a": 3,
+"e": "Mục II.",
+"en": [
+"Sliding friction does NOT depend on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 5 kg trượt trên sàn ngang, μ = 0,2, g = 10. Lực ma sát trượt là",
+"o": [
+"1 N",
+"10 N",
+"50 N",
+"100 N"
+],
+"a": 1,
+"e": "0,2 × 50.",
+"en": [
+"5 kg, μ = 0.2: friction =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật 10 kg, μ = 0,3, g = 10, kéo ngang 50 N. Gia tốc là",
+"o": [
+"2 m/s²",
+"5 m/s²",
+"3 m/s²",
+"8 m/s²"
+],
+"a": 0,
+"e": "(50 − 30)/10.",
+"en": [
+"10 kg, μ = 0.3, pull 50 N: a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xe phanh trượt trên đường ngang có μ = 0,5 (g = 10). Độ lớn gia tốc là",
+"o": [
+"0,5 m/s²",
+"5 m/s²",
+"10 m/s²",
+"2 m/s²"
+],
+"a": 1,
+"e": "a = μg.",
+"en": [
+"Skid with μ = 0.5: |a| =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.7",
+"title": "Lực cản và lực nâng",
+"sim": null,
+"phet": [
+[
+"Chuyển động ném · Projectile Motion",
+"projectile-motion",
+"Thẻ “Drag”: bật lực cản không khí, đổi hình dạng, khối lượng và so sánh tầm bay."
+]
+],
+"en": {
+"title": "Drag and lift",
+"sum": "A body moving in a fluid feels a drag force opposite to its motion that grows with speed and depends on shape and fluid. A falling object accelerates less and less until drag equals weight: terminal velocity. Fluids also provide lift: wings, ships and balloons; for a body at rest the upthrust is F = ρgV.",
+"vocab": [
+[
+"chất lưu",
+"fluid"
+],
+[
+"lực cản",
+"drag / resistive force"
+],
+[
+"lực cản không khí",
+"air resistance"
+],
+[
+"lực nâng",
+"lift / upthrust"
+],
+[
+"lực đẩy Archimedes",
+"upthrust (buoyancy)"
+],
+[
+"hình dạng khí động học",
+"streamlined shape"
+],
+[
+"vận tốc giới hạn",
+"terminal velocity"
+],
+[
+"rơi tự do",
+"free fall"
+],
+[
+"dù",
+"parachute"
+],
+[
+"cánh máy bay",
+"aerofoil / wing"
+],
+[
+"khí cầu",
+"balloon"
+],
+[
+"tiêu thụ nhiên liệu",
+"fuel consumption"
+],
+[
+"khối lượng riêng",
+"density"
+],
+[
+"thể tích chiếm chỗ",
+"displaced volume"
+]
+]
+},
+"goal": "Lực cản chất lưu; vận tốc giới hạn; lực nâng, lực đẩy Archimedes.",
+"html": "<div class=\"prose\">\n<h3>1. Lực cản</h3><p>Ngược chiều chuyển động; phụ thuộc hình dạng, tốc độ, chất lưu.</p>\n<h3>2. Rơi có cản</h3><p>Khi F<sub>cản</sub> = P vật rơi đều với vận tốc giới hạn.</p>\n<h3>3. Lực nâng</h3><p>Giữ máy bay, tàu, khí cầu; lực đẩy Archimedes <b>F<sub>A</sub> = ρ.g.V</b>.</p></div>",
+"ex": [
+{
+"q": "Một người nhảy dù cùng dù có tổng khối lượng 80 kg đang rơi đều. Tính độ lớn lực cản không khí (g = 9,8 m/s²).",
+"en": [
+"An 80 kg skydiver falls at terminal velocity. Find the drag.",
+"",
+""
+],
+"sol": "<p>Rơi đều: lực cản cân bằng trọng lực.</p><p>F<sub>c</sub>=m g=80×9,8=784 N</p><p><b>Đáp số:</b> F<sub>c</sub> = 784 N</p>",
+"hint": "Lực cản phụ thuộc hình dạng vật."
+},
+{
+"q": "Máy bay khối lượng 500 tấn bay ngang ở độ cao ổn định với tốc độ không đổi. Lực nâng bằng bao nhiêu? (g = 9,8 m/s²)",
+"en": [
+"A 500 t plane flies level at constant speed. How large is the lift?",
+"",
+""
+],
+"sol": "<p>Bay ngang đều: theo phương thẳng đứng lực nâng cân bằng trọng lực.</p><p>F<sub>n</sub>=m g=500000×9,8=4,9·10<sup>6</sup> N</p><p><b>Đáp số:</b> F<sub>n</sub> = 4,9·10⁶ N</p>",
+"hint": "Khi rơi đều, lực cản cân bằng trọng lực."
+},
+{
+"q": "Một ô tô 500 kg chạy trên đường ngang, lực kéo 300 N, lực cản không khí 200 N, bỏ qua ma sát khác. Tính gia tốc (theo Cambridge, Worked example 5).",
+"en": [
+"A 500 kg car: driving force 300 N, air resistance 200 N. Find the acceleration.",
+"",
+""
+],
+"sol": "<p>a=<span class=\"fr\"><span>300−200</span><span>500</span></span>=0,20 m/s²</p><p><b>Đáp số:</b> a = 0,20 m/s²</p>",
+"hint": "Vẽ trọng lực và lực cản rồi áp dụng định luật 2."
+},
+{
+"q": "Ô tô có lực kéo tối đa 500 N, lực cản không khí phụ thuộc tốc độ theo F = 0,2v² (v tính bằng m/s). Tính tốc độ lớn nhất (theo Cambridge, Worked example 6).",
+"en": [
+"Maximum driving force 500 N, air resistance F = 0.2v². Find the top speed.",
+"",
+""
+],
+"sol": "<p>Tốc độ lớn nhất khi lực cản bằng lực kéo.</p><p>0,2 v<sup>2</sup>=500</p><p>v<sup>2</sup>=2500  ⇒  v=50 m/s</p><p>Tức 180 km/h.</p><p><b>Đáp số:</b> v<sub>max</sub> = 50 m/s</p>",
+"hint": "Bay ngang đều: các lực theo từng phương cân bằng nhau."
+},
+{
+"q": "Một vật thể tích 3·10⁻³ m³ chìm hoàn toàn trong nước (ρ = 1 000 kg/m³, g = 10 m/s²). Tính lực đẩy Archimedes. Nếu vật có khối lượng 5 kg thì nó chìm hay nổi?",
+"en": [
+"A 3×10⁻³ m³ object fully in water. Find the upthrust; will a 5 kg object sink?",
+"",
+""
+],
+"sol": "<p>F<sub>A</sub>=1000×10×0,003=30 N</p><p>P=5×10=50 N</p><p>P > F<sub>A</sub> nên vật chìm (lực kéo xuống hơn lực đẩy 20 N).</p><p><b>Đáp số:</b> F<sub>A</sub> = 30 N; vật chìm</p>",
+"hint": "Lực cản bằng trọng lực tại vận tốc giới hạn."
+},
+{
+"q": "Một khinh khí cầu và giỏ có khối lượng tổng 300 kg đang lơ lửng yên trong không khí. Tính lực nâng (g = 9,8 m/s²).",
+"en": [
+"A 300 kg balloon hovers at rest. Find the lift.",
+"",
+""
+],
+"sol": "<p>F<sub>A</sub>=P=300×9,8=2940 N</p><p><b>Đáp số:</b> F<sub>A</sub> = 2 940 N</p>",
+"hint": "So sánh lực đẩy Archimedes với trọng lực của khí cầu."
+}
+],
+"quiz": [
+{
+"q": "Lực cản của chất lưu có hướng",
+"o": [
+"ngược hướng chuyển động",
+"cùng hướng chuyển động",
+"vuông góc chuyển động",
+"luôn thẳng đứng lên"
+],
+"a": 0,
+"e": "Mục I.1.",
+"en": [
+"Drag acts",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xe có dạng khí động học nhằm",
+"o": [
+"tăng khối lượng",
+"tăng trọng lực",
+"tăng lực ma sát",
+"giảm lực cản không khí"
+],
+"a": 3,
+"e": "Tiết kiệm nhiên liệu.",
+"en": [
+"Streamlining aims to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật rơi trong không khí đạt vận tốc giới hạn khi",
+"o": [
+"trọng lực bằng 0",
+"lực cản bằng trọng lực",
+"lực cản bằng 0",
+"vật dừng lại"
+],
+"a": 1,
+"e": "Hợp lực bằng 0.",
+"en": [
+"Terminal velocity occurs when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong lúc rơi nhanh dần (có lực cản), gia tốc của vật",
+"o": [
+"tăng dần",
+"không đổi bằng g",
+"giảm dần",
+"bằng 0"
+],
+"a": 2,
+"e": "Lực cản tăng.",
+"en": [
+"While speeding up with drag, the acceleration",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Cùng tốc độ, vật nào chịu lực cản nhỏ nhất?",
+"o": [
+"tấm phẳng",
+"khối hộp",
+"hình giọt nước",
+"khối cầu lớn"
+],
+"a": 2,
+"e": "Khí động học.",
+"en": [
+"Same speed, which has least drag?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.8",
+"title": "Giải bài toán động lực học",
+"sim": null,
+"phet": [
+[
+"Lực và chuyển động · Forces and Motion: Basics",
+"forces-and-motion-basics",
+"Thẻ “Friction”: chọn lực đẩy, khối lượng, ma sát rồi dự đoán gia tốc trước khi xem."
+],
+[
+"Cộng vectơ · Vector Addition",
+"vector-addition",
+"Vẽ P, N, F_ms của vật trên dốc và ghép thành hợp lực; so với chiều trượt."
+]
+],
+"en": {
+"title": "Solving dynamics problems",
+"sum": "Method: draw the forces on the chosen body, choose axes, apply Newton’s second law along each axis, solve. On a level floor F = m(a + μg); on a rough slope a = g(sin α − μ cos α). Bodies joined by an inextensible string share the same acceleration.",
+"vocab": [
+[
+"sơ đồ lực",
+"free-body diagram"
+],
+[
+"chất điểm",
+"point mass"
+],
+[
+"trục tọa độ",
+"axes"
+],
+[
+"chiếu lên trục",
+"resolve along an axis"
+],
+[
+"hợp lực",
+"resultant"
+],
+[
+"gia tốc",
+"acceleration"
+],
+[
+"phản lực pháp tuyến",
+"normal force"
+],
+[
+"lực ma sát",
+"friction"
+],
+[
+"mặt phẳng nghiêng",
+"inclined plane"
+],
+[
+"lực căng",
+"tension"
+],
+[
+"hệ vật",
+"system of bodies"
+],
+[
+"dây không dãn",
+"inextensible string"
+],
+[
+"chuyển động đều",
+"uniform motion"
+],
+[
+"phương trình",
+"equation"
+]
+]
+},
+"goal": "Bốn bước giải; sàn ngang, mặt nghiêng, hệ vật nối dây.",
+"html": "<div class=\"prose\">\n<h3>1. Bốn bước</h3><p>Vẽ lực, chọn trục, chiếu định luật 2 Newton, giải.</p>\n<h3>2. Kết quả hay dùng</h3><p>Sàn ngang: <b>F = m(a + μg)</b>. Mặt nghiêng: <b>a = g(sin α − μ cos α)</b>.</p>\n<h3>3. Hệ vật</h3><p>Cùng gia tốc; xét hệ tìm a, xét từng vật tìm lực căng.</p></div>",
+"ex": [
+{
+"q": "Một người đẩy thùng 55 kg theo phương ngang với lực 220 N, hệ số ma sát trượt 0,35. Tính gia tốc (g = 9,8 m/s²).",
+"en": [
+"A 55 kg crate is pushed with 220 N, μ = 0.35. Find a.",
+"",
+""
+],
+"sol": "<p>N=m g=55×9,8=539 N</p><p>F<sub>ms</sub>=0,35×539=188,65 N</p><p>a=<span class=\"fr\"><span>220−188,65</span><span>55</span></span>≈0,57 m/s²</p><p><b>Đáp số:</b> a ≈ 0,57 m/s²</p>",
+"hint": "Tính N, lực ma sát rồi gia tốc."
+},
+{
+"q": "Người dùng dây kéo thùng gỗ 35 kg theo phương ngang, μ = 0,3. Tính lực kéo khi: a) thùng trượt với a = 0,2 m/s²; b) trượt đều (g = 9,8 m/s²).",
+"en": [
+"A 35 kg crate, μ = 0.3. Find the pull for a = 0.2 m/s² and for uniform motion.",
+"",
+""
+],
+"sol": "<p>a)  F=35×(0,2+0,3×9,8)=109,9 N</p><p>b)  F=0,3×35×9,8=102,9 N</p><p><b>Đáp số:</b> a) 109,9 N;  b) 102,9 N</p>",
+"hint": "Dùng F = m(a + μg)."
+},
+{
+"q": "Hộp gỗ được thả trượt không vận tốc đầu từ đầu trên tấm gỗ dài 2 m nghiêng 30°, μ = 0,2, g = 9,8 m/s². Tính gia tốc và thời gian trượt đến chân dốc.",
+"en": [
+"A box slides from rest down a 2 m board at 30°, μ = 0.2. Find a and the time.",
+"",
+""
+],
+"sol": "<p>a=9,8×(sin 30°−0,2 cos 30°)≈3,2 m/s²</p><p>t=√<span class=\"ov\"><span class=\"fr\"><span>2L</span><span>a</span></span></span>=√<span class=\"ov\">2×<span class=\"fr\"><span>2</span><span>3,2</span></span></span>≈1,1 s</p><p><b>Đáp số:</b> a ≈ 3,2 m/s²;  t ≈ 1,1 s</p>",
+"hint": "Tính a = g(sin α − μ cos α), rồi dùng L = ½at²."
+},
+{
+"q": "Quyển sách được thả trượt trên mặt bàn nghiêng 30°, μ = 0,3, g = 9,8 m/s². Tính gia tốc và quãng đường sau 2 s.",
+"en": [
+"A book slides down a 30° table, μ = 0.3. Find a and the distance after 2 s.",
+"",
+""
+],
+"sol": "<p>a=9,8×(0,5−0,3×0,866)≈2,35 m/s²</p><p>s=<span class=\"fr\"><span>2,35×2<sup>2</sup></span><span>2</span></span>≈4,7 m</p><p><b>Đáp số:</b> a ≈ 2,35 m/s²;  s ≈ 4,7 m</p>",
+"hint": "Tính a trước, sau đó s = ½at²."
+},
+{
+"q": "Học sinh kéo thùng sách 10 kg bằng dây chếch lên 30° so với phương ngang, μ = 0,2. Tính lực kéo để thùng chuyển động thẳng đều (g = 9,8 m/s²).",
+"en": [
+"A 10 kg box is pulled by a string at 30°, μ = 0.2. Find the force for uniform motion.",
+"",
+""
+],
+"sol": "<p>Oy: N = mg − F sin30°.   Ox: F cos30° = μN.</p><p>F=<span class=\"fr\"><span>μ m g</span><span>cos 30°+μ sin 30°</span></span></p><p>F=<span class=\"fr\"><span>19,6</span><span>0,866+0,1</span></span>≈20,3 N</p><p><b>Đáp số:</b> F ≈ 20,3 N</p>",
+"hint": "Lực kéo chếch lên làm phản lực N nhỏ đi."
+},
+{
+"q": "Hai vật 5 kg và 10 kg nối bằng dây nhẹ, không dãn, đặt trên sàn ngang. Kéo vật 10 kg bằng lực ngang 45 N, μ = 0,2 cho cả hai vật, g = 9,8 m/s². Tính gia tốc và lực căng dây.",
+"en": [
+"Two blocks (5 kg, 10 kg) joined by a light string; 45 N pulls the 10 kg one, μ = 0.2. Find a and T.",
+"",
+""
+],
+"sol": "<p>Xét cả hệ: hai lực căng là nội lực, triệt tiêu.</p><p>a=<span class=\"fr\"><span>45−0,2×15×9,8</span><span>15</span></span>=1,04 m/s²</p><p>Xét riêng vật 5 kg:</p><p>T=m<sub>1</sub>(a+μ g)=5×(1,04+1,96)=15 N</p><p><b>Đáp số:</b> a = 1,04 m/s²;  T = 15 N</p>",
+"hint": "Xét cả hệ để tìm a, rồi xét một vật để tìm T."
+}
+],
+"quiz": [
+{
+"q": "Lực kéo ngang để vật khối lượng m trượt đều trên sàn là",
+"o": [
+"mg",
+"ma",
+"μmg",
+"mg/μ"
+],
+"a": 2,
+"e": "a = 0.",
+"en": [
+"Horizontal pull for uniform motion:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trên mặt nghiêng nhám, gia tốc trượt xuống là",
+"o": [
+"g(sin α − μ cos α)",
+"g(sin α + μ cos α)",
+"g(cos α − μ sin α)",
+"g μ"
+],
+"a": 0,
+"e": "Công thức.",
+"en": [
+"Rough slope going down: a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thùng 50 kg bị đẩy 180 N, ma sát 122,5 N. Gia tốc là",
+"o": [
+"3,6 m/s²",
+"2,45 m/s²",
+"1,15 m/s²",
+"6,05 m/s²"
+],
+"a": 2,
+"e": "57,5/50.",
+"en": [
+"50 kg, 180 N push, 122.5 N friction:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật trượt không ma sát xuống dốc 30° (g = 10), gia tốc là",
+"o": [
+"10 m/s²",
+"8,66 m/s²",
+"3 m/s²",
+"5 m/s²"
+],
+"a": 3,
+"e": "10 sin30°.",
+"en": [
+"Frictionless 30° slope, g = 10:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Vật nằm yên trên mặt nghiêng khi",
+"o": [
+"tan α > μ",
+"tan α ≤ μ (ma sát nghỉ cực đại = μN)",
+"α = 90°",
+"khối lượng đủ lớn"
+],
+"a": 1,
+"e": "mg sin α ≤ μ mg cos α.",
+"en": [
+"An object stays at rest on a slope when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.9",
+"title": "Moment lực. Cân bằng vật rắn",
+"sim": null,
+"phet": [
+[
+"Bập bênh · Balancing Act",
+"balancing-act",
+"Thẻ “Balance Lab”: đặt các khối sao cho thanh cân bằng, kiểm tra P1·d1 = P2·d2."
+]
+],
+"en": {
+"title": "Torque and equilibrium",
+"sum": "The moment of a force M = F·d, where d is the perpendicular distance from the pivot to the line of action. In equilibrium clockwise moments equal anticlockwise moments. A couple produces rotation only. A rigid body is in equilibrium when both the resultant force and the resultant moment are zero.",
+"vocab": [
+[
+"moment lực",
+"moment of a force, torque"
+],
+[
+"trục quay",
+"axis of rotation, pivot"
+],
+[
+"cánh tay đòn",
+"lever arm"
+],
+[
+"giá của lực",
+"line of action"
+],
+[
+"cùng chiều kim đồng hồ",
+"clockwise"
+],
+[
+"ngược chiều kim đồng hồ",
+"anticlockwise"
+],
+[
+"quy tắc moment",
+"principle of moments"
+],
+[
+"ngẫu lực",
+"couple"
+],
+[
+"vật rắn",
+"rigid body"
+],
+[
+"đòn bẩy",
+"lever"
+],
+[
+"trọng tâm",
+"centre of gravity"
+],
+[
+"phản lực",
+"reaction force"
+],
+[
+"cân bằng",
+"equilibrium"
+],
+[
+"tác dụng làm quay",
+"turning effect"
+]
+]
+},
+"goal": "Moment lực M = F·d, quy tắc moment, ngẫu lực, điều kiện cân bằng.",
+"html": "<div class=\"prose\">\n<h3>1. Moment lực</h3><p><b>M = F·d</b> (N·m), d là khoảng cách vuông góc từ trục quay đến giá của lực.</p>\n<h3>2. Quy tắc moment</h3><p>Tổng moment cùng chiều kim đồng hồ bằng tổng moment ngược chiều.</p>\n<h3>3. Ngẫu lực, cân bằng</h3><p>Ngẫu lực chỉ làm quay, M = F·d. Vật rắn cân bằng khi hợp lực bằng 0 và tổng moment bằng 0.</p></div>",
+"ex": [
+{
+"q": "Thước OA dài 50 cm quay quanh O, đang nằm ngang. Lực 4 N đặt tại A, hướng thẳng đứng xuống (hình a). Tính moment và cho biết chiều quay.",
+"en": [
+"A 4 N downward force acts at A, 50 cm from O. Find the moment.",
+"",
+""
+],
+"sol": "<p>Cánh tay đòn: d = OA = 0,5 m.</p><p>M=F d=4×0,5=2 N·m</p><p>Lực làm thước quay cùng chiều kim đồng hồ.</p><p><b>Đáp số:</b> M = 2 N·m, cùng chiều kim đồng hồ</p>",
+"hint": "Lực vuông góc với thước nên d = OA."
+},
+{
+"q": "Thước OA = 50 cm lệch 20° dưới phương ngang, lực 2 N đặt tại A hướng thẳng đứng lên (hình b). Tính moment đối với O.",
+"en": [
+"The ruler is 20° below the horizontal; a 2 N upward force acts at A. Find the moment.",
+"",
+""
+],
+"sol": "<p>Giá của lực thẳng đứng, cánh tay đòn là khoảng cách ngang từ O đến giá:</p><p>d=0,5 cos 20°≈0,47 m</p><p>M=2×0,47=0,94 N·m</p><p><b>Đáp số:</b> M ≈ 0,94 N·m, ngược chiều kim đồng hồ</p>",
+"hint": "d là khoảng cách ngang từ O đến giá của lực."
+},
+{
+"q": "Bập bênh: người nặng P₂ = 300 N ngồi cách trục 1 m. Người P₁ = 200 N phải ngồi cách trục bao xa để bập bênh cân bằng?",
+"en": [
+"A 300 N child sits 1 m from the pivot. Where must a 200 N child sit?",
+"",
+""
+],
+"sol": "<p>P<sub>1</sub> d<sub>1</sub>=P<sub>2</sub> d<sub>2</sub></p><p>d<sub>1</sub>=<span class=\"fr\"><span>300×1</span><span>200</span></span>=1,5 m</p><p><b>Đáp số:</b> d₁ = 1,5 m</p>",
+"hint": "Áp dụng P₁d₁ = P₂d₂."
+},
+{
+"q": "Bắp tay kéo cẳng tay bằng lực 700 N, điểm bám cách khớp khuỷu 5,0 cm. Tính moment đối với khớp khi: a) lực vuông góc với cẳng tay; b) lực hợp với cẳng tay góc 60°.",
+"en": [
+"The biceps pulls with 700 N, 5.0 cm from the elbow. Find the torque at 90° and at 60°.",
+"",
+""
+],
+"sol": "<p>a)  M=700×0,05=35 N·m</p><p>b)  M=700×0,05 sin 60°≈30 N·m</p><p><b>Đáp số:</b> a) 35 N·m;  b) ≈ 30 N·m</p>",
+"hint": "Lấy thành phần vuông góc F sin α."
+},
+{
+"q": "Người lái xe tác dụng ngẫu lực vào vô lăng đường kính 40 cm: hai lực cùng độ lớn 15 N tại hai đầu một đường kính, tiếp tuyến với vành. Tính moment ngẫu lực.",
+"en": [
+"Two 15 N forces act tangentially at opposite ends of a 40 cm steering wheel. Find the couple’s moment.",
+"",
+""
+],
+"sol": "<p>Khoảng cách giữa hai giá bằng đường kính: d = 0,4 m.</p><p>M=F d=15×0,4=6 N·m</p><p><b>Đáp số:</b> M = 6 N·m</p>",
+"hint": "Khoảng cách giữa hai giá bằng đường kính vô lăng."
+},
+{
+"q": "Thanh AB đồng chất dài 2,0 m, trọng lượng 100 N, đặt trên hai giá đỡ ở A và B. Vật 200 N đặt cách A 0,5 m. Tính phản lực của hai giá.",
+"en": [
+"A uniform 2.0 m, 100 N beam rests on supports at its ends; a 200 N load is 0.5 m from A. Find both reactions.",
+"",
+""
+],
+"sol": "<p>Lấy moment đối với A (trọng tâm thanh ở giữa, cách A 1 m):</p><p>N<sub>B</sub>×2=100×1+200×0,5  ⇒  N<sub>B</sub>=100 N</p><p>Hợp lực bằng 0:</p><p>N<sub>A</sub>=100+200−100=200 N</p><p><b>Đáp số:</b> N<sub>A</sub> = 200 N;  N<sub>B</sub> = 100 N</p>",
+"hint": "Lấy moment đối với một đầu thanh để khử một phản lực."
+}
+],
+"quiz": [
+{
+"q": "Đơn vị của moment lực là",
+"o": [
+"N/m",
+"N",
+"N·m",
+"kg·m/s"
+],
+"a": 2,
+"e": "M = F·d.",
+"en": [
+"The SI unit of moment is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực có giá đi qua trục quay thì",
+"o": [
+"không làm vật quay",
+"làm quay mạnh nhất",
+"có moment bằng F",
+"làm vật quay đều"
+],
+"a": 0,
+"e": "d = 0.",
+"en": [
+"A force whose line of action passes through the pivot",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực 20 N có cánh tay đòn 30 cm. Moment bằng",
+"o": [
+"600 N·m",
+"6 N·m",
+"0,6 N·m",
+"60 N·m"
+],
+"a": 1,
+"e": "20 × 0,3.",
+"en": [
+"F = 20 N, d = 30 cm. M =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đĩa có trục quay cân bằng, F₁ = 3 N, d₁ = 10 cm, d₂ = 15 cm. F₂ bằng",
+"o": [
+"4,5 N",
+"3 N",
+"1,5 N",
+"2 N"
+],
+"a": 3,
+"e": "3 × 10/15.",
+"en": [
+"F1 = 3 N, d1 = 10 cm, d2 = 15 cm. F2 =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Điều kiện cân bằng tổng quát của vật rắn là",
+"o": [
+"chỉ hợp lực bằng 0",
+"chỉ tổng moment bằng 0",
+"hợp lực bằng 0 và tổng moment bằng 0",
+"các lực bằng nhau"
+],
+"a": 2,
+"e": "Cả hai.",
+"en": [
+"Equilibrium of a rigid body requires",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "103.10",
+"title": "Thực hành tổng hợp lực",
+"sim": null,
+"phet": [
+[
+"Cộng vectơ · Vector Addition",
+"vector-addition",
+"Nhập hai vectơ có độ lớn và góc như số đo của nhóm, đọc vectơ tổng để kiểm tra."
+]
+],
+"en": {
+"title": "Combining forces",
+"sum": "Concurrent forces are combined with the parallelogram law; parallel forces in the same direction give F = F1 + F2 with F1 × OA = F2 × OB. Measure several times, compute the mean and the error, and compare with theory.",
+"vocab": [
+[
+"lực đồng quy",
+"concurrent forces"
+],
+[
+"lực song song",
+"parallel forces"
+],
+[
+"hợp lực",
+"resultant force"
+],
+[
+"lực kế",
+"spring balance, newtonmeter"
+],
+[
+"thước đo góc",
+"protractor"
+],
+[
+"dây cao su",
+"rubber band"
+],
+[
+"quả nặng",
+"slotted mass"
+],
+[
+"lò xo",
+"spring"
+],
+[
+"đế nam châm",
+"magnetic base"
+],
+[
+"bảng thép",
+"steel board"
+],
+[
+"giá trị trung bình",
+"mean value"
+],
+[
+"sai số tuyệt đối",
+"absolute error"
+],
+[
+"sai số tỉ đối",
+"percentage error"
+],
+[
+"quy tắc hình bình hành",
+"parallelogram law"
+]
+]
+},
+"goal": "Đo hợp lực hai lực đồng quy và hai lực song song cùng chiều.",
+"html": "<div class=\"prose\">\n<h3>1. Hai lực đồng quy</h3><p>Thay hai lực kế bằng một lực kế kéo dây cao su đến đúng điểm O. So với <b>F = √(F₁² + F₂² + 2F₁F₂cos α)</b>.</p>\n<h3>2. Hai lực song song cùng chiều</h3><p><b>F = F₁ + F₂</b>, F₁·OA = F₂·OB.</p>\n<h3>3. Xử lí số liệu</h3><p>Đo 3 lần, lấy trung bình, tính sai số, giải thích sai lệch.</p></div>",
+"ex": [
+{
+"q": "Đo được F₁ = 3,0 N, F₂ = 4,0 N, hai dây vuông góc. Hợp lực lí thuyết bằng bao nhiêu?",
+"en": [
+"F1 = 3.0 N and F2 = 4.0 N at 90°. Find the resultant.",
+"",
+""
+],
+"sol": "<p>F=√<span class=\"ov\">3<sup>2</sup>+4<sup>2</sup></span>=5 N</p><p><b>Đáp số:</b> F = 5,0 N</p>",
+"hint": "Hai lực vuông góc: dùng Pythagore."
+},
+{
+"q": "Hai lực kế cùng chỉ 3,0 N, hai dây hợp góc 60°. Lực kế thay thế phải chỉ bao nhiêu?",
+"en": [
+"Both balances read 3.0 N at 60°. What should the single balance read?",
+"",
+""
+],
+"sol": "<p>F=√<span class=\"ov\">3<sup>2</sup>+3<sup>2</sup>+2×3×3 cos 60°</span>=√<span class=\"ov\">27</span>≈5,2 N</p><p><b>Đáp số:</b> F ≈ 5,2 N</p>",
+"hint": "Dùng công thức hình bình hành với cos 60°."
+},
+{
+"q": "Một nhóm đo F₁ = 2,0 N, F₂ = 2,5 N, α = 70°, F thực nghiệm = 3,6 N. Tính F lí thuyết và sai số tỉ đối.",
+"en": [
+"F1 = 2.0 N, F2 = 2.5 N, 70°, measured 3.6 N. Find theory and percentage error.",
+"",
+""
+],
+"sol": "<p>F<sub>lt</sub>=√<span class=\"ov\">2<sup>2</sup>+2,5<sup>2</sup>+2×2×2,5 cos 70°</span>≈3,70 N</p><p>δ=<span class=\"fr\"><span>3,70−3,6</span><span>3,70</span></span>×100%≈2,7%</p><p><b>Đáp số:</b> F<sub>lt</sub> ≈ 3,70 N;  δ ≈ 2,7%</p>",
+"hint": "Tính F lí thuyết rồi lấy độ lệch chia cho nó."
+},
+{
+"q": "Ba lần đo hợp lực được 3,6 N; 3,7 N; 3,8 N. Tính giá trị trung bình và sai số tuyệt đối trung bình.",
+"en": [
+"Three readings: 3.6, 3.7, 3.8 N. Find the mean and mean absolute error.",
+"",
+""
+],
+"sol": "<p>F<sub>tb</sub>=<span class=\"fr\"><span>3,6+3,7+3,8</span><span>3</span></span>=3,7 N</p><p>Δ F=<span class=\"fr\"><span>0,1+0+0,1</span><span>3</span></span>≈0,07 N</p><p>F=3,70±0,07 N</p><p><b>Đáp số:</b> F = 3,70 ± 0,07 N</p>",
+"hint": "Lấy trung bình, rồi trung bình các độ lệch."
+},
+{
+"q": "Thanh nhẹ AB dài 30 cm, treo ở A vật có trọng lượng 0,5 N, ở B vật 1,0 N. Tìm hợp lực và vị trí điểm đặt O.",
+"en": [
+"0.5 N at A and 1.0 N at B, AB = 30 cm. Find the resultant and point O.",
+"",
+""
+],
+"sol": "<p>F=0,5+1,0=1,5 N</p><p>OA=<span class=\"fr\"><span>30×1,0</span><span>1,5</span></span>=20 cm</p><p>O gần B (lực lớn hơn): OB = 10 cm.</p><p><b>Đáp số:</b> F = 1,5 N;  OA = 20 cm</p>",
+"hint": "OA tỉ lệ với lực đặt tại B."
+},
+{
+"q": "Hai lực song song cùng chiều F₁ = 1 N, F₂ = 3 N đặt tại A và B cách nhau 40 cm. Phải đặt một lực duy nhất bằng bao nhiêu, cách A bao nhiêu để thay thế?",
+"en": [
+"1 N and 3 N, 40 cm apart. Find the single equivalent force and its position.",
+"",
+""
+],
+"sol": "<p>F=1+3=4 N</p><p>OA=<span class=\"fr\"><span>40×3</span><span>4</span></span>=30 cm</p><p><b>Đáp số:</b> F = 4 N, đặt cách A 30 cm</p>",
+"hint": "Cộng hai lực rồi tìm OA."
+}
+],
+"quiz": [
+{
+"q": "Trong thí nghiệm, lực kế thay thế phải kéo dây cao su",
+"o": [
+"dài hơn O",
+"ngắn hơn O",
+"đến đúng điểm O",
+"vuông góc với bảng"
+],
+"a": 2,
+"e": "Cùng tác dụng.",
+"en": [
+"The single balance must pull the band",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hợp lực của hai lực song song cùng chiều có độ lớn",
+"o": [
+"F₁ + F₂",
+"|F₁ − F₂|",
+"√(F₁² + F₂²)",
+"F₁·F₂"
+],
+"a": 0,
+"e": "Tổng.",
+"en": [
+"Resultant of like parallel forces:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Điểm đặt của hợp lực hai lực song song cùng chiều",
+"o": [
+"gần lực nhỏ hơn",
+"gần lực lớn hơn",
+"luôn ở chính giữa",
+"nằm ngoài đoạn AB"
+],
+"a": 1,
+"e": "Tỉ lệ nghịch.",
+"en": [
+"The line of the resultant lies",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để giảm sai số ngẫu nhiên ta nên",
+"o": [
+"đo nhiều lần và lấy trung bình",
+"đo một lần thật nhanh",
+"làm tròn mạnh số liệu",
+"bỏ số liệu khác ý muốn"
+],
+"a": 0,
+"e": "Đo lặp.",
+"en": [
+"To reduce random error,",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "F₁ = 1 N, F₂ = 3 N song song cùng chiều, AB = 40 cm. OA bằng",
+"o": [
+"10 cm",
+"20 cm",
+"25 cm",
+"30 cm"
+],
+"a": 3,
+"e": "40 × 3/4.",
+"en": [
+"1 N, 3 N, AB = 40 cm, OA =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 25,
+"qs": [
+{
+"q": "Hợp lực của hai lực đồng quy được xác định theo",
+"o": [
+"quy tắc cộng số học",
+"quy tắc hình bình hành",
+"quy tắc nắm tay phải",
+"định luật bảo toàn"
+],
+"a": 1,
+"e": "Mục I.2.",
+"en": [
+"The resultant of two concurrent forces is found by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Các lực tác dụng vào vật là cân bằng khi",
+"o": [
+"chúng cùng chiều",
+"chúng cùng độ lớn",
+"hợp lực bằng 0",
+"vật chuyển động nhanh dần"
+],
+"a": 2,
+"e": "(13.2).",
+"en": [
+"Forces are balanced when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Quán tính là tính chất",
+"o": [
+"bảo toàn trạng thái đứng yên hay chuyển động",
+"làm vật luôn đứng yên",
+"làm vật chuyển động nhanh dần",
+"chỉ có ở vật nặng"
+],
+"a": 0,
+"e": "Mục III.1.",
+"en": [
+"Inertia is the property of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xe rẽ nhanh sang trái thì hành khách có xu hướng nghiêng sang",
+"o": [
+"trái",
+"phía trước",
+"phải",
+"phía sau"
+],
+"a": 2,
+"e": "Giữ hướng đi cũ.",
+"en": [
+"When a car turns sharply left, passengers lean",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Gia tốc của vật",
+"o": [
+"cùng hướng với hợp lực",
+"ngược hướng với hợp lực",
+"cùng hướng với vận tốc",
+"vuông góc với hợp lực"
+],
+"a": 0,
+"e": "Định luật 2.",
+"en": [
+"The acceleration of an object",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khối lượng không đổi, hợp lực tăng gấp ba thì gia tốc",
+"o": [
+"tăng gấp ba",
+"giảm ba lần",
+"tăng gấp chín",
+"không đổi"
+],
+"a": 0,
+"e": "a tỉ lệ thuận F.",
+"en": [
+"Same mass, triple the force: the acceleration",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Biểu thức đúng là",
+"o": [
+"F⃗<sub>AB</sub>=F⃗<sub>BA</sub>",
+"F⃗<sub>AB</sub>=2F⃗<sub>BA</sub>",
+"F⃗<sub>AB</sub>=−F⃗<sub>BA</sub>",
+"F⃗<sub>AB</sub>=0"
+],
+"a": 2,
+"e": "Hai lực trực đối.",
+"en": [
+"The correct expression is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Một người 50 kg đẩy tường bằng lực 100 N trên sân băng. Gia tốc của người là",
+"o": [
+"2 m/s²",
+"0,5 m/s²",
+"5 m/s²",
+"0 m/s²"
+],
+"a": 0,
+"e": "100/50.",
+"en": [
+"A 50 kg skater pushes a wall with 100 N: a =",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trọng lực là",
+"o": [
+"lực hút của vật lên Trái Đất",
+"lực hấp dẫn Trái Đất tác dụng lên vật",
+"lực đàn hồi của mặt đỡ",
+"một loại lực ma sát"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Weight is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực căng của dây có phương",
+"o": [
+"thẳng đứng",
+"nằm ngang",
+"trùng với sợi dây",
+"vuông góc với dây"
+],
+"a": 2,
+"e": "Mục II.",
+"en": [
+"Tension acts",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực ma sát nghỉ xuất hiện khi",
+"o": [
+"vật đang trượt",
+"vật có xu hướng trượt nhưng chưa trượt",
+"vật lăn",
+"vật rơi tự do"
+],
+"a": 1,
+"e": "Mục I.",
+"en": [
+"Static friction appears when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Áp lực tăng gấp đôi thì lực ma sát trượt",
+"o": [
+"không đổi",
+"giảm một nửa",
+"tăng gấp đôi",
+"tăng gấp bốn"
+],
+"a": 2,
+"e": "F = μN.",
+"en": [
+"Double the normal force: friction",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chất lưu gồm",
+"o": [
+"chỉ chất lỏng",
+"chất lỏng và chất khí",
+"chất rắn và lỏng",
+"chỉ chất khí"
+],
+"a": 1,
+"e": "Mục I.",
+"en": [
+"Fluids include",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lực đẩy Archimedes được tính bằng",
+"o": [
+"F<sub>A</sub>=m g",
+"F<sub>A</sub>=ρ g V",
+"F<sub>A</sub>=μ N",
+"F<sub>A</sub>=ρ <span class=\"fr\"><span>V</span><span>g</span></span>"
+],
+"a": 1,
+"e": "Công thức.",
+"en": [
+"Upthrust is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bước đầu tiên khi giải bài toán động lực học là",
+"o": [
+"tính gia tốc ngay",
+"chọn vật và vẽ các lực tác dụng lên nó",
+"áp dụng công thức vận tốc",
+"đo thời gian"
+],
+"a": 1,
+"e": "Mục I.",
+"en": [
+"The first step is to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai vật nối bằng dây không dãn thì",
+"o": [
+"có gia tốc khác nhau",
+"có cùng độ lớn gia tốc",
+"có lực căng bằng 0",
+"không chịu lực căng"
+],
+"a": 1,
+"e": "Dây không dãn.",
+"en": [
+"Two bodies joined by an inextensible string",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Moment lực đối với một trục quay đặc trưng cho",
+"o": [
+"tác dụng kéo vật",
+"tác dụng làm quay",
+"tác dụng nén",
+"khối lượng của vật"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"The moment of a force describes its",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ngẫu lực là hai lực",
+"o": [
+"song song, ngược chiều, bằng nhau, khác giá, cùng tác dụng vào một vật",
+"song song, cùng chiều, bằng nhau",
+"cùng giá, ngược chiều, bằng nhau",
+"đặt vào hai vật khác nhau"
+],
+"a": 0,
+"e": "Định nghĩa.",
+"en": [
+"A couple consists of two forces that are",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dụng cụ đo độ lớn của lực là",
+"o": [
+"cân đồng hồ",
+"lực kế",
+"thước đo góc",
+"đồng hồ bấm giây"
+],
+"a": 1,
+"e": "Lực kế.",
+"en": [
+"Force is measured with a",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "F₁ = 2 N tại A, F₂ = 2 N tại B (cùng chiều), AB = 20 cm. Điểm đặt hợp lực cách A",
+"o": [
+"0 cm",
+"5 cm",
+"10 cm",
+"20 cm"
+],
+"a": 2,
+"e": "Ở giữa.",
+"en": [
+"Equal forces, AB = 20 cm:",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -3894,6 +6811,134 @@ Object.assign(VIDEOS, {
 "t": "Thí nghiệm “Thợ săn và con khỉ” (UW-Madison)",
 "en": "The monkey and hunter demonstration",
 "n": "Vì sao viên đạn vẫn trúng con khỉ đang rơi?",
+"ne": ""
+}
+],
+"103.1": [
+{
+"id": "RwoIq6TB1rw",
+"t": "Vật lí 10 KNTT – Bài 13: Tổng hợp và phân tích lực. Cân bằng lực",
+"en": "Lesson video: adding and resolving forces",
+"n": "Hợp lực của hai lực đồng quy được dựng thế nào?",
+"ne": ""
+},
+{
+"id": "UXgQ55VfrB8",
+"t": "Thí nghiệm kiểm tra quy tắc tổng hợp hai lực đồng quy",
+"en": "Experiment: resultant of two concurrent forces",
+"n": "Lực kế tổng hợp chỉ giá trị bao nhiêu so với đường chéo hình bình hành?",
+"ne": ""
+}
+],
+"103.2": [
+{
+"id": "P6tHLzw0uSk",
+"t": "Newton’s First Law: the tablecloth trick – giật khăn trải bàn",
+"en": "The tablecloth trick",
+"n": "Vì sao bát đĩa gần như đứng yên khi giật khăn thật nhanh?",
+"ne": ""
+},
+{
+"id": "TPjLWvDCA_8",
+"t": "Tablecloth pull – quay chậm",
+"en": "Tablecloth pull in slow motion",
+"n": "Khăn chuyển động ra sao so với các vật đặt trên nó?",
+"ne": ""
+}
+],
+"103.3": [
+{
+"id": "jTJteJ94xaM",
+"t": "Dynamics demo: cart with hanging mass – xe lăn kéo bởi quả nặng",
+"en": "Cart pulled by a hanging mass",
+"n": "Gia tốc thay đổi ra sao khi tăng quả nặng hoặc tăng khối lượng xe?",
+"ne": ""
+}
+],
+"103.4": [
+{
+"id": "iV3NXFkdUyw",
+"t": "Balloon rocket – tên lửa bóng bay (định luật 3 Newton)",
+"en": "Balloon rocket",
+"n": "Khí thoát ra phía nào, bóng chạy phía nào?",
+"ne": ""
+},
+{
+"id": "m6NnMQGQYDc",
+"t": "Arbor Scientific – trực thăng bóng bay (định luật 3 Newton)",
+"en": "Balloon helicopter",
+"n": "Vì sao cánh quạt quay được khi khí phụt ra?",
+"ne": ""
+}
+],
+"103.6": [
+{
+"id": "ej1Y4wx0F3g",
+"t": "Vernier – Static and kinetic friction, đo bằng cảm biến lực",
+"en": "Static and kinetic friction",
+"n": "Lực kéo lớn nhất xuất hiện lúc nào? Trước hay sau khi vật trượt?",
+"ne": ""
+},
+{
+"id": "pEPlDRYLvgE",
+"t": "Áp lực ảnh hưởng thế nào đến ma sát nghỉ và ma sát trượt",
+"en": "How the normal force affects friction",
+"n": "Đặt thêm quả nặng thì lực ma sát thay đổi ra sao?",
+"ne": ""
+}
+],
+"103.7": [
+{
+"id": "jS7H5P_8b9s",
+"t": "Vật lí 10 KNTT – Bài 19: Lực cản và lực nâng",
+"en": "Lesson video: drag and lift",
+"n": "Lực cản phụ thuộc những yếu tố nào?",
+"ne": ""
+},
+{
+"id": "q2Rf6rvcYp4",
+"t": "Free fall and terminal velocity – người nhảy dù",
+"en": "Free fall and terminal velocity",
+"n": "Vì sao người nhảy dù ngừng tăng tốc?",
+"ne": ""
+},
+{
+"id": "CT5oMBN5W5M",
+"t": "How airplane wings generate lift – lực nâng cánh máy bay",
+"en": "How wings generate lift",
+"n": "Dòng khí quanh cánh tạo lực hướng lên thế nào?",
+"ne": ""
+}
+],
+"103.9": [
+{
+"id": "d7tX37j-iHU",
+"t": "Balance a seesaw using moments – cân bằng bập bênh",
+"en": "Balancing a seesaw",
+"n": "Dự đoán vị trí ngồi để bập bênh cân bằng trước khi video công bố.",
+"ne": ""
+},
+{
+"id": "noGJLZxPUGM",
+"t": "Vật lí 10 KNTT – Bài 21: Moment lực. Cân bằng của vật rắn",
+"en": "Lesson video",
+"n": "Ghi lại công thức moment và ví dụ về ngẫu lực.",
+"ne": ""
+}
+],
+"103.10": [
+{
+"id": "BuCdU024NmM",
+"t": "Vật lí 10 KNTT – Bài 22: Thực hành tổng hợp lực",
+"en": "Lesson video",
+"n": "Ghi lại các bước đo và những chỗ dễ gây sai số.",
+"ne": ""
+},
+{
+"id": "UXgQ55VfrB8",
+"t": "Thí nghiệm kiểm tra quy tắc tổng hợp hai lực đồng quy",
+"en": "Concurrent forces experiment",
+"n": "So sánh cách làm trong video với bộ dụng cụ của trường.",
 "ne": ""
 }
 ]

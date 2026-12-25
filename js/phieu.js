@@ -2,7 +2,8 @@
 const PHIEU = [
   ...[[1, 4], [2, 4], [3, 4], [4, 3]].flatMap(([c, n]) => Array.from({ length: n }, (_, i) => ({ f: `docs/phieu/k11_c${c}_b${i + 1}.pdf`, grade: 11, ch: c, les: `${c}.${i + 1}` }))),
   ...[1, 2, 3].map(b => ({ f: `docs/phieu/k10_c1_b${b}.pdf`, grade: 10, ch: 1, les: `101.${b}` })),
-  ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map(b => ({ f: `docs/phieu/k10_c2_b${b}.pdf`, grade: 10, ch: 2, les: `102.${b}` }))
+  ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map(b => ({ f: `docs/phieu/k10_c2_b${b}.pdf`, grade: 10, ch: 2, les: `102.${b}` })),
+  ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(b => ({ f: `docs/phieu/k10_c3_b${b}.pdf`, grade: 10, ch: 3, les: `103.${b}` }))
 ];
 const PHIEU_ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 const phieuTitle = p => { const l = typeof findLesson === 'function' && findLesson(p.les); return `Chương ${PHIEU_ROMAN[p.ch]} – Bài ${p.les.split('.')[1]}${l ? ': ' + l.title : ''}`; };
