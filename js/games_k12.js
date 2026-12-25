@@ -271,6 +271,61 @@
       { vi: 'Máy lí tưởng cấp đèn 24 W từ 220 V. I₁ = ?', en: 'Primary current.', t: 'P 24 W · U₁ 220 V', u: ['I₁', 0, 1, .01, 'A'], sol: [.11], tol: .005 }
     ], draw: magDraw('🛠️') });
 
-  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37'];
+  /* ===== Chương IV – Vật lí hạt nhân (h41…h45, bài 124.1 … 124.5) ===== */
+  const nucDraw = icon => (c, lv, v, p) => { const q = p === null ? 0 : p; head(c, lv.t);
+    for (let i = 0; i < 14; i++) { const a = i * 2.4, d = 14 * Math.sqrt(i); c.beginPath(); c.arc(480 + d * Math.cos(a), 260 + d * Math.sin(a), 17, 0, 7); c.fillStyle = i % 2 ? '#2563eb' : '#e11d48'; c.fill(); }
+    for (let i = 0; i < 3; i++) { const a = -2.6 + i * 1.3, d = 90 + q * 170; GK.txt(c, '✦', 480 + d * Math.cos(a), 260 + d * Math.sin(a), { a: 'center', s: 30, c: '#f59e0b' }); }
+    GK.txt(c, icon, 790, 290, { a: 'center', s: 70 }); big(c, lv, v, 480, 455); };
+
+  sorter('h41', { lesson: '124.1', icon: '⚛️', title: 'Thợ xếp hạt nhân', desc: 'Nhận biết nucleon, đồng vị, kí hiệu hạt nhân.',
+    en: ['Nucleus sorter', 'Nucleons, isotopes and notation.'],
+    tip: '<p>Hạt nhân gồm Z proton và A − Z neutron. Đồng vị: cùng Z, khác A.</p>',
+    levels: [
+      { vi: 'Hạt này là <b>nucleon</b> hay không?', en: 'Nucleon or not?', cats: ['Nucleon', 'Không phải'], items: [['proton', 0], ['neutron', 0], ['electron', 1], ['photon', 1], ['positron', 1]] },
+      { vi: 'Cặp này là <b>đồng vị</b>?', en: 'Isotopes?', cats: ['Đồng vị', 'Không'], items: [['¹²C và ¹⁴C', 0], ['¹H và ³H', 0], ['¹⁴C và ¹⁴N', 1], ['²³⁵U và ²³⁸U', 0], ['⁴He và ³H', 1], ['³⁵Cl và ³⁷Cl', 0]] },
+      { vi: 'Hạt nhân có bao nhiêu <b>neutron</b>?', en: 'How many neutrons?', cats: ['6', '8', '146'], items: [['¹²C (Z = 6)', 0], ['¹⁴C (Z = 6)', 1], ['²³⁸U (Z = 92)', 2], ['¹⁶O (Z = 8)', 1], ['¹¹B (Z = 5)', 0]] }
+    ] });
+
+  calc('h42', { lesson: '124.2', icon: '💥', title: 'Lò năng lượng', desc: 'Độ hụt khối, năng lượng liên kết.', en: ['Energy forge', 'Mass defect and binding energy.'], act: '🔥 Phản ứng / React', dur: 1.5,
+    tip: '<p>E = Δm × 931,5 MeV (Δm tính bằng amu). Năng lượng liên kết riêng = E/A.</p>',
+    levels: [
+      { vi: 'Δm = 0,02 amu. E = ?', en: 'Find E.', t: 'Δm = 0,02 amu', u: ['E', 0, 40, .1, 'MeV'], sol: [18.6], tol: .11 },
+      { vi: 'E liên kết = 28,3 MeV, A = 4. Năng lượng liên kết riêng?', en: 'Per nucleon?', t: '28,3 MeV · A = 4', u: ['ε', 0, 10, .1, 'MeV'], sol: [7.1], tol: .11 },
+      { vi: '²³⁵U + n → ¹⁴⁴Ba + ⁸⁹Kr + y n. y = ?', en: 'Balance A.', t: '235 + 1 = 144 + 89 + y', u: ['y', 0, 8, 1, ''], sol: [3], tol: 0 },
+      { vi: '²⁷₁₃Al + α → X + n. Số proton của X?', en: 'Balance Z.', t: '13 + 2 = Z + 0', u: ['Z', 0, 30, 1, ''], sol: [15], tol: 0 },
+      { vi: 'Phân hạch 20 hạt ²³⁵U, mỗi hạt 200 MeV. Tổng năng lượng?', en: 'Total energy.', t: '20 × 200 MeV', u: ['E', 0, 10, .5, 'GeV'], sol: [4], tol: 0 }
+    ], draw: nucDraw('🔋') });
+
+  calc('h43', { lesson: '124.3', icon: '☢️', title: 'Đồng hồ phóng xạ', desc: 'Định luật phóng xạ và chu kì bán rã.', en: ['Decay clock', 'Half-life problems.'], act: '⏱ Chờ / Wait', dur: 1.6,
+    tip: '<p>Sau mỗi chu kì T, số hạt còn lại một nửa. N = N₀·2^(−t/T).</p>',
+    levels: [
+      { vi: 'T = 5 ngày. Sau 20 ngày còn bao nhiêu %?', en: 'Percent left?', t: 'T = 5 d · t = 20 d', u: ['còn', 0, 100, .25, '%'], sol: [6.25], tol: .001 },
+      { vi: 'Độ phóng xạ 800 → 100 Bq sau 30 phút. T = ?', en: 'Half-life?', t: '800 → 100 Bq · 30 min', u: ['T', 0, 30, 1, 'phút'], sol: [10], tol: 0 },
+      { vi: '¹⁴C còn 25 % (T = 5 730 năm). Tuổi mẫu?', en: 'Age of the sample.', t: 'còn 25 % · T 5 730 năm', u: ['t', 0, 20000, 10, 'năm'], sol: [11460], tol: 0 },
+      { vi: '²²⁶Ra phân rã α. Số khối hạt nhân con?', en: 'Daughter A.', t: '²²⁶Ra → X + α', u: ['A', 200, 240, 1, ''], sol: [222], tol: 0 },
+      { vi: '16 triệu hạt, T = 2 h. Sau 8 h đã phân rã bao nhiêu triệu?', en: 'Decayed?', t: '16·10⁶ · T 2 h · 8 h', u: ['ΔN', 0, 16, 1, 'triệu'], sol: [15], tol: 0 }
+    ], draw: nucDraw('⏳') });
+
+  calc('h44', { lesson: '124.4', icon: '🏭', title: 'Kĩ sư hạt nhân', desc: 'Nhà máy điện và an toàn bức xạ.', en: ['Nuclear engineer', 'Power stations and safety.'], act: '⚙ Vận hành / Run', dur: 1.6,
+    tip: '<p>Hiệu suất = công suất điện / công suất nhiệt. Cường độ tỉ lệ nghịch bình phương khoảng cách.</p>',
+    levels: [
+      { vi: 'Nhiệt 3 000 MW, điện 1 050 MW. Hiệu suất?', en: 'Efficiency?', t: '1 050 / 3 000', u: ['H', 0, 100, 1, '%'], sol: [35], tol: 0 },
+      { vi: 'Cường độ ở 2 m là 36 đơn vị. Ở 6 m là?', en: 'Inverse square.', t: '2 m → 6 m', u: ['I', 0, 40, 1, ''], sol: [4], tol: 0 },
+      { vi: 'Lớp chì giảm một nửa dày 1,5 cm. Để còn 1/8 cần dày?', en: 'Shielding.', t: '1/8 = (1/2)³', u: ['d', 0, 10, .5, 'cm'], sol: [4.5], tol: .001 },
+      { vi: 'Đồng vị T = 6 giờ. Sau 24 giờ còn bao nhiêu %?', en: 'Tracer left?', t: 'T 6 h · t 24 h', u: ['còn', 0, 100, .25, '%'], sol: [6.25], tol: .001 },
+      { vi: 'Lò dùng 3 kg ²³⁵U mỗi ngày. Trong 30 ngày dùng?', en: 'Fuel used.', t: '3 kg/ngày × 30', u: ['m', 0, 200, 5, 'kg'], sol: [90], tol: 0 }
+    ], draw: nucDraw('🏭') });
+
+  calc('h45', { lesson: '124.5', icon: '🧪', title: 'Thử thách hạt nhân', desc: 'Bài toán tổng hợp về hạt nhân.', en: ['Nuclear challenge', 'Mixed nuclear problems.'], act: '🚀 Kiểm tra / Test', dur: 1.5,
+    tip: '<p>Cân bằng A, Z; xét t/T trước; 1 amu ↔ 931,5 MeV.</p>',
+    levels: [
+      { vi: '⁶₃Li + n → ³₁H + X. Số nucleon của X?', en: 'Find A of X.', t: '6 + 1 = 3 + A', u: ['A', 0, 10, 1, ''], sol: [4], tol: 0 },
+      { vi: '40 g chất phóng xạ, T = 8 ngày. Sau 32 ngày còn?', en: 'Mass left.', t: '40 g · 4 chu kì', u: ['m', 0, 40, .5, 'g'], sol: [2.5], tol: .001 },
+      { vi: '²³⁸U → ²⁰⁶Pb. Số phân rã α?', en: 'Alpha decays.', t: '(238 − 206) / 4', u: ['α', 0, 12, 1, ''], sol: [8], tol: 0 },
+      { vi: 'Tiếp theo (Z: 92 → 82), số phân rã β⁻?', en: 'Beta decays.', t: '82 = 92 − 2·8 + x', u: ['β', 0, 12, 1, ''], sol: [6], tol: 0 },
+      { vi: 'Độ phóng xạ còn 1/32 sau 50 phút. T = ?', en: 'Half-life?', t: '1/32 = (1/2)⁵ · 50 min', u: ['T', 0, 30, 1, 'phút'], sol: [10], tol: 0 }
+    ], draw: nucDraw('🎯') });
+
+  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37', 'h41', 'h42', 'h43', 'h44', 'h45'];
   window.K12_SELFTEST = () => window.K12_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();

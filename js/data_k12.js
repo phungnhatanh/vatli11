@@ -6730,6 +6730,1693 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 124,
+"grade": 12,
+"n": 4,
+"color": "#7c3aed",
+"icon": "⚛️",
+"title": "Vật lí hạt nhân",
+"en": "Nuclear physics",
+"desc": "Cấu trúc hạt nhân, năng lượng liên kết, phóng xạ, phân hạch, nhiệt hạch và ứng dụng.",
+"lessons": [
+{
+"id": "124.1",
+"title": "Cấu trúc hạt nhân",
+"sim": null,
+"phet": [
+[
+"Tán xạ Rutherford · Rutherford scattering",
+"rutherford-scattering",
+"Đổi năng lượng hạt α và số proton, quan sát quỹ đạo."
+],
+[
+"Đồng vị · Isotopes",
+"isotopes-and-atomic-mass",
+"Thêm neutron, xem đồng vị bền hay không."
+]
+],
+"en": {
+"title": "The structure of the nucleus",
+"sum": "Alpha scattering shows that the atom has a tiny, dense, positive nucleus. A nucleus contains Z protons and A minus Z neutrons. Isotopes share Z but differ in A. Its radius grows with the cube root of A.",
+"vocab": [
+[
+"hạt nhân",
+"nucleus"
+],
+[
+"proton",
+"proton"
+],
+[
+"neutron",
+"neutron"
+],
+[
+"nucleon",
+"nucleon"
+],
+[
+"số hiệu nguyên tử",
+"proton number"
+],
+[
+"số khối",
+"nucleon number"
+],
+[
+"đồng vị",
+"isotope"
+],
+[
+"tán xạ",
+"scattering"
+],
+[
+"hạt alpha",
+"alpha particle"
+],
+[
+"đơn vị khối lượng nguyên tử",
+"atomic mass unit"
+],
+[
+"điện tích",
+"charge"
+],
+[
+"bán kính",
+"radius"
+],
+[
+"khối lượng riêng",
+"density"
+],
+[
+"lá vàng",
+"gold foil"
+]
+]
+},
+"goal": "Tán xạ hạt α; proton, neutron; đồng vị; bán kính hạt nhân.",
+"html": "<div class=\"prose\">\n<h3>1. Phát hiện hạt nhân</h3><p>Tán xạ hạt α: nguyên tử gần như rỗng, điện tích dương tập trung ở <b>hạt nhân</b>.</p>\n<h3>2. Cấu tạo</h3><p>Hạt nhân X (số khối A, số hiệu Z) gồm Z proton và A − Z neutron. Đồng vị: cùng Z, khác A.</p>\n<h3>3. Khối lượng, kích thước</h3><p>1 amu ≈ 1,66054·10⁻²⁷ kg; R = 1,2·10⁻¹⁵·A<sup>1/3</sup> m.</p></div>",
+"ex": [
+{
+"q": "Hạt nhân ²³⁸₉₂U có bao nhiêu proton, neutron?",
+"en": [
+"How many protons and neutrons are in ²³⁸₉₂U?",
+"",
+""
+],
+"sol": "<p>Z=92</p><p>N=A−Z=238−92=146</p><p><b>Đáp số:</b> 92 proton; 146 neutron</p>",
+"hint": "N = A − Z."
+},
+{
+"q": "Tính bán kính hạt nhân ²⁷₁₃Al.",
+"en": [
+"Find the radius of the ²⁷₁₃Al nucleus.",
+"",
+""
+],
+"sol": "<p>R=1,2·10<sup>-15</sup>·27<sup><span class=\"fr\"><span>1</span><span>3</span></span></sup></p><p>R=3,6·10<sup>-15</sup> m</p><p><b>Đáp số:</b> R = 3,6·10⁻¹⁵ m</p>",
+"hint": "Căn bậc ba của 27."
+},
+{
+"q": "Trong 1 g cacbon ¹²₆C có bao nhiêu proton? (N<sub>A</sub> = 6,022·10²³ /mol)",
+"en": [
+"How many protons are in 1 g of ¹²₆C?",
+"",
+""
+],
+"sol": "<p>Số mol 1/12; mỗi hạt nhân có 6 proton.</p><p>N<sub>p</sub>=(<span class=\"fr\"><span>1</span><span>12</span></span>)×6,022·10<sup>23</sup>×6≈3,01·10<sup>23</sup></p><p><b>Đáp số:</b> Khoảng 3,01·10²³ proton</p>",
+"hint": "Đổi ra mol."
+},
+{
+"q": "Đổi khối lượng proton 1,67262·10⁻²⁷ kg ra amu.",
+"en": [
+"Convert the proton mass to amu.",
+"",
+""
+],
+"sol": "<p>m=<span class=\"fr\"><span>1,67262</span><span>1,66054</span></span>≈1,00728 amu</p><p><b>Đáp số:</b> m ≈ 1,00728 amu</p>",
+"hint": "Chia cho 1 amu."
+},
+{
+"q": "Clo tự nhiên gồm 75,8 % ³⁵Cl và 24,2 % ³⁷Cl. Tính khối lượng nguyên tử trung bình (lấy xấp xỉ bằng số khối).",
+"en": [
+"Natural chlorine: 75.8 % ³⁵Cl, 24.2 % ³⁷Cl. Mean atomic mass?",
+"",
+""
+],
+"sol": "<p>M=35×0,758+37×0,242≈35,5 amu</p><p><b>Đáp số:</b> Khoảng 35,5 amu</p>",
+"hint": "Trung bình theo tỉ lệ."
+},
+{
+"q": "So sánh bán kính hạt nhân ¹⁹⁷Au và ⁴He.",
+"en": [
+"Compare the radii of ¹⁹⁷Au and ⁴He.",
+"",
+""
+],
+"sol": "<p>R tỉ lệ với căn bậc ba của A.</p><p>(<span class=\"fr\"><span>197</span><span>4</span></span>)<sup><span class=\"fr\"><span>1</span><span>3</span></span></sup>≈3,67</p><p><b>Đáp số:</b> Gấp khoảng 3,67 lần</p>",
+"hint": "R tỉ lệ căn bậc ba A."
+}
+],
+"quiz": [
+{
+"q": "Hạt nhân được cấu tạo từ",
+"o": [
+"proton và electron",
+"proton và neutron",
+"neutron và electron",
+"chỉ có proton"
+],
+"a": 1,
+"e": "Nucleon.",
+"en": [
+"A nucleus is made of",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Số neutron của hạt nhân ⁵⁶₂₆Fe là",
+"o": [
+"30",
+"26",
+"56",
+"82"
+],
+"a": 0,
+"e": "56 − 26.",
+"en": [
+"Neutrons in ⁵⁶₂₆Fe",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hai hạt nhân đồng vị có cùng",
+"o": [
+"số neutron",
+"số khối",
+"số proton",
+"khối lượng"
+],
+"a": 2,
+"e": "Cùng Z.",
+"en": [
+"Isotopes have the same",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thí nghiệm tán xạ hạt α chứng tỏ",
+"o": [
+"electron nằm trong hạt nhân",
+"nguyên tử đặc đều",
+"nguyên tử có hạt nhân nhỏ, mang điện dương",
+"neutron mang điện"
+],
+"a": 2,
+"e": "Rutherford.",
+"en": [
+"Alpha scattering shows",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bán kính hạt nhân tỉ lệ với",
+"o": [
+"số khối",
+"căn bậc ba của số khối",
+"bình phương số khối",
+"căn bậc hai của số proton"
+],
+"a": 1,
+"e": "R tỉ lệ với ∛A.",
+"en": [
+"Nuclear radius is proportional to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "124.2",
+"title": "Phản ứng hạt nhân. Năng lượng liên kết",
+"sim": null,
+"phet": [
+[
+"Dựng hạt nhân · Build a nucleus",
+"build-a-nucleus",
+"Thêm proton, neutron và quan sát hạt nhân bền."
+],
+[
+"Đồng vị · Isotopes",
+"isotopes-and-atomic-mass",
+"So sánh khối lượng các đồng vị."
+]
+],
+"en": {
+"title": "Nuclear reactions and binding energy",
+"sum": "Nucleon number and charge are conserved in nuclear reactions. The mass defect times c squared gives the binding energy. Binding energy per nucleon peaks near iron-56, so both fission of heavy nuclei and fusion of light nuclei release energy.",
+"vocab": [
+[
+"phản ứng hạt nhân",
+"nuclear reaction"
+],
+[
+"bảo toàn",
+"conservation"
+],
+[
+"số khối",
+"nucleon number"
+],
+[
+"điện tích",
+"charge"
+],
+[
+"độ hụt khối",
+"mass defect"
+],
+[
+"năng lượng liên kết",
+"binding energy"
+],
+[
+"năng lượng liên kết riêng",
+"binding energy per nucleon"
+],
+[
+"phân hạch",
+"fission"
+],
+[
+"tổng hợp hạt nhân",
+"fusion"
+],
+[
+"phản ứng dây chuyền",
+"chain reaction"
+],
+[
+"neutron chậm",
+"slow neutron"
+],
+[
+"toả năng lượng",
+"release energy"
+],
+[
+"nhiệt độ rất cao",
+"very high temperature"
+],
+[
+"lực hạt nhân",
+"nuclear force"
+]
+]
+},
+"goal": "Bảo toàn số khối, điện tích; độ hụt khối; phân hạch, tổng hợp.",
+"html": "<div class=\"prose\">\n<h3>1. Phản ứng hạt nhân</h3><p>Bảo toàn số khối và điện tích.</p>\n<h3>2. Năng lượng liên kết</h3><p>Δm = Zmₚ + (A−Z)mₙ − m; E = Δm·c²; 1 amu ↔ 931,5 MeV.</p>\n<h3>3. Phân hạch, tổng hợp</h3><p>Hạt nặng vỡ ra hoặc hạt nhẹ kết hợp đều toả năng lượng.</p></div>",
+"ex": [
+{
+"q": "Hoàn thành phản ứng ⁴₂He + ¹⁴₇N → ¹⁷₈O + X. X là hạt gì?",
+"en": [
+"Complete ⁴He + ¹⁴N → ¹⁷O + X.",
+"",
+""
+],
+"sol": "<p>A: 4 + 14 = 17 + A nên A = 1.</p><p>Z: 2 + 7 = 8 + Z nên Z = 1.</p><p><b>Đáp số:</b> X là proton ¹₁H</p>",
+"hint": "Cân bằng A và Z."
+},
+{
+"q": "Tính năng lượng liên kết của ⁴₂He. Khối lượng theo amu: proton 1,00728; neutron 1,00866; hạt nhân heli 4,00150.",
+"en": [
+"Find the binding energy of ⁴He.",
+"",
+""
+],
+"sol": "<p>Δm=2×1,00728+2×1,00866−4,00150=0,03038 amu</p><p>E=0,03038×931,5≈28,3 MeV</p><p><b>Đáp số:</b> 28,3 MeV; 7,07 MeV/nucleon</p>",
+"hint": "Tính Δm trước."
+},
+{
+"q": "Hạt nhân ¹⁶₈O có khối lượng 15,99052 amu. Tính năng lượng liên kết riêng.",
+"en": [
+"The ¹⁶O nucleus has mass 15.99052 amu. Binding energy per nucleon?",
+"",
+""
+],
+"sol": "<p>Δm=8×1,00728+8×1,00866−15,99052=0,13700 amu</p><p>E<sub>r</sub>=<span class=\"fr\"><span>0,137×931,5</span><span>16</span></span>≈7,98 MeV</p><p><b>Đáp số:</b> 7,98 MeV/nucleon</p>",
+"hint": "Chia cho 16."
+},
+{
+"q": "Phân hạch hết 1 kg ²³⁵U toả bao nhiêu năng lượng, biết mỗi phân hạch toả 200 MeV?",
+"en": [
+"Energy from fissioning 1 kg of ²³⁵U at 200 MeV each?",
+"",
+""
+],
+"sol": "<p>N=(<span class=\"fr\"><span>1000</span><span>235</span></span>)×6,022·10<sup>23</sup>≈2,56·10<sup>24</sup></p><p>E=N×200×1,6·10<sup>-13</sup>≈8,2·10<sup>13</sup> J</p><p><b>Đáp số:</b> Khoảng 8,2·10¹³ J</p>",
+"hint": "Đổi ra số hạt."
+},
+{
+"q": "Khối lượng theo amu: đơteri 2,01355; triti 3,01550; heli 4,00150; neutron 1,00866. Tính năng lượng toả ra của phản ứng D + T.",
+"en": [
+"Energy released in D + T fusion?",
+"",
+""
+],
+"sol": "<p>Δm=2,01355+3,01550−4,00150−1,00866=0,01889 amu</p><p>E=0,01889×931,5≈17,6 MeV</p><p><b>Đáp số:</b> 17,6 MeV</p>",
+"hint": "Khối lượng trước trừ sau."
+},
+{
+"q": "²³⁵₉₂U + ¹₀n → ⁹⁵₄₂Mo + ¹³⁹₅₇La + 2 ¹₀n + x e⁻. Tìm x.",
+"en": [
+"Find the number x of electrons emitted.",
+"",
+""
+],
+"sol": "<p>Bảo toàn điện tích: 92 = 42 + 57 − x.</p><p>x=7</p><p><b>Đáp số:</b> x = 7</p>",
+"hint": "Bảo toàn điện tích."
+}
+],
+"quiz": [
+{
+"q": "Đại lượng KHÔNG được bảo toàn trong phản ứng hạt nhân là",
+"o": [
+"số nucleon",
+"điện tích",
+"khối lượng nghỉ",
+"năng lượng toàn phần"
+],
+"a": 2,
+"e": "Khối lượng nghỉ thay đổi.",
+"en": [
+"Not conserved",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Độ hụt khối là",
+"o": [
+"khối lượng electron",
+"khối lượng hạt nhân chia A",
+"tổng khối lượng proton",
+"hiệu giữa tổng khối lượng nucleon và khối lượng hạt nhân"
+],
+"a": 3,
+"e": "Định nghĩa.",
+"en": [
+"Mass defect is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hạt nhân càng bền khi",
+"o": [
+"số khối càng lớn",
+"năng lượng liên kết riêng càng lớn",
+"số neutron càng lớn",
+"độ hụt khối bằng 0"
+],
+"a": 1,
+"e": "Năng lượng liên kết riêng.",
+"en": [
+"A nucleus is more stable when",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phân hạch là phản ứng",
+"o": [
+"hai hạt nhân nhẹ kết hợp",
+"hạt nhân nặng vỡ thành các hạt nhân trung bình",
+"hạt nhân phát tia γ",
+"electron bị bứt ra"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Fission is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong lò phản ứng, hệ số nhân neutron được giữ",
+"o": [
+"k > 1",
+"k < 1",
+"k = 0",
+"k = 1"
+],
+"a": 3,
+"e": "Duy trì ổn định.",
+"en": [
+"In a reactor k is kept",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "124.3",
+"title": "Hiện tượng phóng xạ",
+"sim": null,
+"phet": [
+[
+"Dựng hạt nhân · Build a nucleus",
+"build-a-nucleus",
+"Tạo hạt nhân không bền và xem kiểu phân rã."
+],
+[
+"Đồng vị · Isotopes",
+"isotopes-and-atomic-mass",
+"Phân biệt đồng vị bền và không bền."
+]
+],
+"en": {
+"title": "Radioactivity",
+"sum": "Radioactive decay is spontaneous and random. Alpha particles are helium nuclei, beta particles are electrons or positrons, gamma rays are electromagnetic waves. N = N0 2^(-t/T) and the activity is H = lambda N. Protect yourself with distance, shielding and short exposure time.",
+"vocab": [
+[
+"phóng xạ",
+"radioactivity"
+],
+[
+"phân rã",
+"decay"
+],
+[
+"hạt nhân mẹ",
+"parent nucleus"
+],
+[
+"hạt nhân con",
+"daughter nucleus"
+],
+[
+"tia alpha",
+"alpha radiation"
+],
+[
+"tia beta",
+"beta radiation"
+],
+[
+"tia gamma",
+"gamma radiation"
+],
+[
+"chu kì bán rã",
+"half-life"
+],
+[
+"hằng số phóng xạ",
+"decay constant"
+],
+[
+"độ phóng xạ",
+"activity"
+],
+[
+"becơren",
+"becquerel"
+],
+[
+"ngẫu nhiên",
+"random"
+],
+[
+"đâm xuyên",
+"penetrating"
+],
+[
+"ion hoá",
+"ionise"
+]
+]
+},
+"goal": "Tia α, β, γ; định luật phóng xạ; độ phóng xạ; an toàn.",
+"html": "<div class=\"prose\">\n<h3>1. Ba loại tia</h3><p>α (⁴₂He), β (electron, positron), γ (sóng điện từ).</p>\n<h3>2. Định luật phóng xạ</h3><p>N = N₀·2<sup>−t/T</sup>; λ = ln2/T; H = λN (Bq).</p>\n<h3>3. An toàn</h3><p>Khoảng cách, che chắn, thời gian.</p></div>",
+"ex": [
+{
+"q": "Viết phương trình phân rã α của ²³⁵₉₂U.",
+"en": [
+"Write the alpha decay of ²³⁵₉₂U.",
+"",
+""
+],
+"sol": "<p>²³⁵₉₂U→²³¹₉₀Th+⁴₂He</p><p><b>Đáp số:</b> Hạt nhân con là ²³¹₉₀Th</p>",
+"hint": "A − 4, Z − 2."
+},
+{
+"q": "Đồng vị ¹⁵O sau 244 s có 75 % số hạt ban đầu đã phân rã. Tính chu kì bán rã.",
+"en": [
+"75 % of ¹⁵O has decayed after 244 s. Half-life?",
+"",
+""
+],
+"sol": "<p>Còn lại 25 % = (1/2)² nên t = 2T.</p><p>T=<span class=\"fr\"><span>244</span><span>2</span></span>=122 s</p><p><b>Đáp số:</b> T = 122 s</p>",
+"hint": "Còn 25 % = hai chu kì."
+},
+{
+"q": "¹⁸F có chu kì bán rã 110 phút. Sau bao lâu lượng ¹⁸F còn 10 %?",
+"en": [
+"¹⁸F half-life 110 min. When is 10 % left?",
+"",
+""
+],
+"sol": "<p>2<sup>−<span class=\"fr\"><span>t</span><span>T</span></span></sup>=0,1</p><p>t=T·log<sub>2</sub>10≈365 phút</p><p><b>Đáp số:</b> Khoảng 365 phút</p>",
+"hint": "Lấy log cơ số 2."
+},
+{
+"q": "Liều thuốc chứa ¹⁸F (T = 110 phút) có độ phóng xạ 1,0·10⁸ Bq. Tính số hạt ¹⁸F.",
+"en": [
+"Activity 1.0×10⁸ Bq of ¹⁸F. Number of nuclei?",
+"",
+""
+],
+"sol": "<p>λ=<span class=\"fr\"><span>0,693</span><span>110×60</span></span>≈1,05·10<sup>-4</sup> s⁻¹</p><p>N=<span class=\"fr\"><span>H</span><span>λ</span></span>≈9,5·10<sup>11</sup></p><p><b>Đáp số:</b> Khoảng 9,5·10¹¹ hạt</p>",
+"hint": "N = H/λ."
+},
+{
+"q": "Radon có T = 3,8 ngày. Sau 11,4 ngày còn lại bao nhiêu phần số hạt ban đầu?",
+"en": [
+"Radon T = 3.8 d. Fraction left after 11.4 d?",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>t</span><span>T</span></span>=<span class=\"fr\"><span>11,4</span><span>3,8</span></span>=3</p><p>N=<span class=\"fr\"><span>N<sub>0</sub></span><span>8</span></span></p><p><b>Đáp số:</b> Còn 1/8</p>",
+"hint": "t/T = 3."
+},
+{
+"q": "Mẫu gỗ cổ có tỉ lệ ¹⁴C còn 25 % so với cây sống (T = 5 730 năm). Tính tuổi mẫu.",
+"en": [
+"A wooden relic has 25 % of the living ¹⁴C level. Age?",
+"",
+""
+],
+"sol": "<p>t=2T=11460 năm</p><p><b>Đáp số:</b> Khoảng 11 460 năm</p>",
+"hint": "25 % là hai chu kì."
+}
+],
+"quiz": [
+{
+"q": "Tia α là dòng các hạt",
+"o": [
+"⁴₂He",
+"electron",
+"proton",
+"photon"
+],
+"a": 0,
+"e": "Hạt nhân helium.",
+"en": [
+"Alpha rays are",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tia đâm xuyên mạnh nhất là",
+"o": [
+"α",
+"γ",
+"β⁻",
+"β⁺"
+],
+"a": 1,
+"e": "γ.",
+"en": [
+"Most penetrating",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong phân rã β⁻, hạt nhân con có",
+"o": [
+"Z giảm 2, A giảm 4",
+"Z giảm 1, A không đổi",
+"Z và A không đổi",
+"Z tăng 1, A không đổi"
+],
+"a": 3,
+"e": "n → p + e⁻.",
+"en": [
+"In β⁻ decay the daughter has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hằng số phóng xạ λ và chu kì T liên hệ",
+"o": [
+"λ = ln 2 / T",
+"λ = T ln 2",
+"λ = 1 / T²",
+"λ = 2T"
+],
+"a": 0,
+"e": "Công thức.",
+"en": [
+"Relation",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sau thời gian 3T, số hạt còn lại là",
+"o": [
+"N₀/3",
+"N₀/8",
+"N₀/6",
+"N₀/9"
+],
+"a": 1,
+"e": "(1/2)³.",
+"en": [
+"After 3T",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "124.4",
+"title": "Công nghiệp hạt nhân",
+"sim": null,
+"phet": [
+[
+"Dựng hạt nhân · Build a nucleus",
+"build-a-nucleus",
+"Tìm hạt nhân không bền dùng làm đồng vị."
+],
+[
+"Đồng vị · Isotopes",
+"isotopes-and-atomic-mass",
+"So sánh các đồng vị."
+]
+],
+"en": {
+"title": "The nuclear industry",
+"sum": "A nuclear power station uses controlled fission to make steam that drives a turbine. Control rods absorb neutrons. Radiation is used for medical imaging and radiotherapy, plant breeding and food preservation.",
+"vocab": [
+[
+"lò phản ứng",
+"reactor"
+],
+[
+"thanh nhiên liệu",
+"fuel rod"
+],
+[
+"thanh điều khiển",
+"control rod"
+],
+[
+"chất làm chậm",
+"moderator"
+],
+[
+"chất tải nhiệt",
+"coolant"
+],
+[
+"bộ sinh hơi",
+"heat exchanger"
+],
+[
+"tua bin",
+"turbine"
+],
+[
+"chất thải phóng xạ",
+"radioactive waste"
+],
+[
+"đồng vị đánh dấu",
+"tracer"
+],
+[
+"xạ trị",
+"radiotherapy"
+],
+[
+"chiếu xạ",
+"irradiation"
+],
+[
+"khử trùng",
+"sterilisation"
+],
+[
+"đột biến",
+"mutation"
+],
+[
+"che chắn",
+"shielding"
+]
+]
+},
+"goal": "Nhà máy điện hạt nhân; y học hạt nhân; nông nghiệp, thực phẩm.",
+"html": "<div class=\"prose\">\n<h3>1. Điện hạt nhân</h3><p>Phân hạch có điều khiển → nhiệt → hơi → tua bin → máy phát.</p>\n<h3>2. Y học</h3><p>Chẩn đoán bằng đồng vị đánh dấu; xạ trị diệt tế bào ung thư.</p>\n<h3>3. Đời sống</h3><p>Tạo giống, đánh dấu phân bón, chiếu xạ thực phẩm.</p></div>",
+"ex": [
+{
+"q": "Nhà máy có công suất điện 1 000 MW, hiệu suất 33 %. Mỗi giây có bao nhiêu phân hạch (mỗi phân hạch 200 MeV = 3,2·10⁻¹¹ J)?",
+"en": [
+"1000 MW electric, 33 % efficient. Fissions per second?",
+"",
+""
+],
+"sol": "<p>P<sub>nhiệt</sub>=<span class=\"fr\"><span>1000</span><span>0,33</span></span>≈3030 MW</p><p>n=<span class=\"fr\"><span>3,03·10<sup>9</sup></span><span>3,2·10<sup>-11</sup></span></span>≈9,5·10<sup>19</sup></p><p><b>Đáp số:</b> Khoảng 9,5·10¹⁹ phân hạch mỗi giây</p>",
+"hint": "Tìm công suất nhiệt."
+},
+{
+"q": "Với số liệu ví dụ 1, mỗi ngày nhà máy tiêu thụ bao nhiêu kg ²³⁵U?",
+"en": [
+"Mass of ²³⁵U used per day?",
+"",
+""
+],
+"sol": "<p>N=9,47·10<sup>19</sup>×86400≈8,18·10<sup>24</sup></p><p>m=<span class=\"fr\"><span>N×235</span><span>6,022·10<sup>23</sup></span></span>≈3190 g</p><p><b>Đáp số:</b> Khoảng 3,2 kg</p>",
+"hint": "Nhân số giây trong ngày."
+},
+{
+"q": "1 kg ²³⁵U toả 8,2·10¹³ J. Cần đốt bao nhiêu tấn than (2,9·10⁷ J/kg) để có năng lượng đó?",
+"en": [
+"Coal equivalent of 1 kg of ²³⁵U?",
+"",
+""
+],
+"sol": "<p>m=<span class=\"fr\"><span>8,2·10<sup>13</sup></span><span>2,9·10<sup>7</sup></span></span>≈2,8·10<sup>6</sup> kg</p><p><b>Đáp số:</b> Khoảng 2 800 tấn than</p>",
+"hint": "Chia cho năng suất toả nhiệt."
+},
+{
+"q": "¹³¹I (T = 8 ngày) dùng điều trị bướu cổ. Sau 24 ngày lượng ¹³¹I còn bao nhiêu phần?",
+"en": [
+"¹³¹I, T = 8 d. Fraction after 24 d?",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>t</span><span>T</span></span>=3</p><p>N=<span class=\"fr\"><span>N<sub>0</sub></span><span>8</span></span></p><p><b>Đáp số:</b> Còn 1/8</p>",
+"hint": "t/T = 3."
+},
+{
+"q": "Cường độ bức xạ cách nguồn điểm 1 m là 8 đơn vị. Cách 4 m là bao nhiêu (bỏ qua hấp thụ)?",
+"en": [
+"Intensity 8 units at 1 m. At 4 m?",
+"",
+""
+],
+"sol": "<p>Cường độ tỉ lệ nghịch với bình phương khoảng cách.</p><p>I=<span class=\"fr\"><span>8</span><span>16</span></span>=0,5</p><p><b>Đáp số:</b> 0,5 đơn vị</p>",
+"hint": "Tỉ lệ nghịch bình phương."
+},
+{
+"q": "Mỗi 2 cm chì làm cường độ tia γ giảm một nửa. Cần dày bao nhiêu để còn 1/16?",
+"en": [
+"Half-value thickness 2 cm. Thickness for 1/16?",
+"",
+""
+],
+"sol": "<p>1/16 = (1/2)⁴ nên cần 4 lớp.</p><p>d=4×2=8 cm</p><p><b>Đáp số:</b> 8 cm</p>",
+"hint": "1/16 là bốn lần giảm nửa."
+}
+],
+"quiz": [
+{
+"q": "Nhà máy điện hạt nhân hiện nay dùng phản ứng",
+"o": [
+"tổng hợp hạt nhân",
+"phân rã γ",
+"phản ứng hoá học",
+"phân hạch có điều khiển"
+],
+"a": 3,
+"e": "Phân hạch.",
+"en": [
+"Power stations use",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thanh điều khiển trong lò có tác dụng",
+"o": [
+"sinh neutron",
+"hấp thụ neutron",
+"làm mát nước",
+"phát tia γ"
+],
+"a": 1,
+"e": "Điều chỉnh k.",
+"en": [
+"Control rods",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ưu điểm của điện hạt nhân là",
+"o": [
+"không có chất thải",
+"không phát thải trực tiếp CO₂",
+"chi phí xây dựng rất thấp",
+"không cần nước làm mát"
+],
+"a": 1,
+"e": "Phát thải thấp.",
+"en": [
+"An advantage",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đồng vị đánh dấu dùng trong chẩn đoán nên có",
+"o": [
+"chu kì bán rã ngắn",
+"chu kì bán rã hàng nghìn năm",
+"chỉ phát tia α",
+"không phóng xạ"
+],
+"a": 0,
+"e": "Giảm liều.",
+"en": [
+"A diagnostic tracer should have",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Thực phẩm sau khi chiếu xạ γ",
+"o": [
+"phát tia γ nhiều ngày",
+"độc và không ăn được",
+"không trở thành chất phóng xạ",
+"mất hết dinh dưỡng"
+],
+"a": 2,
+"e": "Chiếu xạ không gây nhiễm.",
+"en": [
+"Irradiated food",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+},
+{
+"id": "124.5",
+"title": "Bài tập về vật lí hạt nhân",
+"sim": null,
+"phet": [
+[
+"Dựng hạt nhân · Build a nucleus",
+"build-a-nucleus",
+"Ôn lại cân bằng proton, neutron."
+],
+[
+"Tán xạ Rutherford · Rutherford scattering",
+"rutherford-scattering",
+"Ôn thí nghiệm phát hiện hạt nhân."
+]
+],
+"en": {
+"title": "Nuclear physics problems",
+"sum": "Review of the chapter: balancing nuclear equations, binding energy, the decay law, activity and radiation safety.",
+"vocab": [
+[
+"số khối",
+"nucleon number"
+],
+[
+"năng lượng liên kết",
+"binding energy"
+],
+[
+"chu kì bán rã",
+"half-life"
+],
+[
+"độ phóng xạ",
+"activity"
+],
+[
+"phân hạch",
+"fission"
+],
+[
+"hạt nhân con",
+"daughter nucleus"
+],
+[
+"bảo toàn",
+"conservation"
+],
+[
+"xạ trị",
+"radiotherapy"
+],
+[
+"bảo dưỡng",
+"maintenance"
+],
+[
+"mẫu vật",
+"sample"
+],
+[
+"tuổi",
+"age"
+],
+[
+"che chắn",
+"shielding"
+],
+[
+"đồ thị",
+"graph"
+],
+[
+"hàm mũ",
+"exponential"
+]
+]
+},
+"goal": "Ôn công thức; phương trình, năng lượng, phóng xạ.",
+"html": "<div class=\"prose\">\n<h3>Công thức cần nhớ</h3><p>Bảo toàn A, Z; E = Δm·931,5 MeV; N = N₀·2<sup>−t/T</sup>; H = λN.</p>\n<h3>Lưu ý</h3><p>Đổi đơn vị thời gian; hạt nhẹ nhận phần lớn động năng.</p></div>",
+"ex": [
+{
+"q": "⁶⁰Co có T = 5,3 năm. Máy xạ trị cần hiệu chỉnh khi độ phóng xạ giảm 7 %. Sau bao lâu phải hiệu chỉnh?",
+"en": [
+"⁶⁰Co, T = 5.3 y. When has the activity fallen by 7 %?",
+"",
+""
+],
+"sol": "<p>2<sup>−<span class=\"fr\"><span>t</span><span>T</span></span></sup>=0,93</p><p>t=T·log<sub>2</sub>(<span class=\"fr\"><span>100</span><span>93</span></span>)≈0,55 năm</p><p><b>Đáp số:</b> Khoảng 6,7 tháng</p>",
+"hint": "Lấy log cơ số 2."
+},
+{
+"q": "Với máy trên, nguồn được thay khi độ phóng xạ giảm 50 %. Sau bao lâu phải thay?",
+"en": [
+"When must the source be replaced (50 % drop)?",
+"",
+""
+],
+"sol": "<p>Giảm 50 % đúng bằng một chu kì bán rã.</p><p>t=T=5,3 năm</p><p><b>Đáp số:</b> 5,3 năm</p>",
+"hint": "Một chu kì."
+},
+{
+"q": "²³⁵₉₂U hấp thụ neutron, vỡ thành ¹⁴⁰₅₈Ce, ⁹⁴₄₀Zr, x neutron và y electron. Tìm x, y.",
+"en": [
+"Fission into ¹⁴⁰Ce, ⁹⁴Zr, x neutrons and y electrons. Find x, y.",
+"",
+""
+],
+"sol": "<p>235+1=140+94+x → x=2</p><p>92=58+40−y → y=6</p><p><b>Đáp số:</b> x = 2; y = 6</p>",
+"hint": "Cân bằng A, Z."
+},
+{
+"q": "1 g ²¹⁰Po (T = 138 ngày) phân rã α thành ²⁰⁶Pb. Sau 276 ngày tạo ra bao nhiêu gam chì?",
+"en": [
+"1 g of ²¹⁰Po (T = 138 d). Mass of lead after 276 d?",
+"",
+""
+],
+"sol": "<p>Sau 2T có 3/4 số hạt Po đã phân rã.</p><p>m=0,75×(<span class=\"fr\"><span>206</span><span>210</span></span>)≈0,74 g</p><p><b>Đáp số:</b> Khoảng 0,74 g</p>",
+"hint": "Đã phân rã 3/4."
+},
+{
+"q": "Tính độ phóng xạ của 1 g ²²⁶Ra (T = 1 600 năm; 1 năm = 3,156·10⁷ s).",
+"en": [
+"Activity of 1 g of ²²⁶Ra?",
+"",
+""
+],
+"sol": "<p>N=<span class=\"fr\"><span>6,022·10<sup>23</sup></span><span>226</span></span>≈2,66·10<sup>21</sup></p><p>H=λN≈3,7·10<sup>10</sup> Bq</p><p><b>Đáp số:</b> Khoảng 3,7·10¹⁰ Bq (1 Ci)</p>",
+"hint": "H = λN."
+},
+{
+"q": "²²⁶Ra đứng yên phân rã α toả 4,84 MeV (bỏ qua γ). Tính động năng hạt α.",
+"en": [
+"²²⁶Ra at rest releases 4.84 MeV in α decay. Kinetic energy of α?",
+"",
+""
+],
+"sol": "<p>Bảo toàn động lượng: động năng tỉ lệ nghịch với khối lượng.</p><p>W<sub>α</sub>=<span class=\"fr\"><span>4,84×222</span><span>226</span></span>≈4,75 MeV</p><p><b>Đáp số:</b> 4,75 MeV</p>",
+"hint": "Bảo toàn động lượng."
+}
+],
+"quiz": [
+{
+"q": "Số neutron trong ⁶⁰₂₇Co là",
+"o": [
+"27",
+"33",
+"60",
+"87"
+],
+"a": 1,
+"e": "60 − 27.",
+"en": [
+"Neutrons in Co-60",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Sau 2 chu kì bán rã, phần đã phân rã là",
+"o": [
+"25 %",
+"50 %",
+"100 %",
+"75 %"
+],
+"a": 3,
+"e": "1 − 1/4.",
+"en": [
+"Decayed after 2T",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Muốn đo tuổi cổ vật bằng gỗ người ta dùng",
+"o": [
+"²³⁵U",
+"¹³¹I",
+"¹⁴C",
+"¹⁸F"
+],
+"a": 2,
+"e": "Cacbon phóng xạ.",
+"en": [
+"For dating wood",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Năng lượng toả ra trong phản ứng có nguồn gốc từ",
+"o": [
+"độ giảm khối lượng nghỉ",
+"electron lớp vỏ",
+"nhiệt độ môi trường",
+"liên kết hoá học"
+],
+"a": 0,
+"e": "E = Δmc².",
+"en": [
+"The released energy comes from",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mẫu có độ phóng xạ 640 Bq, T = 2 h. Sau 6 h còn",
+"o": [
+"320 Bq",
+"160 Bq",
+"80 Bq",
+"213 Bq"
+],
+"a": 2,
+"e": "640/8.",
+"en": [
+"After 6 h",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
+],
+"test": {
+"time": 30,
+"qs": [
+{
+"q": "Trong kí hiệu hạt nhân, Z cho biết",
+"o": [
+"số neutron",
+"số nucleon",
+"số electron trong hạt nhân",
+"số proton"
+],
+"a": 3,
+"e": "Số hiệu nguyên tử.",
+"en": [
+"Z is the",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phần lớn hạt α đi thẳng qua lá vàng vì",
+"o": [
+"nguyên tử gần như rỗng",
+"lá vàng không có electron",
+"hạt α không mang điện",
+"hạt nhân hút hạt α"
+],
+"a": 0,
+"e": "Khoảng trống lớn.",
+"en": [
+"Most α pass straight because",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 amu bằng",
+"o": [
+"khối lượng một proton",
+"khối lượng nguyên tử ¹H",
+"1/16 khối lượng nguyên tử ¹⁶O",
+"1/12 khối lượng nguyên tử ¹²C"
+],
+"a": 3,
+"e": "Định nghĩa.",
+"en": [
+"1 amu equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hạt nhân có Z = 2, A = 4 là",
+"o": [
+"helium",
+"hydrogen",
+"lithium",
+"beryllium"
+],
+"a": 0,
+"e": "⁴₂He.",
+"en": [
+"Z = 2, A = 4 is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hạt X trong ²³⁸₉₂U → ²³⁴₉₀Th + X là",
+"o": [
+"⁴₂He",
+"⁰₋₁e",
+"¹₀n",
+"¹₁H"
+],
+"a": 0,
+"e": "A = 4, Z = 2.",
+"en": [
+"X is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "1 amu tương ứng với năng lượng",
+"o": [
+"931,5 MeV",
+"931,5 eV",
+"9,315 MeV",
+"93,15 MeV"
+],
+"a": 0,
+"e": "E = mc².",
+"en": [
+"1 amu equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hạt nhân bền nhất nằm ở vùng số khối",
+"o": [
+"khoảng 4",
+"khoảng 120",
+"khoảng 56",
+"khoảng 238"
+],
+"a": 2,
+"e": "Đỉnh đồ thị.",
+"en": [
+"Most stable near A",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phản ứng tổng hợp cần nhiệt độ rất cao để",
+"o": [
+"làm chậm neutron",
+"làm hạt nhân mất electron ngoài cùng là đủ",
+"giảm năng lượng liên kết",
+"hạt nhân thắng lực đẩy điện và lại gần nhau"
+],
+"a": 3,
+"e": "Lực Coulomb.",
+"en": [
+"Fusion needs high temperature to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tia không bị lệch trong từ trường là",
+"o": [
+"tia α",
+"tia β⁻",
+"tia γ",
+"tia β⁺"
+],
+"a": 2,
+"e": "γ không mang điện.",
+"en": [
+"Not deflected",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hiện tượng phóng xạ",
+"o": [
+"nhanh hơn khi đun nóng",
+"chậm hơn khi nén",
+"chỉ xảy ra khi bị chiếu sáng",
+"không phụ thuộc nhiệt độ, áp suất"
+],
+"a": 3,
+"e": "Tự phát.",
+"en": [
+"Radioactive decay",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chu kì bán rã là thời gian để",
+"o": [
+"mọi hạt nhân phân rã",
+"một nửa số hạt nhân mẹ phân rã",
+"khối lượng mẫu bằng 0",
+"hằng số phóng xạ giảm một nửa"
+],
+"a": 1,
+"e": "Định nghĩa.",
+"en": [
+"Half-life is the time for",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của độ phóng xạ là",
+"o": [
+"Gy",
+"Sv",
+"Bq",
+"MeV"
+],
+"a": 2,
+"e": "Becquerel.",
+"en": [
+"Unit of activity",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chất làm chậm dùng để",
+"o": [
+"giảm số neutron về 0",
+"làm nguội tua bin",
+"giảm tốc độ neutron",
+"che tia α"
+],
+"a": 2,
+"e": "Neutron chậm dễ gây phân hạch.",
+"en": [
+"The moderator",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Bộ sinh hơi có nhiệm vụ",
+"o": [
+"truyền nhiệt từ vòng sơ cấp sang nước vòng thứ cấp",
+"tạo neutron",
+"phát điện trực tiếp",
+"chứa chất thải"
+],
+"a": 0,
+"e": "Trao đổi nhiệt.",
+"en": [
+"The heat exchanger",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nhược điểm lớn của điện hạt nhân là",
+"o": [
+"phát nhiều khói",
+"công suất nhỏ",
+"phụ thuộc thời tiết",
+"chất thải phóng xạ tồn tại lâu"
+],
+"a": 3,
+"e": "Chất thải.",
+"en": [
+"A drawback",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Xạ trị dùng tia phóng xạ để",
+"o": [
+"tạo ảnh quang học",
+"làm mát khối u",
+"tiêu diệt tế bào ung thư",
+"tăng máu"
+],
+"a": 2,
+"e": "Ion hoá phá huỷ tế bào.",
+"en": [
+"Radiotherapy",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Hạt X trong ¹⁴₆C → ¹⁴₇N + X là",
+"o": [
+"⁰₋₁e",
+"⁴₂He",
+"⁰₊₁e",
+"¹₀n"
+],
+"a": 0,
+"e": "Phân rã β⁻.",
+"en": [
+"X is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong phân rã α của hạt nhân đứng yên, hạt α và hạt nhân con",
+"o": [
+"chuyển động cùng chiều",
+"chuyển động ngược chiều, động lượng bằng độ lớn",
+"có động năng bằng nhau",
+"đều đứng yên"
+],
+"a": 1,
+"e": "Bảo toàn động lượng.",
+"en": [
+"In α decay at rest",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phát biểu đúng về đồng vị",
+"o": [
+"cùng số neutron",
+"cùng số khối",
+"khác số proton",
+"cùng tính chất hoá học, có thể khác tính phóng xạ"
+],
+"a": 3,
+"e": "Cùng Z.",
+"en": [
+"About isotopes",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nguồn phù hợp đo độ dày tờ giấy trong sản xuất là nguồn phát",
+"o": [
+"α",
+"neutron",
+"không cần nguồn",
+"β"
+],
+"a": 3,
+"e": "α bị chặn hoàn toàn, γ xuyên gần hết.",
+"en": [
+"To gauge paper thickness",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -7050,6 +8737,86 @@ Object.assign(VIDEOS, {
 "t": "Faraday’s law, magnetic flux and induced emf",
 "en": "Flux and induced e.m.f. problems",
 "n": "How is flux change turned into e.m.f.?",
+"ne": ""
+}
+],
+"124.1": [
+{
+"id": "DrHalQa0fuk",
+"t": "Thầy Vũ Tuấn Anh – Bài 21: Cấu trúc hạt nhân (KNTT)",
+"en": "Cấu trúc hạt nhân (tiếng Việt)",
+"n": "Thí nghiệm tán xạ cho biết gì?",
+"ne": ""
+},
+{
+"id": "XBqHkraf8iE",
+"t": "Rutherford gold foil experiment",
+"en": "Rutherford gold foil experiment",
+"n": "Why did a few particles bounce back?",
+"ne": ""
+}
+],
+"124.2": [
+{
+"id": "zFBpC4wdeuY",
+"t": "Bài 22: Phản ứng hạt nhân và năng lượng liên kết (KNTT)",
+"en": "Phản ứng hạt nhân (tiếng Việt)",
+"n": "Độ hụt khối là gì?",
+"ne": ""
+},
+{
+"id": "G7orp_PPO-8",
+"t": "Why do both fission and fusion generate energy?",
+"en": "Fission and fusion energy",
+"n": "Why can both release energy?",
+"ne": ""
+}
+],
+"124.3": [
+{
+"id": "9J8D775y3TY",
+"t": "Bài 23: Hiện tượng phóng xạ (KNTT)",
+"en": "Hiện tượng phóng xạ (tiếng Việt)",
+"n": "Ba loại tia khác nhau thế nào?",
+"ne": ""
+},
+{
+"id": "IDkNlU7zKYU",
+"t": "Half life – FuseSchool",
+"en": "Half life",
+"n": "What happens after two half-lives?",
+"ne": ""
+}
+],
+"124.4": [
+{
+"id": "gKMYooV9ArY",
+"t": "Bài 24: Công nghiệp hạt nhân (KNTT)",
+"en": "Công nghiệp hạt nhân (tiếng Việt)",
+"n": "Nhà máy điện hạt nhân gồm gì?",
+"ne": ""
+},
+{
+"id": "jpDRfaWYk3I",
+"t": "How does a nuclear power plant work?",
+"en": "How a nuclear power plant works",
+"n": "What do the control rods do?",
+"ne": ""
+}
+],
+"124.5": [
+{
+"id": "lkvsGBIuYxw",
+"t": "Bài 25: Bài tập về vật lí hạt nhân (KNTT)",
+"en": "Bài tập hạt nhân (tiếng Việt)",
+"n": "Các dạng bài thường gặp?",
+"ne": ""
+},
+{
+"id": "_pcPz1VXVms",
+"t": "Solving half-life problems",
+"en": "Solving half-life problems",
+"n": "How many half-lives have passed?",
 "ne": ""
 }
 ]
