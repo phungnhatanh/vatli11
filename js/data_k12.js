@@ -8417,6 +8417,1408 @@ CH.push(...[
 }
 ]
 }
+},
+{
+"id": 131,
+"grade": 12,
+"kind": "cd",
+"rn": "I",
+"color": "#0d9488",
+"icon": "🔌",
+"title": "Dòng điện xoay chiều",
+"en": "Alternating current",
+"desc": "Đặc trưng của dòng điện xoay chiều, mạch RLC nối tiếp, máy biến áp và chỉnh lưu.",
+"lessons": [
+{
+"id": "131.1",
+"title": "Đặc trưng của dòng điện xoay chiều",
+"sim": null,
+"phet": [
+[
+"Mạch xoay chiều · AC circuit kit",
+"circuit-construction-kit-ac",
+"Lắp nguồn xoay chiều với điện trở, xem đồ thị u và i."
+],
+[
+"Máy phát điện · Generator",
+"generator",
+"Quay nhanh hơn, quan sát tần số và biên độ thay đổi."
+]
+],
+"en": {
+"title": "Characteristics of alternating current",
+"sum": "A sinusoidal current is described by its peak value, frequency and phase. Its rms value is the peak divided by the square root of two. The mean power in a resistor is R times the square of the rms current.",
+"vocab": [
+[
+"dòng điện xoay chiều",
+"alternating current"
+],
+[
+"điện áp",
+"voltage"
+],
+[
+"giá trị tức thời",
+"instantaneous value"
+],
+[
+"giá trị cực đại",
+"peak value"
+],
+[
+"giá trị hiệu dụng",
+"root-mean-square value"
+],
+[
+"chu kì",
+"period"
+],
+[
+"tần số",
+"frequency"
+],
+[
+"tần số góc",
+"angular frequency"
+],
+[
+"pha ban đầu",
+"phase constant"
+],
+[
+"cùng pha",
+"in phase"
+],
+[
+"điện trở thuần",
+"pure resistance"
+],
+[
+"công suất trung bình",
+"mean power"
+],
+[
+"đồng hồ đa năng",
+"multimeter"
+],
+[
+"máy phát âm tần",
+"signal generator"
+]
+]
+},
+"goal": "Biểu thức i, u; giá trị hiệu dụng; đo tần số, điện áp; công suất toả nhiệt trên R.",
+"html": "<div class=\"prose\"><h3>1. Biểu thức</h3><p>i = I₀cos(ωt + φ<sub>i</sub>), u = U₀cos(ωt + φ<sub>u</sub>).</p><h3>2. Hiệu dụng</h3><p>I = I₀/√2, U = U₀/√2; T = 2π/ω, f = 1/T.</p><h3>3. Công suất trên R</h3><p>P = RI₀²/2 = RI².</p></div>",
+"ex": [
+{
+"q": "Điện áp u = 220√2 cos(100πt) V. Tìm U, U₀, f, T.",
+"en": [
+"u = 220√2 cos(100πt) V. Find U, U₀, f, T.",
+"",
+""
+],
+"sol": "<p>U₀ = 220√2 ≈ 311 V; U = 220 V.</p><p>f=<span class=\"fr\"><span>ω</span><span>2π</span></span>=<span class=\"fr\"><span>100π</span><span>2π</span></span>=50 Hz</p><p>T = 1/f = 0,02 s.</p><p><b>Đáp số:</b> U = 220 V; U₀ ≈ 311 V; f = 50 Hz; T = 0,02 s</p>",
+"hint": "Chia cực đại cho √2."
+},
+{
+"q": "Cường độ i = 4 cos(100πt − π/3) A. Tìm I và giá trị của i tại t = 0.",
+"en": [
+"i = 4 cos(100πt − π/3) A. Find I and i at t = 0.",
+"",
+""
+],
+"sol": "<p>I=<span class=\"fr\"><span>4</span><span>√<span class=\"ov\">2</span></span></span>≈2,83 A</p><p>t = 0: i = 4 cos(−π/3) = 2 A.</p><p><b>Đáp số:</b> I ≈ 2,83 A; i(0) = 2 A</p>",
+"hint": "Thay t = 0."
+},
+{
+"q": "Điện trở 50 Ω có dòng i = 2 cos(120πt) (A). Tính công suất toả nhiệt trung bình.",
+"en": [
+"i = 2 cos(120πt) A through 50 Ω. Mean power?",
+"",
+""
+],
+"sol": "<p>P=R <span class=\"fr\"><span>I₀<sup>2</sup></span><span>2</span></span></p><p>P = 50 × 2² : 2 = 100 W.</p><p><b>Đáp số:</b> P = 100 W</p>",
+"hint": "P = RI₀²/2."
+},
+{
+"q": "Một bếp điện 1100 W dùng ở 220 V (hiệu dụng). Tính I, I₀ và điện trở bếp.",
+"en": [
+"A 1100 W heater on 220 V rms. Find I, I₀, R.",
+"",
+""
+],
+"sol": "<p>I=<span class=\"fr\"><span>P</span><span>U</span></span>=<span class=\"fr\"><span>1100</span><span>220</span></span>=5 A</p><p>I₀ = 5√2 ≈ 7,07 A.</p><p>R=<span class=\"fr\"><span>U</span><span>I</span></span>=44 Ω</p><p><b>Đáp số:</b> I = 5 A; I₀ ≈ 7,07 A; R = 44 Ω</p>",
+"hint": "Dùng I = P/U."
+},
+{
+"q": "Bếp ở ví dụ 4 dùng trong 30 phút tiêu thụ bao nhiêu kWh?",
+"en": [
+"Energy used in 30 minutes, in kWh?",
+"",
+""
+],
+"sol": "<p>W=P t=1,1×0,5=0,55 kWh</p><p><b>Đáp số:</b> W = 0,55 kWh</p>",
+"hint": "Đổi phút ra giờ, W ra kW."
+}
+],
+"quiz": [
+{
+"q": "Giá trị hiệu dụng của dòng điện i = I₀cos(ωt) là",
+"o": [
+"I₀√2",
+"I₀/2",
+"I₀/√2",
+"I₀"
+],
+"a": 2,
+"e": "Định nghĩa.",
+"en": [
+"The rms current is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tần số của dòng điện i = 2 cos(100πt) A là",
+"o": [
+"50 Hz",
+"100 Hz",
+"100π Hz",
+"0,02 Hz"
+],
+"a": 0,
+"e": "f = ω/2π.",
+"en": [
+"Frequency",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Số chỉ của vôn kế xoay chiều cho biết",
+"o": [
+"điện áp cực đại",
+"điện áp tức thời",
+"điện áp hiệu dụng",
+"điện áp trung bình bằng 0"
+],
+"a": 2,
+"e": "Đồng hồ đo giá trị hiệu dụng.",
+"en": [
+"An AC voltmeter reads",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong một chu kì, giá trị trung bình của cường độ dòng điện hình sin bằng",
+"o": [
+"I₀",
+"I₀/√2",
+"I₀/2",
+"0"
+],
+"a": 3,
+"e": "Hai nửa chu kì triệt tiêu.",
+"en": [
+"Average of a sinusoidal current over a period",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công suất tức thời trên R biến thiên với tần số bằng mấy lần tần số dòng điện?",
+"o": [
+"1 lần",
+"4 lần",
+"không đổi theo thời gian",
+"2 lần"
+],
+"a": 3,
+"e": "cos² có tần số gấp đôi.",
+"en": [
+"Frequency of instantaneous power relative to current",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 1
+},
+{
+"id": "131.2",
+"title": "Đoạn mạch RLC mắc nối tiếp",
+"sim": null,
+"phet": [
+[
+"Lắp mạch RLC · AC circuit lab",
+"circuit-construction-kit-ac",
+"Mắc R, L, C nối tiếp; đổi tần số để tìm cộng hưởng."
+],
+[
+"Định luật Ohm · Ohm’s law",
+"ohms-law",
+"Ôn lại đường thẳng I theo U với điện trở thuần."
+]
+],
+"en": {
+"title": "The series RLC circuit",
+"sum": "In a series RLC circuit the impedance is the square root of R squared plus the square of the net reactance. At fixed frequency current is proportional to voltage. Resonance occurs when the two reactances are equal.",
+"vocab": [
+[
+"điện trở",
+"resistor"
+],
+[
+"cuộn cảm",
+"inductor"
+],
+[
+"tụ điện",
+"capacitor"
+],
+[
+"cảm kháng",
+"inductive reactance"
+],
+[
+"dung kháng",
+"capacitive reactance"
+],
+[
+"tổng trở",
+"impedance"
+],
+[
+"độ lệch pha",
+"phase difference"
+],
+[
+"cộng hưởng",
+"resonance"
+],
+[
+"độ tự cảm",
+"inductance"
+],
+[
+"điện dung",
+"capacitance"
+],
+[
+"mắc nối tiếp",
+"in series"
+],
+[
+"đặc trưng vôn – ampe",
+"V–I characteristic"
+],
+[
+"giản đồ vectơ",
+"phasor diagram"
+],
+[
+"bộ lọc",
+"filter"
+]
+]
+},
+"goal": "Tổng trở, định luật Ohm, đặc trưng vôn – ampe, cộng hưởng.",
+"html": "<div class=\"prose\"><h3>1. Tổng trở</h3><p>Z = √(R² + (Z<sub>L</sub> − Z<sub>C</sub>)²), Z<sub>L</sub> = ωL, Z<sub>C</sub> = 1/(ωC).</p><h3>2. Đặc trưng vôn – ampe</h3><p>f không đổi: I = U/Z, đường thẳng qua gốc.</p><h3>3. Cộng hưởng</h3><p>Z<sub>L</sub> = Z<sub>C</sub>, f₀ = 1/(2π√(LC)).</p></div>",
+"ex": [
+{
+"q": "Đoạn mạch có R = 30 Ω, Z<sub>L</sub> = 60 Ω, Z<sub>C</sub> = 20 Ω mắc nối tiếp, U = 100 V. Tính Z và I.",
+"en": [
+"R = 30 Ω, Z<sub>L</sub> = 60 Ω, Z<sub>C</sub> = 20 Ω, U = 100 V. Find Z and I.",
+"",
+""
+],
+"sol": "<p>Z=√<span class=\"ov\">30<sup>2</sup>+(60−20)<sup>2</sup></span>=50 Ω</p><p>I=<span class=\"fr\"><span>U</span><span>Z</span></span>=2 A</p><p><b>Đáp số:</b> Z = 50 Ω; I = 2 A</p>",
+"hint": "Lấy hiệu cảm kháng, dung kháng rồi cộng vuông góc với R."
+},
+{
+"q": "Ở ví dụ 1, u sớm hay trễ pha hơn i một góc bao nhiêu?",
+"en": [
+"In example 1, does u lead or lag i, and by how much?",
+"",
+""
+],
+"sol": "<p>tan φ=<span class=\"fr\"><span>60−20</span><span>30</span></span>=<span class=\"fr\"><span>4</span><span>3</span></span></p><p>φ ≈ 53°, φ > 0 nên u sớm pha hơn i.</p><p><b>Đáp số:</b> u sớm pha khoảng 53°</p>",
+"hint": "Dùng tan φ."
+},
+{
+"q": "Mạch có L = 0,1 H, C = 10 µF. Tính tần số cộng hưởng.",
+"en": [
+"L = 0.1 H, C = 10 µF. Resonant frequency?",
+"",
+""
+],
+"sol": "<p>f<sub>0</sub>=<span class=\"fr\"><span>1</span><span>2π√<span class=\"ov\">LC</span></span></span></p><p>Với L = 0,1 H và C = 10⁻⁵ F: căn bậc hai của LC bằng 10⁻³ s.</p><p>f₀ = 1 : (2π×10⁻³) ≈ 159 Hz.</p><p><b>Đáp số:</b> f₀ ≈ 159 Hz</p>",
+"hint": "Đổi µF ra F."
+},
+{
+"q": "Theo bảng đo: U = 6,0 V thì I = 41,8 mA. Tính tổng trở của mạch ở 1000 Hz.",
+"en": [
+"U = 6.0 V gives I = 41.8 mA. Find Z at 1000 Hz.",
+"",
+""
+],
+"sol": "<p>Z=<span class=\"fr\"><span>U</span><span>I</span></span>=<span class=\"fr\"><span>6,0</span><span>0,0418</span></span>≈144 Ω</p><p><b>Đáp số:</b> Z ≈ 144 Ω</p>",
+"hint": "Đổi mA ra A."
+},
+{
+"q": "Đo được U<sub>R</sub> = 30 V, U<sub>L</sub> = 80 V, U<sub>C</sub> = 40 V. Tính điện áp hiệu dụng hai đầu mạch.",
+"en": [
+"U<sub>R</sub> = 30 V, U<sub>L</sub> = 80 V, U<sub>C</sub> = 40 V. Total rms voltage?",
+"",
+""
+],
+"sol": "<p>U=√<span class=\"ov\">U<sub>R</sub><sup>2</sup>+(U<sub>L</sub>−U<sub>C</sub>)<sup>2</sup></span></p><p>U = √(30² + 40²) = 50 V.</p><p><b>Đáp số:</b> U = 50 V</p>",
+"hint": "Trừ hai điện áp ngược pha trước."
+}
+],
+"quiz": [
+{
+"q": "Cảm kháng của cuộn cảm được tính bằng",
+"o": [
+"1/(ωL)",
+"ωL",
+"ω/L",
+"L/ω"
+],
+"a": 1,
+"e": "Z<sub>L</sub> = ωL.",
+"en": [
+"Inductive reactance",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tổng trở của mạch RLC nối tiếp là",
+"o": [
+"R+Z<sub>L</sub>+Z<sub>C</sub>",
+"√(R² + (Z<sub>L</sub> − Z<sub>C</sub>)²)",
+"R+Z<sub>L</sub>−Z<sub>C</sub>",
+"√(R² + Z<sub>L</sub>² + Z<sub>C</sub>²)"
+],
+"a": 1,
+"e": "Cộng vectơ.",
+"en": [
+"Impedance",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi tần số không đổi, đường đặc trưng vôn – ampe của mạch RLC là",
+"o": [
+"đường parabol",
+"đường hình sin",
+"đường nằm ngang",
+"đường thẳng qua gốc toạ độ"
+],
+"a": 3,
+"e": "I = U/Z.",
+"en": [
+"At fixed f the V–I graph is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mạch có Z<sub>L</sub> > Z<sub>C</sub> thì",
+"o": [
+"u trễ pha hơn i",
+"u cùng pha i",
+"u sớm pha hơn i",
+"u ngược pha i"
+],
+"a": 2,
+"e": "tan φ > 0.",
+"en": [
+"If Z<sub>L</sub> > Z<sub>C</sub>",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng tần số thì cảm kháng và dung kháng lần lượt",
+"o": [
+"tăng và giảm",
+"giảm và tăng",
+"cùng tăng",
+"cùng giảm"
+],
+"a": 0,
+"e": "Z<sub>L</sub> ∝ f, Z<sub>C</sub> ∝ 1/f.",
+"en": [
+"As f increases",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 2
+},
+{
+"id": "131.3",
+"title": "Máy biến áp và truyền tải điện năng",
+"sim": null,
+"phet": [
+[
+"Phòng thí nghiệm Faraday · Faraday’s lab",
+"faradays-electromagnetic-lab",
+"Mục máy biến áp: đổi số vòng, quan sát đèn sáng."
+],
+[
+"Định luật Faraday · Faraday’s law",
+"faradays-law",
+"Đưa nam châm qua cuộn dây để thấy suất điện động cảm ứng."
+]
+],
+"en": {
+"title": "Transformers and power transmission",
+"sum": "A transformer uses electromagnetic induction to change an alternating voltage in the ratio of the turns. Power lines run at high voltage because the loss RI squared falls with the square of the voltage.",
+"vocab": [
+[
+"máy biến áp",
+"transformer"
+],
+[
+"cuộn sơ cấp",
+"primary coil"
+],
+[
+"cuộn thứ cấp",
+"secondary coil"
+],
+[
+"lõi thép",
+"iron core"
+],
+[
+"số vòng dây",
+"number of turns"
+],
+[
+"cảm ứng điện từ",
+"electromagnetic induction"
+],
+[
+"từ thông",
+"magnetic flux"
+],
+[
+"máy tăng áp",
+"step-up transformer"
+],
+[
+"máy hạ áp",
+"step-down transformer"
+],
+[
+"truyền tải điện năng",
+"power transmission"
+],
+[
+"hao phí",
+"power loss"
+],
+[
+"đường dây cao áp",
+"high-voltage line"
+],
+[
+"hiệu suất",
+"efficiency"
+],
+[
+"dòng điện xoáy",
+"eddy current"
+]
+]
+},
+"goal": "Cấu tạo, nguyên tắc máy biến áp; truyền tải điện năng và giảm hao phí.",
+"html": "<div class=\"prose\"><h3>1. Máy biến áp</h3><p>U₁/U₂ = N₁/N₂; lí tưởng: U₁I₁ = U₂I₂.</p><h3>2. Hao phí</h3><p>ΔP = RP²/U².</p><h3>3. Vai trò</h3><p>Tăng áp khi truyền, hạ áp khi dùng.</p></div>",
+"ex": [
+{
+"q": "Máy biến áp có N₁ = 1000 vòng, N₂ = 50 vòng, U₁ = 220 V. Tính U₂.",
+"en": [
+"N₁ = 1000, N₂ = 50, U₁ = 220 V. Find U₂.",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>U₂</span><span>U₁</span></span>=<span class=\"fr\"><span>N₂</span><span>N₁</span></span></p><p>U₂ = 220 × 50 : 1000 = 11 V.</p><p><b>Đáp số:</b> U₂ = 11 V (hạ áp)</p>",
+"hint": "Nhân U₁ với tỉ số vòng."
+},
+{
+"q": "Máy ở ví dụ 1 cấp cho tải dòng 2 A, coi là lí tưởng. Tính cường độ dòng sơ cấp.",
+"en": [
+"The load in example 1 draws 2 A. Primary current?",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>I₁</span><span>I₂</span></span>=<span class=\"fr\"><span>N₂</span><span>N₁</span></span></p><p>I₁ = 2 × 50 : 1000 = 0,1 A.</p><p><b>Đáp số:</b> I₁ = 0,1 A</p>",
+"hint": "Cường độ tỉ lệ nghịch số vòng."
+},
+{
+"q": "Truyền 1,0 MW ở điện áp 10 kV trên đường dây điện trở 5 Ω (cos φ = 1). Tính hao phí và hiệu suất.",
+"en": [
+"1.0 MW at 10 kV through 5 Ω. Loss and efficiency?",
+"",
+""
+],
+"sol": "<p>I=<span class=\"fr\"><span>P</span><span>U</span></span>=<span class=\"fr\"><span>10<sup>6</sup></span><span>10<sup>4</sup></span></span>=100 A</p><p>ΔP=R I<sup>2</sup>=5×100<sup>2</sup>=50000 W</p><p>H = (1000 − 50) : 1000 = 95 %.</p><p><b>Đáp số:</b> ΔP = 50 kW; H = 95 %</p>",
+"hint": "Tính I trước."
+},
+{
+"q": "Vẫn bài trên nhưng truyền ở 100 kV. Hao phí là bao nhiêu?",
+"en": [
+"Same line at 100 kV. Loss?",
+"",
+""
+],
+"sol": "<p>I = 10⁶ : 10⁵ = 10 A</p><p>ΔP = 5 × 10² = 500 W, giảm 100 lần.</p><p><b>Đáp số:</b> ΔP = 0,50 kW</p>",
+"hint": "U tăng 10 lần."
+},
+{
+"q": "Trạm tăng áp đổi 20 kV thành 500 kV, cuộn sơ cấp 400 vòng. Tính số vòng cuộn thứ cấp.",
+"en": [
+"Step 20 kV up to 500 kV with N₁ = 400. N₂?",
+"",
+""
+],
+"sol": "<p><span class=\"fr\"><span>N₂</span><span>N₁</span></span>=<span class=\"fr\"><span>U₂</span><span>U₁</span></span></p><p>N₂ = 400 × 500 : 20 = 10000 vòng.</p><p><b>Đáp số:</b> N₂ = 10000 vòng</p>",
+"hint": "Tỉ số 25."
+}
+],
+"quiz": [
+{
+"q": "Máy biến áp hoạt động dựa trên hiện tượng",
+"o": [
+"cảm ứng điện từ",
+"quang điện",
+"nhiệt điện",
+"điện phân"
+],
+"a": 0,
+"e": "Từ thông biến thiên.",
+"en": [
+"A transformer is based on",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy tăng áp có",
+"o": [
+"N₂ > N₁",
+"N₂ < N₁",
+"N₂ = N₁",
+"không cần cuộn thứ cấp"
+],
+"a": 0,
+"e": "U₂ > U₁.",
+"en": [
+"A step-up transformer has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đặt điện áp một chiều không đổi vào cuộn sơ cấp thì ở cuộn thứ cấp",
+"o": [
+"có điện áp một chiều lớn hơn",
+"không có điện áp",
+"có điện áp xoay chiều",
+"có điện áp bằng điện áp vào"
+],
+"a": 1,
+"e": "Từ thông không biến thiên.",
+"en": [
+"With steady d.c. on the primary",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy lí tưởng, điện áp tăng 5 lần thì cường độ dòng điện",
+"o": [
+"tăng 5 lần",
+"giảm 5 lần",
+"giảm 25 lần",
+"không đổi"
+],
+"a": 1,
+"e": "Công suất bảo toàn.",
+"en": [
+"If V rises ×5, the current",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "N₁ = 500, N₂ = 100, U₁ = 100 V thì U₂ bằng",
+"o": [
+"500 V",
+"100 V",
+"20 V",
+"5 V"
+],
+"a": 2,
+"e": "100 × 100 : 500.",
+"en": [
+"U₂ = ?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 3
+},
+{
+"id": "131.4",
+"title": "Chỉnh lưu dòng điện xoay chiều",
+"sim": null,
+"phet": [
+[
+"Chất bán dẫn · Semiconductor",
+"semiconductor",
+"Ghép p – n, đổi chiều nguồn và xem hạt tải điện."
+],
+[
+"Lắp mạch · Circuit construction kit",
+"circuit-construction-kit-ac",
+"Nhắc lại cách mắc nguồn xoay chiều với điện trở và tụ."
+]
+],
+"en": {
+"title": "Rectification of alternating current",
+"sum": "A diode conducts in one direction. One diode gives half-wave rectification, a bridge of four gives full-wave rectification, and a capacitor smooths the output.",
+"vocab": [
+[
+"diode bán dẫn",
+"semiconductor diode"
+],
+[
+"anode",
+"anode"
+],
+[
+"cathode",
+"cathode"
+],
+[
+"phân cực thuận",
+"forward bias"
+],
+[
+"phân cực ngược",
+"reverse bias"
+],
+[
+"chuyển tiếp p–n",
+"p–n junction"
+],
+[
+"chỉnh lưu",
+"rectification"
+],
+[
+"nửa chu kì",
+"half-wave"
+],
+[
+"cả chu kì",
+"full-wave"
+],
+[
+"mạch cầu",
+"bridge circuit"
+],
+[
+"dòng một chiều",
+"direct current"
+],
+[
+"tụ lọc",
+"smoothing capacitor"
+],
+[
+"độ gợn",
+"ripple"
+],
+[
+"bộ sạc",
+"charger"
+]
+]
+},
+"goal": "Diode, đặc trưng I – U, chỉnh lưu nửa chu kì và cả chu kì, lọc.",
+"html": "<div class=\"prose\"><h3>1. Diode</h3><p>Dẫn điện một chiều, anode → cathode.</p><h3>2. Chỉnh lưu</h3><p>Một diode: nửa chu kì; cầu 4 diode: cả chu kì.</p><h3>3. Lọc</h3><p>Tụ song song với tải làm giảm độ gợn.</p></div>",
+"ex": [
+{
+"q": "Mạch cầu nối với nguồn u = 6cos(100πt) (V). Điện áp ra nhấp nhô với tần số bao nhiêu?",
+"en": [
+"u = 6cos(100πt) V through a bridge. Ripple frequency?",
+"",
+""
+],
+"sol": "<p>f nguồn = 50 Hz.</p><p>Mỗi chu kì có hai xung: f ra = 100 Hz.</p><p><b>Đáp số:</b> 100 Hz</p>",
+"hint": "Mỗi chu kì hai xung."
+},
+{
+"q": "Chỉnh lưu nửa chu kì với diode lí tưởng, U₀ = 6 V, R = 100 Ω. Tính cường độ dòng cực đại.",
+"en": [
+"Ideal diode, U₀ = 6 V, R = 100 Ω. Peak current?",
+"",
+""
+],
+"sol": "<p>I<sub>0</sub>=<span class=\"fr\"><span>U<sub>0</sub></span><span>R</span></span>=<span class=\"fr\"><span>6</span><span>100</span></span>=0,06 A</p><p><b>Đáp số:</b> I₀ = 60 mA</p>",
+"hint": "Định luật Ohm cho giá trị cực đại."
+},
+{
+"q": "Ở ví dụ 2, tính công suất trung bình trên R khi chỉnh lưu nửa chu kì.",
+"en": [
+"Mean power in R for half-wave rectification?",
+"",
+""
+],
+"sol": "<p>Chỉ có dòng trong nửa chu kì.</p><p>P=<span class=\"fr\"><span>U₀<sup>2</sup></span><span>4R</span></span>=<span class=\"fr\"><span>36</span><span>400</span></span>=0,09 W</p><p><b>Đáp số:</b> P = 0,09 W</p>",
+"hint": "Một nửa công suất so với xoay chiều."
+},
+{
+"q": "Thay bằng mạch cầu lí tưởng thì công suất trung bình trên R bằng bao nhiêu?",
+"en": [
+"With an ideal bridge, mean power?",
+"",
+""
+],
+"sol": "<p>Cả hai nửa chu kì đều có dòng.</p><p>P=<span class=\"fr\"><span>U₀<sup>2</sup></span><span>2R</span></span>=<span class=\"fr\"><span>36</span><span>200</span></span>=0,18 W</p><p><b>Đáp số:</b> P = 0,18 W, gấp đôi</p>",
+"hint": "Cả hai nửa chu kì."
+},
+{
+"q": "Mỗi diode thực sụt áp 0,7 V khi dẫn. Với mạch cầu và U₀ = 6 V, điện áp ra cực đại là bao nhiêu?",
+"en": [
+"Each diode drops 0.7 V. Peak output of the bridge?",
+"",
+""
+],
+"sol": "<p>Dòng luôn qua hai diode nối tiếp.</p><p>U ra cực đại = 6 − 2×0,7 = 4,6 V.</p><p><b>Đáp số:</b> 4,6 V</p>",
+"hint": "Trừ sụt áp hai diode."
+}
+],
+"quiz": [
+{
+"q": "Diode bán dẫn cho dòng điện đi theo chiều",
+"o": [
+"cathode sang anode",
+"cả hai chiều như nhau",
+"anode sang cathode",
+"không chiều nào"
+],
+"a": 2,
+"e": "Tính chỉnh lưu.",
+"en": [
+"A diode conducts from",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi phân cực ngược, dòng qua diode",
+"o": [
+"rất lớn",
+"bằng dòng thuận",
+"đổi chiều liên tục",
+"rất nhỏ, gần bằng 0"
+],
+"a": 3,
+"e": "Theo bảng đo.",
+"en": [
+"In reverse bias the current",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mạch chỉnh lưu nửa chu kì cần ít nhất",
+"o": [
+"2 tụ điện",
+"4 diode",
+"1 diode",
+"không cần diode"
+],
+"a": 2,
+"e": "Một diode nối tiếp tải.",
+"en": [
+"Half-wave needs at least",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Nguồn 50 Hz sau chỉnh lưu cả chu kì có tần số nhấp nhô",
+"o": [
+"100 Hz",
+"50 Hz",
+"25 Hz",
+"200 Hz"
+],
+"a": 0,
+"e": "Gấp đôi.",
+"en": [
+"Ripple frequency after full-wave",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tụ lọc có điện dung lớn hơn thì độ gợn",
+"o": [
+"nhỏ hơn",
+"lớn hơn",
+"không đổi",
+"gấp đôi"
+],
+"a": 0,
+"e": "Phóng điện chậm hơn.",
+"en": [
+"With a larger capacitor the ripple",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+],
+"no": 4
+}
+],
+"test": {
+"time": 20,
+"qs": [
+{
+"q": "Điện áp u = 120√2 cos(100πt) V có giá trị hiệu dụng là",
+"o": [
+"170 V",
+"120 V",
+"240 V",
+"100 V"
+],
+"a": 1,
+"e": "U = U₀/√2.",
+"en": [
+"rms voltage",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Chu kì của điện lưới Việt Nam (50 Hz) là",
+"o": [
+"0,01 s",
+"50 s",
+"0,02 s",
+"0,2 s"
+],
+"a": 2,
+"e": "T = 1/f.",
+"en": [
+"Period of 50 Hz mains",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đoạn mạch chỉ có điện trở thuần thì u so với i",
+"o": [
+"cùng pha",
+"sớm pha π/2",
+"trễ pha π/2",
+"ngược pha"
+],
+"a": 0,
+"e": "u = Ri.",
+"en": [
+"For a resistor, u is",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công suất toả nhiệt trung bình trên R khi có dòng cực đại I₀ là",
+"o": [
+"RI₀²",
+"RI₀²/2",
+"2RI₀²",
+"RI₀/√2"
+],
+"a": 1,
+"e": "P = RI².",
+"en": [
+"Mean power in R",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dòng điện i = 3 cos(100πt + π/6) A có pha ban đầu là",
+"o": [
+"100π rad",
+"π/6 rad",
+"3 rad",
+"−π/6 rad"
+],
+"a": 1,
+"e": "Đọc từ biểu thức.",
+"en": [
+"Phase constant",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Dung kháng của tụ điện được tính bằng",
+"o": [
+"ωC",
+"C/ω",
+"1/(ωC)",
+"ω/C"
+],
+"a": 2,
+"e": "Z<sub>C</sub> = 1/(ωC).",
+"en": [
+"Capacitive reactance",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đơn vị của tổng trở là",
+"o": [
+"henry",
+"fara",
+"ôm",
+"vôn"
+],
+"a": 2,
+"e": "Giống điện trở.",
+"en": [
+"Unit of impedance",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Điều kiện cộng hưởng là",
+"o": [
+"Z<sub>L</sub> = Z<sub>C</sub>",
+"R = Z<sub>L</sub>",
+"R = Z<sub>C</sub>",
+"Z<sub>L</sub> = 2Z_C"
+],
+"a": 0,
+"e": "ω²LC = 1.",
+"en": [
+"Resonance condition",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Khi cộng hưởng, tổng trở của mạch bằng",
+"o": [
+"0",
+"Z<sub>L</sub>",
+"2R",
+"R"
+],
+"a": 3,
+"e": "Phần kháng triệt tiêu.",
+"en": [
+"At resonance Z equals",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đoạn mạch chỉ có tụ điện thì u so với i",
+"o": [
+"sớm pha π/2",
+"trễ pha π/2",
+"cùng pha",
+"ngược pha"
+],
+"a": 1,
+"e": "u<sub>C</sub> trễ pha.",
+"en": [
+"Pure capacitor",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Máy biến áp KHÔNG làm thay đổi đại lượng nào?",
+"o": [
+"điện áp hiệu dụng",
+"cường độ hiệu dụng",
+"điện áp cực đại",
+"tần số"
+],
+"a": 3,
+"e": "Cùng tần số.",
+"en": [
+"It does not change the",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Lõi máy biến áp ghép từ lá thép cách điện để",
+"o": [
+"tăng điện trở cuộn dây",
+"đổi tần số",
+"giảm dòng điện xoáy",
+"cho đẹp"
+],
+"a": 2,
+"e": "Giảm hao phí nhiệt.",
+"en": [
+"Laminations are used to",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Công suất hao phí trên đường dây tính bằng",
+"o": [
+"RU²/P²",
+"RP²/U²",
+"UI",
+"P/(RU)"
+],
+"a": 1,
+"e": "I = P/U.",
+"en": [
+"Line loss",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Tăng điện áp truyền tải lên 20 lần thì hao phí giảm",
+"o": [
+"20 lần",
+"40 lần",
+"400 lần",
+"không đổi"
+],
+"a": 2,
+"e": "Tỉ lệ nghịch U².",
+"en": [
+"Voltage ×20: loss falls by",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Ở nơi tiêu thụ cần dùng",
+"o": [
+"máy tăng áp",
+"bộ chỉnh lưu",
+"tụ điện",
+"máy hạ áp"
+],
+"a": 3,
+"e": "Đưa về 220 V.",
+"en": [
+"Near consumers we use",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Phân cực thuận là khi",
+"o": [
+"anode nối cực âm của nguồn",
+"hai cực nối tắt",
+"không nối nguồn",
+"anode nối cực dương của nguồn"
+],
+"a": 3,
+"e": "A dương, K âm.",
+"en": [
+"Forward bias means",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Đường đặc trưng I – U của diode",
+"o": [
+"không phải đường thẳng",
+"là đường thẳng qua gốc",
+"là đường nằm ngang",
+"là hình sin"
+],
+"a": 0,
+"e": "Không tuân theo định luật Ohm.",
+"en": [
+"The I–V graph of a diode",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Mạch cầu chỉnh lưu cả chu kì gồm",
+"o": [
+"1 diode",
+"2 điện trở",
+"4 diode",
+"4 cuộn cảm"
+],
+"a": 2,
+"e": "D₁ đến D₄.",
+"en": [
+"A bridge rectifier has",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Trong mạch cầu, mỗi nửa chu kì có mấy diode dẫn?",
+"o": [
+"1",
+"2",
+"3",
+"4"
+],
+"a": 1,
+"e": "Hai diode đối diện.",
+"en": [
+"How many conduct each half cycle?",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+},
+{
+"q": "Để điện áp ra bằng phẳng hơn, người ta mắc",
+"o": [
+"tụ điện nối tiếp với tải",
+"diode ngược song song với nguồn",
+"công tắc nối tiếp",
+"tụ điện song song với tải"
+],
+"a": 3,
+"e": "Tụ lọc.",
+"en": [
+"To smooth the output add",
+[
+"",
+"",
+"",
+""
+],
+""
+]
+}
+]
+}
 }
 ]);
 Object.assign(VIDEOS, {
@@ -8817,6 +10219,70 @@ Object.assign(VIDEOS, {
 "t": "Solving half-life problems",
 "en": "Solving half-life problems",
 "n": "How many half-lives have passed?",
+"ne": ""
+}
+],
+"131.1": [
+{
+"id": "QHYF5xeZ7vs",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 1: Đặc trưng của dòng điện xoay chiều",
+"en": "Why root-mean-square?",
+"n": "So sánh công suất của dòng một chiều 1 A và dòng xoay chiều có I₀ = 1 A.",
+"ne": ""
+},
+{
+"id": "ERIToctYUcQ",
+"t": "The Organic Chemistry Tutor – AC vs DC: RMS voltage, peak current, average power",
+"en": "RMS values explained",
+"n": "Why is the mean of i not useful?",
+"ne": ""
+}
+],
+"131.2": [
+{
+"id": "OiNzsNAeDoU",
+"t": "Vật lý THPT QT – Chuyên đề VL 12 KNTT, Bài 2: Mạch RLC mắc nối tiếp",
+"en": "Impedance",
+"n": "Tính Z khi R = 40 Ω, hiệu giữa cảm kháng và dung kháng là 30 Ω.",
+"ne": ""
+},
+{
+"id": "2GvqQvohP2k",
+"t": "The Organic Chemistry Tutor – Series RLC circuits and reactance",
+"en": "Series RLC circuits",
+"n": "What happens to the current at resonance?",
+"ne": ""
+}
+],
+"131.3": [
+{
+"id": "aFeSIjO0Rfs",
+"t": "Thầy Vũ Ngọc Anh – Vật lí 12 KNTT: Máy biến áp",
+"en": "Why high voltage?",
+"n": "Giải thích vì sao dòng xoay chiều thắng thế dòng một chiều cuối thế kỉ XIX.",
+"ne": ""
+},
+{
+"id": "7RtBUEZbKmI",
+"t": "Cognito – GCSE Physics: How transformers work",
+"en": "How transformers work",
+"n": "Why does a transformer not work with d.c.?",
+"ne": ""
+}
+],
+"131.4": [
+{
+"id": "B7D5tYk5czs",
+"t": "CƯỜNG DT – Chuyên đề VL 12, Bài 4: Chỉnh lưu dòng điện xoay chiều",
+"en": "From a.c. to d.c.",
+"n": "Kể tên ba thiết bị trong nhà có mạch chỉnh lưu.",
+"ne": ""
+},
+{
+"id": "6WA-T_lQo7o",
+"t": "LearnEngg – Operation of a bridge rectifier (animation)",
+"en": "Bridge rectifier",
+"n": "Why is full-wave better than half-wave?",
 "ne": ""
 }
 ]

@@ -1,4 +1,4 @@
-/* Game Vật lí 12 – Chương I–III (khóa h11…h37, bài 121.x–123.x). */
+/* Game Vật lí 12 – 4 chương (h11…h45, bài 121.x–124.x) và chuyên đề (hc.., bài 131.x–133.x). */
 (function () {
   const g = 9.8, fm = (x, d = 2) => GK.fmt(x, d);
 
@@ -326,6 +326,51 @@
       { vi: 'Độ phóng xạ còn 1/32 sau 50 phút. T = ?', en: 'Half-life?', t: '1/32 = (1/2)⁵ · 50 min', u: ['T', 0, 30, 1, 'phút'], sol: [10], tol: 0 }
     ], draw: nucDraw('🎯') });
 
-  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37', 'h41', 'h42', 'h43', 'h44', 'h45'];
+  /* ===== Chuyên đề I – Dòng điện xoay chiều (hc11…hc14, bài 131.1 … 131.4) ===== */
+  const waveDraw = icon => (c, lv, v, p) => { const q = p === null ? 0 : p; head(c, lv.t);
+    GK.line(c, [[120, 240], [840, 240]], '#94a3b8', 2);
+    const pts = []; for (let x = 0; x <= 720; x += 8) pts.push([120 + x, 240 - 110 * Math.sin(x / 57 - q * 6)]); GK.line(c, pts, '#2563eb', 5);
+    GK.txt(c, icon, 860, 110, { a: 'center', s: 60 }); big(c, lv, v, 480, 440); };
+
+  calc('hc11', { lesson: '131.1', icon: '〰️', title: 'Thợ đo dòng xoay chiều', desc: 'Giá trị hiệu dụng, tần số, công suất.', en: ['AC meter', 'RMS values, frequency and power.'], act: '📏 Đo / Measure', dur: 1.4,
+    tip: '<p>U = U₀/√2; f = ω/2π; P = RI² = RI₀²/2.</p>',
+    levels: [
+      { vi: 'u = 220√2 cos100πt (V). Vôn kế chỉ?', en: 'Meter reading?', t: 'u = 220√2 cos100πt', u: ['U', 0, 400, 5, 'V'], sol: [220], tol: 0 },
+      { vi: 'i = 2 cos120πt (A). Tần số?', en: 'Frequency?', t: 'ω = 120π rad/s', u: ['f', 0, 120, 5, 'Hz'], sol: [60], tol: 0 },
+      { vi: 'I₀ = 2 A, R = 50 Ω. Công suất trung bình?', en: 'Mean power.', t: 'I₀ 2 A · R 50 Ω', u: ['P', 0, 300, 10, 'W'], sol: [100], tol: 0 },
+      { vi: 'Bếp 1100 W, 220 V. Cường độ hiệu dụng?', en: 'RMS current.', t: '1100 W · 220 V', u: ['I', 0, 10, .5, 'A'], sol: [5], tol: 0 },
+      { vi: 'f = 50 Hz. Trong 1 s dòng đổi chiều mấy lần?', en: 'Reversals per second.', t: '50 chu kì mỗi giây', u: ['n', 0, 200, 10, 'lần'], sol: [100], tol: 0 }
+    ], draw: waveDraw('⚡') });
+
+  calc('hc12', { lesson: '131.2', icon: '📻', title: 'Chỉnh mạch RLC', desc: 'Tổng trở, định luật Ohm, cộng hưởng.', en: ['RLC tuner', 'Impedance, Ohm’s law and resonance.'], act: '🎚 Dò sóng / Tune', dur: 1.4,
+    tip: '<p>Z = √(R² + (Z_L − Z_C)²); cộng hưởng khi Z_L = Z_C.</p>',
+    levels: [
+      { vi: 'R = 30, Z_L = 60, Z_C = 20 (Ω). Z = ?', en: 'Find Z.', t: 'R 30 · Z_L 60 · Z_C 20', u: ['Z', 0, 120, 5, 'Ω'], sol: [50], tol: 0 },
+      { vi: 'U = 100 V, Z = 50 Ω. I = ?', en: 'Find I.', t: '100 V · 50 Ω', u: ['I', 0, 5, .1, 'A'], sol: [2], tol: .001 },
+      { vi: 'Z_L = 80 Ω. Chỉnh Z_C để cộng hưởng.', en: 'Tune to resonance.', t: 'Z_L = 80 Ω', u: ['Z_C', 0, 200, 5, 'Ω'], sol: [80], tol: 0 },
+      { vi: 'U_R = 30, U_L = 80, U_C = 40 (V). U = ?', en: 'Total voltage.', t: '30 · 80 · 40', u: ['U', 0, 160, 5, 'V'], sol: [50], tol: 0 },
+      { vi: 'Cộng hưởng: U = 200 V, R = 100 Ω. Công suất?', en: 'Power at resonance.', t: '200 V · 100 Ω', u: ['P', 0, 800, 20, 'W'], sol: [400], tol: 0 }
+    ], draw: waveDraw('📻') });
+
+  calc('hc13', { lesson: '131.3', icon: '🔌', title: 'Trạm biến áp', desc: 'Tỉ số vòng dây và hao phí truyền tải.', en: ['Substation', 'Turns ratio and line losses.'], act: '⚙ Đóng điện / Switch on', dur: 1.4,
+    tip: '<p>U₁/U₂ = N₁/N₂; ΔP = RI² với I = P/U.</p>',
+    levels: [
+      { vi: 'N₁ = 1000, U₁ = 220 V, cần U₂ = 11 V. N₂ = ?', en: 'Secondary turns.', t: '1000 vòng · 220 → 11 V', u: ['N₂', 0, 200, 5, 'vòng'], sol: [50], tol: 0 },
+      { vi: 'Máy lí tưởng: N₂/N₁ = 1/20, I₂ = 2 A. I₁ = ?', en: 'Primary current.', t: 'N₂/N₁ = 1/20', u: ['I₁', 0, 1, .05, 'A'], sol: [.1], tol: .001 },
+      { vi: 'Truyền 1 MW ở 10 kV, R = 5 Ω. Hao phí?', en: 'Line loss.', t: '1 MW · 10 kV · 5 Ω', u: ['ΔP', 0, 100, 1, 'kW'], sol: [50], tol: 0 },
+      { vi: 'Tăng lên 100 kV. Hao phí còn?', en: 'At 100 kV.', t: '100 kV · 5 Ω', u: ['ΔP', 0, 10, .1, 'kW'], sol: [.5], tol: .001 },
+      { vi: 'Hao phí 50 kW trên 1000 kW. Hiệu suất?', en: 'Efficiency.', t: '(1000 − 50)/1000', u: ['H', 0, 100, 1, '%'], sol: [95], tol: 0 }
+    ], draw: waveDraw('🗼') });
+
+  sorter('hc14', { lesson: '131.4', icon: '🔋', title: 'Gác cổng diode', desc: 'Dòng nào qua được diode, mạch nào chỉnh lưu.',
+    en: ['Diode gatekeeper', 'What passes the diode and how rectifiers work.'],
+    tip: '<p>Diode cho dòng đi từ anode sang cathode. Cầu 4 diode chỉnh lưu cả chu kì.</p>',
+    levels: [
+      { vi: 'Đèn nối tiếp diode: <b>sáng</b> hay <b>tắt</b>?', en: 'Lamp on or off?', cats: ['Sáng', 'Tắt'], items: [['Anode nối cực dương, cathode nối cực âm', 0], ['Anode nối cực âm, cathode nối cực dương', 1], ['Phân cực thuận đủ lớn', 0], ['Phân cực ngược', 1], ['Cathode thấp hơn anode 1 V', 0]] },
+      { vi: 'Thuộc mạch chỉnh lưu nào?', en: 'Which rectifier?', cats: ['Nửa chu kì', 'Cả chu kì'], items: [['1 diode nối tiếp tải', 0], ['Cầu 4 diode', 1], ['Nguồn 50 Hz, ra 50 xung mỗi giây', 0], ['Nguồn 50 Hz, ra 100 xung mỗi giây', 1], ['Mỗi nửa chu kì có 2 diode dẫn', 1]] },
+      { vi: 'Làm độ gợn <b>giảm</b> hay <b>tăng</b>?', en: 'Ripple down or up?', cats: ['Giảm', 'Tăng'], items: [['Thêm tụ lọc song song với tải', 0], ['Dùng tụ có điện dung lớn hơn', 0], ['Tải lấy dòng lớn hơn', 1], ['Đổi từ 1 diode sang cầu 4 diode', 0], ['Tháo tụ lọc', 1]] }
+    ] });
+
+  window.K12_GAMES = ['h11', 'h12', 'h13', 'h14', 'h15', 'h16', 'h17', 'h21', 'h22', 'h23', 'h24', 'h25', 'h26', 'h31', 'h32', 'h33', 'h34', 'h35', 'h36', 'h37', 'h41', 'h42', 'h43', 'h44', 'h45', 'hc11', 'hc12', 'hc13', 'hc14'];
   window.K12_SELFTEST = () => window.K12_GAMES.map(k => { const G = GAMES[k]; const r = G.levels.map(lv => lv.items ? (lv.items.every(i => i[1] >= 0 && i[1] < lv.cats.length) ? 1 : 0) : (G.judge(lv, lv.sol).ok && G.sl(lv).every((s, i) => { const x = lv.sol[i]; return x >= s[1] && x <= s[2] && Math.abs((x - s[1]) / s[3] - Math.round((x - s[1]) / s[3])) < 1e-6; }) ? 1 : 0)); return k + ':' + r.join(''); });
 })();

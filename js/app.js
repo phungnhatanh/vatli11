@@ -19,7 +19,7 @@ const lno = l => l.ch.kind === 'cd' ? l.no : l.ch.n ? l.ch.n + '.' + l.id.split(
 const gradeOf = c => c.grade || 11;
 const curGrade = () => Store.d.grade || 11;
 const setGrade = g => { if (Store.d.grade !== g) { Store.d.grade = g; Store.save(); } };
-const cshort = id => { if (typeof id === 'string' && id.startsWith('ex:')) return exName(id); if (typeof id === 'string' && id.startsWith('pisa:')) return pisaName(id); const c = CH.find(x => x.id === id); return c && c.kind === 'cd' ? (c.grade === 10 ? 'K10 · ' : '') + 'CĐ ' + c.rn : c && c.n ? 'K' + c.grade + ' · Ch. ' + c.n : String(id); };
+const cshort = id => { if (typeof id === 'string' && id.startsWith('ex:')) return exName(id); if (typeof id === 'string' && id.startsWith('pisa:')) return pisaName(id); const c = CH.find(x => x.id === id); return c && c.kind === 'cd' ? (c.grade !== 11 && c.grade ? 'K' + c.grade + ' · ' : '') + 'CĐ ' + c.rn : c && c.n ? 'K' + c.grade + ' · Ch. ' + c.n : String(id); };
 const chCard = c => { const [n, m] = chProg(c); return `<a class="card ch-card" style="--cc:${c.color};color:var(--ink)" href="#/ch/${c.id}"><span class="num">${cname(c).toUpperCase()}</span><h3>${c.icon} ${c.title}</h3>${en(c.en)}<p style="margin:0;color:var(--mute);font-size:14px">${c.desc}</p><div class="bar"><i style="width:${n / m * 100}%"></i></div><small>${n}/${m} bài · 1 bài kiểm tra ${c.kind === 'cd' ? 'chuyên đề' : 'chương'}</small></a>`; };
 const en = (t) => `<div class="en">${t}</div>`;
 let timerHandle = null;
@@ -227,7 +227,7 @@ function pageHome() {
   <section class="hero"><div class="orb">⚛</div>
     <h1>Học Vật lí với thầy Phùng Nhật Anh</h1>
     ${en('Learn Physics with Mr. Phung Nhat Anh')}
-    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí ${G} (chương trình GDPT 2018)${chs.some(c => c.kind === 'cd') ? ', kèm 3 chuyên đề học tập' : ''}.</p>
+    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí ${G} (chương trình GDPT 2018)${chs.some(c => c.kind === 'cd') ? `, kèm ${chs.filter(c => c.kind === 'cd').length} chuyên đề học tập` : ''}.</p>
     <a class="btn white" href="#/ch/${chs[0].id}">Bắt đầu học →</a>${curGrade() !== 11 ? '' : ' <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>'}
   </section>
   ${gradeTabs(G)}
@@ -373,7 +373,7 @@ function pageGames(k) {
 function pageProgress() {
   const rows = allLessons();
   render(`<h1>📊 Kết quả của tôi</h1><div class="card" style="margin-bottom:16px"><h3>Thông tin học sinh</h3>${profCard()}</div>
-  <div class="card"><h3>Bài học & kiểm tra nhanh</h3><table class="hist"><tr><th>Bài</th><th>Trạng thái</th><th>Kiểm tra nhanh tốt nhất</th></tr>${rows.map(l => `<tr><td>${l.ch.kind === 'cd' ? (l.ch.grade === 10 ? 'K10 · ' : '') + 'CĐ ' + l.ch.rn + ' · Bài ' + l.no : (l.ch.grade ? 'K' + l.ch.grade + ' · ' : '') + lno(l)} ${l.title}</td><td class="${Store.d.done[l.id] ? 'done' : ''}">${Store.d.done[l.id] ? '✓ Đã học' : '–'}</td><td>${Store.d.quiz[l.id] !== undefined ? Store.d.quiz[l.id] + '/5' : '–'}</td></tr>`).join('')}</table></div>
+  <div class="card"><h3>Bài học & kiểm tra nhanh</h3><table class="hist"><tr><th>Bài</th><th>Trạng thái</th><th>Kiểm tra nhanh tốt nhất</th></tr>${rows.map(l => `<tr><td>${l.ch.kind === 'cd' ? (l.ch.grade !== 11 && l.ch.grade ? 'K' + l.ch.grade + ' · ' : '') + 'CĐ ' + l.ch.rn + ' · Bài ' + l.no : (l.ch.grade ? 'K' + l.ch.grade + ' · ' : '') + lno(l)} ${l.title}</td><td class="${Store.d.done[l.id] ? 'done' : ''}">${Store.d.done[l.id] ? '✓ Đã học' : '–'}</td><td>${Store.d.quiz[l.id] !== undefined ? Store.d.quiz[l.id] + '/5' : '–'}</td></tr>`).join('')}</table></div>
   <div class="card" style="margin-top:16px"><h3>Bài kiểm tra chương và đề ôn tập</h3>${Store.d.tests.length ? `<table class="hist"><tr><th>Chương / Chuyên đề</th><th>Thời điểm</th><th>Điểm</th><th>Đúng</th></tr>${Store.d.tests.slice().reverse().map(t => `<tr><td>${cshort(t.ch)}</td><td>${new Date(t.at).toLocaleString('vi-VN')}</td><td><b>${t.score}</b></td><td>${t.right}/${t.n}</td></tr>`).join('')}</table>` : '<div class="empty">Chưa có bài kiểm tra nào.</div>'}</div>
   <div class="card" style="margin-top:16px"><h3>Trò chơi</h3>${Object.entries(GAMES).map(([k, g]) => `<p>${g.icon} ${g.title}: <b>${Store.d.games[k] ?? '–'}</b> (${g.best})</p>`).join('')}</div>
   <div class="card" style="margin-top:16px"><h3>📤 Gửi kết quả cho thầy</h3>${codeBox()}</div>${inApp() ? '<p style="color:var(--mute);font-size:14px">Kết quả được lưu vào tài khoản của em, đăng nhập trên máy khác vẫn thấy.</p>' : '<p style="color:var(--mute);font-size:14px">Kết quả được lưu trên trình duyệt của thiết bị này.</p><button class="btn ghost sm" id="rst">Xóa toàn bộ kết quả</button>'}`);
