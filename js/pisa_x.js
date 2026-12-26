@@ -1,6 +1,6 @@
 /* Bộ câu hỏi PISA mở rộng: chương Dao động viết đầy đủ theo "Phiếu biên soạn" (7 câu, mã hóa 2/1/0/9);
    các bài còn lại: 4 câu gốc + 1 câu đúng/sai về phương pháp, bằng chứng + 1 câu mở ra quyết định (6 câu).
-   Năng lực (PISA 2025, bản dự thảo): A giải thích hiện tượng · B thiết kế, đánh giá tìm hiểu và diễn giải dữ liệu, bằng chứng · C tìm kiếm, đánh giá và sử dụng thông tin khoa học để ra quyết định.
+   Năng lực (PISA 2025, khung chính thức OECD 2026): A giải thích hiện tượng · B thiết kế, đánh giá tìm hiểu và diễn giải dữ liệu, bằng chứng · C tìm kiếm, đánh giá và sử dụng thông tin khoa học để ra quyết định.
    Cấp độ (tập huấn): 1 xác định vấn đề khoa học · 2 giải thích hiện tượng · 3 sử dụng bằng chứng khoa học.
    Kiến thức: ND nội dung · QT quy trình · NT nhận thức luận. */
 const KNN = { ND: 'Kiến thức nội dung', QT: 'Kiến thức quy trình', NT: 'Kiến thức nhận thức luận' };

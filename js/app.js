@@ -227,7 +227,7 @@ function pageHome() {
   <section class="hero"><div class="orb">⚛</div>
     <h1>Học Vật lí với thầy Phùng Nhật Anh</h1>
     ${en('Learn Physics with Mr. Phung Nhat Anh')}
-    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí ${G} (chương trình GDPT 2018)${chs.some(c => c.kind === 'cd') ? `, kèm ${chs.filter(c => c.kind === 'cd').length} chuyên đề học tập` : ''}.</p>
+    <p>Bài giảng ngắn gọn, ví dụ có hướng dẫn, thí nghiệm ảo, trò chơi và bài kiểm tra tính giờ cho Vật lí 10, 11 và 12 (chương trình GDPT 2018). Em đang xem khối ${G}${chs.some(c => c.kind === 'cd') ? `, kèm ${chs.filter(c => c.kind === 'cd').length} chuyên đề học tập` : ''}.</p>
     <a class="btn white" href="#/ch/${chs[0].id}">Bắt đầu học →</a>${curGrade() !== 11 ? '' : ' <a class="btn white" style="background:#ffffff33;color:#fff" href="#/lab">🔬 Vào phòng thí nghiệm</a>'}
   </section>
   ${gradeTabs(G)}

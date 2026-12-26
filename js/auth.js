@@ -10,7 +10,7 @@ let auth = null, db = null, me = null, stu = null, teacher = false, regWait = nu
 const pending = new Set();
 
 /* ---------- Giao diện khung đăng nhập ---------- */
-const head = `<div style="text-align:center;margin-bottom:6px"><div class="logo" style="margin:0 auto 8px;width:56px;height:56px;font-size:30px">⚛</div><h2 style="margin:0;font-size:21px">Học Vật lí với thầy Phùng Nhật Anh</h2><p style="margin:4px 0 0;color:var(--mute);font-size:14px">THPT Nguyễn Hữu Huân · Vật lí 11</p></div>`;
+const head = `<div style="text-align:center;margin-bottom:6px"><div class="logo" style="margin:0 auto 8px;width:56px;height:56px;font-size:30px">⚛</div><h2 style="margin:0;font-size:21px">Học Vật lí với thầy Phùng Nhật Anh</h2><p style="margin:4px 0 0;color:var(--mute);font-size:14px">THPT Nguyễn Hữu Huân · Vật lí 10 – 11 – 12</p></div>`;
 const row = (vi, input) => `<label class="pf"><span>${vi}</span>${input}</label>`;
 const lnk = (id, t) => `<button type="button" id="${id}" style="background:none;border:0;padding:0;color:var(--brand);font:inherit;font-weight:600;cursor:pointer">${t}</button>`;
 const errBox = '<p id="gmsg" style="color:var(--bad);min-height:1.2em;margin:8px 0"></p>';
