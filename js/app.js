@@ -295,7 +295,7 @@ function pageLesson(id) {
     <div class="vocab">${L.en.html ? `<h3>🇬🇧 Key knowledge in English</h3>${L.en.html}` : ''}<h3>🇬🇧 English summary</h3><p class="en" style="display:block;font-style:normal;color:var(--ink)">${L.en.sum}</p><table class="t"><tr><th>Tiếng Việt</th><th>English</th></tr>${L.en.vocab.map(v => `<tr><td>${v[0]}</td><td><b>${v[1]}</b></td></tr>`).join('')}</table></div></section>
   ${aiBlock(id)}
   ${typeof phieuBlock === 'function' ? phieuBlock(id) : ''}
-  ${sim ? `<section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo: ${sim.title}</h2>${simEn(L.sim)}<div id="simbox"></div>${phetBlock(L.sim)}</section>` : phetSection(L)}
+  ${sim ? `<section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo: ${sim.title}</h2>${simEn(L.sim)}<div id="simbox"></div>${phetBlock(L.sim)}</section>${phetSection(L, 1)}` : phetSection(L)}
   ${videoBlock(id)}
   ${lessonGames(id)}
   <section class="sec" id="s3"><h2>✍ Ví dụ có hướng dẫn</h2><p style="color:var(--mute)">Tự suy nghĩ trước, sau đó bấm <b>Gợi ý</b>, cuối cùng mới xem <b>Lời giải</b>.</p>
@@ -311,9 +311,9 @@ function pageLesson(id) {
 }
 
 /* Khối 10: thí nghiệm ảo là mô phỏng PhET nêu trong bài giảng */
-function phetSection(L) {
+function phetSection(L, them) {
   if (!L.phet || !L.phet.length) return '';
-  return `<section class="sec" id="s2"><h2>🔬 Thí nghiệm ảo (PhET)</h2>${L.phet.map(p => `<div class="card phet-box" style="margin-top:10px"><b>🌐 ${p[0]}</b><p style="margin:6px 0">👀 ${p[2]}</p>${phetBtns(p[1])}<div class="phet-frame"></div></div>`).join('')}<small style="color:var(--mute)">Cần kết nối Internet.</small></section>`;
+  return `<section class="sec"${them ? '' : ' id="s2"'}><h2>🔬 ${them ? 'Thêm thí nghiệm ảo' : 'Thí nghiệm ảo'} (PhET)</h2>${L.phet.map(p => `<div class="card phet-box" style="margin-top:10px"><b>🌐 ${p[0]}</b><p style="margin:6px 0">👀 ${p[2]}</p>${phetBtns(p[1])}<div class="phet-frame"></div></div>`).join('')}<small style="color:var(--mute)">Cần kết nối Internet.</small></section>`;
 }
 
 /* ---------- Bài kiểm tra chương ---------- */
