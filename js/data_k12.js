@@ -4353,7 +4353,7 @@ CH.push(...[
 ]
 },
 {
-"q": "Theo đồ thị hai đường đẳng nhiệt, cắt bằng đường đẳng áp có V₁ < V₂ thì",
+"q": "Trong hệ (p, V), một đường đẳng áp cắt hai đường đẳng nhiệt T₁, T₂ của cùng một lượng khí tại hai điểm có V₁ < V₂. Khi đó",
 "o": [
 "T₁ > T₂",
 "T₁ < T₂",

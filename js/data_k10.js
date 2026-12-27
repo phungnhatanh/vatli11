@@ -14388,7 +14388,7 @@ CH.push(...[
 ]
 },
 {
-"q": "Độ che phủ rừng Việt Nam thấp nhất (theo bảng) vào năm",
+"q": "Trong bốn năm sau, năm nào độ che phủ rừng Việt Nam thấp nhất?",
 "o": [
 "1943",
 "1990",
