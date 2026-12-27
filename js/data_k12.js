@@ -10298,7 +10298,7 @@ CH.push(...[
 "phòng chụp"
 ],
 "a": 0,
-"e": "Cảm biến đứng yên.",
+"e": "Ống tia X quay quanh người bệnh.",
 "en": [
 "In the scanner what rotates is",
 [
