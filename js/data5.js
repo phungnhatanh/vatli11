@@ -114,7 +114,7 @@ ${FM('Φ = ' + F('W', 'm') + ' = −' + F('G·M', 'r'), 'gravitational potential
 <p>For a circular orbit gravity is the centripetal force: GMm/r² = mv²/r.</p>
 ${FM('v<sub>1</sub> = ' + SQ(F('G·M', 'R')) + ' = ' + SQ('gR') + ' ≈ 7.9 km/s', 'first cosmic speed (orbit just above the ground); second: v<sub>2</sub> = √(2gR) ≈ 11.2 km/s; third ≈ 16.7 km/s')}
 <ul><li><b>LEO</b> 200–2000 km; <b>MEO</b> 2000–35 786 km; <b>GEO</b> (geostationary) 35 786 km above the equator; <b>HEO</b> above 35 786 km.</li>
-<li>A geostationary satellite orbits above the equator with a period of 24 h, so it appears fixed above one point (Vinasat-1, Vinasat-2 for communications and weather).</li></ul></div>` },
+<li>A geostationary satellite orbits above the equator with a period of 24 h, so it appears fixed above one point (Vinasat-1, Vinasat-2 for telecommunications and television).</li></ul></div>` },
     goal: 'Nêu khái niệm lực thế; biểu thức thế năng hấp dẫn W = −GMm/r và thế hấp dẫn Φ = −GM/r; tính tốc độ vũ trụ cấp 1; mô tả vệ tinh địa tĩnh.',
     html: `<div class="prose"><h3>1. Công của trọng lực – trường thế</h3>
 <p>Vật khối lượng m dịch chuyển từ B đến C, công của trọng lực A = mgh<sub>B</sub> − mgh<sub>C</sub>. Công này <b>không phụ thuộc đường đi</b>, chỉ phụ thuộc vị trí đầu và cuối. Lực có đặc điểm đó gọi là <b>lực thế</b>; lực hấp dẫn, lực đàn hồi, lực tĩnh điện đều là lực thế.</p>
@@ -126,7 +126,7 @@ ${FM('Φ = ' + F('W', 'm') + ' = −' + F('G·M', 'r'), 'thế hấp dẫn, đơ
 <p>Chuyển động tròn quanh Trái Đất: lực hấp dẫn đóng vai trò lực hướng tâm, GMm/r² = mv²/r.</p>
 ${FM('v<sub>1</sub> = ' + SQ(F('G·M', 'R')) + ' = ' + SQ('gR') + ' ≈ 7,9 km/s', 'tốc độ vũ trụ cấp 1 (bay sát mặt đất); cấp 2: v<sub>2</sub> = √(2gR) ≈ 11,2 km/s; cấp 3 ≈ 16,7 km/s')}
 <ul><li><b>LEO</b> 200–2000 km; <b>MEO</b> 2000–35 786 km; <b>GEO</b> (địa tĩnh) cách xích đạo 35 786 km; <b>HEO</b> trên 35 786 km.</li>
-<li>Vệ tinh địa tĩnh: quỹ đạo tròn trên xích đạo, chu kì 24 h nên luôn “đứng yên” so với mặt đất (Vinasat-1, Vinasat-2 dùng cho viễn thông, thời tiết).</li></ul></div>`,
+<li>Vệ tinh địa tĩnh: quỹ đạo tròn trên xích đạo, chu kì 24 h nên luôn “đứng yên” so với mặt đất (Vinasat-1, Vinasat-2 dùng cho viễn thông, truyền hình).</li></ul></div>`,
     ex: [
       { q: 'Tính thế hấp dẫn tại một điểm trên bề mặt Trái Đất (M = 6,0·10<sup>24</sup> kg, R = 6400 km) và trên bề mặt Mặt Trăng (M = 7,35·10<sup>22</sup> kg, R = 1740 km).', hint: 'Φ = −GM/R, nhớ đổi km sang m.',
         sol: 'Trái Đất: Φ = −6,67·10<sup>−11</sup>·6,0·10<sup>24</sup>/(6,4·10<sup>6</sup>) ≈ −6,25·10<sup>7</sup> J/kg. Mặt Trăng: Φ = −6,67·10<sup>−11</sup>·7,35·10<sup>22</sup>/(1,74·10<sup>6</sup>) ≈ −2,82·10<sup>6</sup> J/kg.',
